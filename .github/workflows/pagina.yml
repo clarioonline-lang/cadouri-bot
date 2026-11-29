@@ -42,6 +42,13 @@ jobs:
           FEED_URL_2: ${{ secrets.FEED_URL_2 }}
         run: python ghiduri.py
 
+      - name: Cautarea de pe site (toate produsele din feed, preturile de azi)
+        continue-on-error: true   # daca nu merge, restul site-ului se publica oricum
+        env:
+          FEED_URL: ${{ secrets.FEED_URL }}
+          FEED_URL_2: ${{ secrets.FEED_URL_2 }}
+        run: python cautare.py
+
       - name: Pune imaginile postarii pe vitrina (Instagram le ia de acolo)
         continue-on-error: true
         run: |
