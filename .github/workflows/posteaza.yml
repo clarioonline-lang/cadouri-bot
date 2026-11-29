@@ -31,6 +31,25 @@ jobs:
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           python reel.py
 
+      - name: Pregateste Node pentru Reel-ul animat
+        continue-on-error: true
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+
+      - name: Fa Reel-ul animat (Remotion; daca nu merge, ramane Reel-ul simplu)
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          python reel_props.py
+          cd video
+          npm ci --no-audit --no-fund
+          npx remotion render Reel ../imagini/reel-animat.mp4 --props=public/azi/props.json --log=error
+          mv ../imagini/reel-animat.mp4 ../imagini/reel.mp4
+          echo "Reel animat gata"
+
       - name: Posteaza Reel-ul pe Facebook
         continue-on-error: true   # daca nu merge, pasul urmator posteaza poza
         env:
