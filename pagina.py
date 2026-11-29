@@ -173,6 +173,11 @@ def main():
   .buton.plin {{ background:var(--visiniu); color:var(--crem); }}
   .buton.plin:hover {{ background:var(--visiniu-inchis); }}
   .buton.lat {{ display:block; margin-top:22px; }}
+  .cauta-acasa {{ display:flex; max-width:480px; margin:0 0 26px; border:1px solid var(--linie2); border-radius:999px; background:var(--hartie); overflow:hidden; }}
+  .cauta-acasa input {{ flex:1; min-width:0; border:0; background:transparent; font:inherit; font-size:16px; padding:14px 22px; color:var(--text); }}
+  .cauta-acasa input:focus {{ outline:none; }}
+  .cauta-acasa:focus-within {{ outline:2px solid var(--visiniu); outline-offset:2px; }}
+  .cauta-acasa button {{ cursor:pointer; border:0; background:var(--visiniu); color:var(--crem); font:inherit; font-weight:600; font-size:15px; padding:0 24px; }}
 
   .erou-vedeta {{ flex:1 1 320px; min-width:0; display:flex; justify-content:center; }}
   .arcada {{ display:block; width:100%; max-width:390px; background:var(--hartie); border:1px solid var(--linie);
@@ -270,6 +275,7 @@ def main():
     <a class="logo" href="#">Cadouri <i>pe</i> Buget</a>
     <nav>
       <a href="#idei">Ideile de azi</a>
+      <a href="cautare/">Caută</a>
       <a href="#bugete">Pe bugete</a>
       <a href="#emag">eMAG</a>
       <a href="ghiduri/">Ghiduri</a>
@@ -284,6 +290,10 @@ def main():
     <p class="supra">{data} · ediția de azi</p>
     <h1>Cadoul potrivit,<br><i>la prețul potrivit.</i></h1>
     <p class="intro">În fiecare dimineață alegem 10 cadouri reduse, între 30 și 400 de lei, din magazine românești. Tu doar alegi.</p>
+    <form class="cauta-acasa" action="cautare/" method="get" role="search">
+      <input type="search" name="q" placeholder="pătură, cană, lego…" aria-label="Caută un cadou" autocomplete="off">
+      <button type="submit">Caută</button>
+    </form>
     <div class="butoane">
       <a class="buton plin" href="#idei">Vezi cele {len(produse)} idei</a>
       <a class="buton" href="#bugete">Alege după buget</a>
