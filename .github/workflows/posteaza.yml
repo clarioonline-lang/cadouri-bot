@@ -1,7 +1,8 @@
 name: Posteaza pe Facebook (manual)
 
 # Postarea zilnica se face automat in "Idei de cadouri zilnic" (~06:00).
-# Workflow-ul asta e doar pentru postare manuala (buton "Run workflow").
+# Workflow-ul asta e doar pentru postare manuala (buton "Run workflow"): Reel, iar daca nu merge, poza.
+# Nu posteaza de doua ori in aceeasi zi (idei/postat.txt).
 on:
   workflow_dispatch:
 
@@ -24,7 +25,19 @@ jobs:
           pip install --quiet pillow
           python imagine_postare.py
 
-      - name: Posteaza postarea zilei
+      - name: Fa Reel-ul zilei (din ideile deja alese azi)
+        continue-on-error: true
+        run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          python reel.py
+
+      - name: Posteaza Reel-ul pe Facebook
+        continue-on-error: true   # daca nu merge, pasul urmator posteaza poza
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python post_reel_facebook.py
+
+      - name: Posteaza pe Facebook (poza, doar daca Reel-ul nu a iesit)
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: python post_facebook.py
