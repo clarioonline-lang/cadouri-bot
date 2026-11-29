@@ -1,0 +1,36 @@
+{
+  "format": "lista",
+  "banner": [
+    "Pentru cine zice",
+    "că nu vrea nimic"
+  ],
+  "titlu": [
+    "3 cadouri",
+    "sub 110 lei"
+  ],
+  "subtitlu": "reduse azi, cât mai sunt",
+  "produse": [
+    {
+      "nume": "Suport pentru o sticla si 6 pahare de vin",
+      "pret": 61,
+      "pretVechi": 149,
+      "reducere": 59,
+      "poza": "azi/p1.jpg"
+    },
+    {
+      "nume": "Pachet Secret Santa: Rasfat pentru hairstylist",
+      "pret": 109,
+      "pretVechi": 272,
+      "reducere": 60,
+      "poza": "azi/p2.jpg"
+    },
+    {
+      "nume": "Lacat Smart cu Amprenta",
+      "pret": 88,
+      "pretVechi": 232,
+      "reducere": 62,
+      "poza": "azi/p3.jpg"
+    }
+  ],
+  "muzica": "azi/muzica.m4a"
+}
