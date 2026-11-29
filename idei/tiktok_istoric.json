@@ -1,6 +1,7 @@
 {
  "parti": {
-  "el100": 1
+  "el100": 1,
+  "tot100": 1
  },
  "folosite": {
   "3gifts.ro|GM5903181016790": "2026-11-28",
@@ -10,8 +11,16 @@
   "Mindblower.ro|4736": "2026-11-28",
   "Mindblower.ro|692": "2026-11-28",
   "Hotpick.ro|CR 2833": "2026-11-28",
-  "Watch24.ro|CEAS-24": "2026-11-28"
+  "Watch24.ro|CEAS-24": "2026-11-28",
+  "Mindblower.ro|4293": "2026-11-29",
+  "Mindblower.ro|4740": "2026-11-29",
+  "Giftspot.ro|124128": "2026-11-29",
+  "Giftspot.ro|137675": "2026-11-29",
+  "Giftspot.ro|137668": "2026-11-29",
+  "Hotpick.ro|CR 2169": "2026-11-29",
+  "3gifts.ro|BB_V0101170 E": "2026-11-29",
+  "3gifts.ro|IN-56-0499003": "2026-11-29"
  },
- "ultima_zi": "2026-11-28",
- "ultima_tema": "el100"
+ "ultima_zi": "2026-11-29",
+ "ultima_tema": "tot100"
 }
