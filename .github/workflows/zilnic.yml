@@ -2,14 +2,39 @@ name: Idei de cadouri zilnic
 
 on:
   schedule:
-    - cron: "5 3 * * *"    # 05:05 ora Romaniei iarna (06:05 vara); GitHub poate intarzia ~1 ora
-  workflow_dispatch:        # buton "Run workflow" pentru rulare manuala
+    # Rularea principala o porneste cron-job.org la 05:05 (ora Romaniei), prin "workflow_dispatch".
+    # Asta e doar rezerva (06:40 iarna): daca azi s-a rulat deja, nu face nimic.
+    - cron: "40 4 * * *"
+  workflow_dispatch:        # buton "Run workflow" + cron-job.org
 
 permissions:
   contents: write
 
+concurrency:
+  group: zilnic
+  cancel-in-progress: false
+
 jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    outputs:
+      ruleaza: ${{ steps.v.outputs.ruleaza }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: v
+        name: A rulat deja azi?
+        run: |
+          azi=$(date -u +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "^$azi|" idei/postat.txt 2>/dev/null; then
+            echo "Azi s-a postat deja. Rularea de rezerva nu mai face nimic."
+            echo "ruleaza=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ruleaza=true" >> "$GITHUB_OUTPUT"
+          fi
+
   idei:
+    needs: verifica
+    if: needs.verifica.outputs.ruleaza == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
