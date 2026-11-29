@@ -196,8 +196,193 @@ Mai jos ai 23 de idei sub 50 de lei, împărțite pe cine ce găsește în ghetu
 }
 
 
+GHID_SECRET_SANTA = {
+        "slug": "cadouri-secret-santa-sub-50-lei",
+        "titlu": "Cadouri de Secret Santa sub 50 de lei (pentru colegul pe care abia îl știi)",
+        "titlu_scurt": "Cadouri de Secret Santa sub 50 lei",
+        "titlu_seo": "Cadouri Secret Santa sub 50 lei – 21 de idei pentru colegi",
+        "descriere": "Idei de cadouri de Secret Santa sub 50 de lei pentru colegi: pentru cel pe care nu-l cunoști, "
+                     "dependentul de cafea, glumețul biroului și fanul Crăciunului. Plus regulile nescrise și ce să nu iei.",
+        "publicat": "2026-11-29",
+        "eticheta": "Secret Santa",
+        "pret_max": 50,
+        "intro": """
+<p>Ai tras un bilețel. Pe bilețel e un nume. Numele aparține cuiva cu care ai vorbit exact de două ori:
+o dată despre imprimantă și o dată în lift, despre vreme. Bugetul: 50 de lei. Termenul: „până la petrecere”.</p>
+<p>Respiră. <strong>Secret Santa nu e despre cadoul perfect, e despre cadoul care nu e penibil.</strong>
+Ceva util, puțin amuzant și imposibil de luat ca pe o aluzie. Mai jos ai 21 de idei sub 50 de lei,
+împărțite pe tipul de coleg care ți-a ieșit.</p>
+""",
+        "test_titlu": "Pe cine ai tras la Secret Santa?",
+        "sectiuni": [
+            {
+                "id": "nu-il-cunosti",
+                "titlu": "Colegul pe care nu-l cunoști deloc",
+                "subtitlu": "Știi doar cum îl cheamă. Și nici asta sigur.",
+                "intro": "<p>Când nu știi nimic despre persoană, alegi <strong>ceva ce folosește oricine, zilnic</strong>. "
+                         "Fără mărimi, fără gusturi, fără riscuri. Plictisitor? Puțin. Dar nimeni n-a fost vreodată supărat pe o cană bună.</p>",
+                "produse": [
+                    {"feed": ("Mindblower.ro", "4151"), "nume": "Cană de cafea cu pereți dubli, 350 ml",
+                     "text": "Cafeaua pare că plutește, iar cana nu frige mâna. Arată de trei ori mai scump decât e și se folosește din prima dimineață."},
+                    {"feed": ("Mindblower.ro", "4552.Grey"), "nume": "Încălzitor de mâini pufos, gri",
+                     "text": "Pentru biroul unde caloriferul e mereu „pe la 2”. Neutru, moale și util până în martie."},
+                    {"feed": ("Mindblower.ro", "4147"), "nume": "Mini lanternă reîncărcabilă",
+                     "text": "Mică, puternică, se încarcă la USB. Genul de obiect pe care nu-l cumperi singur, dar îl folosești des."},
+                    {"feed": ("Mindblower.ro", "4568"), "nume": "Calendar-puzzle 3D din lemn",
+                     "text": "Îl asamblezi o dată, apoi îl schimbi zilnic pe birou. Decor, joc și calendar într-unul. Pasul sigur pentru oricine."},
+                ],
+            },
+            {
+                "id": "cafea",
+                "titlu": "Colegul care trăiește pe cafea",
+                "subtitlu": "Recunoști tipul: a treia cafea până la 10, cu fața de „nu-mi vorbi încă”.",
+                "intro": "<p>Cel mai ușor de rezolvat. <strong>Orice îi face cafeaua mai bună sau mai amuzantă e un câștig sigur.</strong></p>",
+                "produse": [
+                    {"feed": ("Mindblower.ro", "3643"), "nume": "Șosete „If you love me, bring me coffee”",
+                     "text": "Comunicare clară, fără cuvinte. Le poartă la ședința de luni, iar cineva va înțelege mesajul."},
+                    {"feed": ("Mindblower.ro", "4155"), "nume": "Pahar de cafea cu pereți dubli, 350 ml",
+                     "text": "Pentru cafeaua luată la pachet de acasă. Ține cald, nu frige degetele și arată elegant pe orice birou."},
+                    {"feed": ("Mindblower.ro", "4162"), "nume": "Pahar cu pereți dubli „Black Cat”",
+                     "text": "O pisică neagră care „stă” în pahar. Pentru colegul care e mai degrabă om de pisici decât de oameni."},
+                    {"feed": ("Mindblower.ro", "4293"), "nume": "Cană de Crăciun din sticlă transparentă",
+                     "text": "Cafea, ceai sau ciocolată caldă, cu brăduți. Face din pauza de cafea un mic moment de sărbătoare."},
+                ],
+            },
+            {
+                "id": "glumetul",
+                "titlu": "Glumețul biroului",
+                "subtitlu": "Cel care trimite meme-uri pe grupul echipei la 23:47.",
+                "intro": "<p>Aici ai voie să te distrezi. Regula de aur rămâne: <strong>râzi cu situația, nu cu persoana.</strong> "
+                         "Un cadou-glumă bun e cel pe care îl arată tuturor, nu cel pe care îl ascunde în sertar.</p>",
+                "produse": [
+                    {"feed": ("Mindblower.ro", "4911"), "nume": "Set 3 boluri „Ctrl, Alt, Del”",
+                     "text": "Trei boluri ca tastele de restart. Pentru colegul de la IT sau pentru oricine are nevoie de un reset după ședințe."},
+                    {"feed": ("Mindblower.ro", "4069"), "nume": "Magic 8 Ball, mingea adevărului",
+                     "text": "Întrebi, scuturi, primești răspunsul. Mai rapid decât un e-mail către șef și, sincer, la fel de precis."},
+                    {"feed": ("Giftspot.ro", "GR450073"), "nume": "Gumă de șters „Dictator”",
+                     "text": "Șterge greșelile cu autoritate. Ideală pentru colegul care corectează tot. Sau pentru cel care ar trebui."},
+                    {"feed": ("Mindblower.ro", "4011"), "nume": "Pușculiță „lingou de aur”",
+                     "text": "Pentru economiile pentru vacanță. Sau pentru banii de la Secret Santa de anul viitor. Strălucește pe birou."},
+                    {"feed": ("Mindblower.ro", "4068"), "nume": "Breloc spinner „Now I'm going to…”",
+                     "text": "Îl învârți și află ce urmează: muncă, cafea sau somn. Decizia zilei, delegată unui breloc."},
+                ],
+            },
+            {
+                "id": "fanul-craciunului",
+                "titlu": "Fanul Crăciunului",
+                "subtitlu": "A pus bradul pe 15 noiembrie și are playlist de colinde din octombrie.",
+                "intro": "<p>Pentru el nu există „prea festiv”. <strong>Mergi pe tema sărbătorilor</strong> și ai câștigat din start.</p>",
+                "produse": [
+                    {"feed": ("Mindblower.ro", "3586"), "nume": "Șosete „Watching Christmas Movies”",
+                     "text": "Uniforma oficială pentru maratonul de filme de Crăciun. Cel mai ieftin cadou de pe listă și unul dintre cele mai purtate."},
+                    {"feed": ("Mindblower.ro", "4767"), "nume": "Breloc-cheie multifuncțional „Fulg de nea”",
+                     "text": "Arată ca un fulg de nea, ascunde un desfăcător și o șurubelniță. Festiv tot anul, util tot anul."},
+                    {"feed": ("Mindblower.ro", "4537"), "nume": "Felicitare 3D „Cerbul și pădurea fermecată”",
+                     "text": "Se deschide într-o pădure întreagă, cu cerb. Merge singură sau pe lângă un cadou mic. Ajunge pe birou, nu în coș."},
+                    {"feed": ("Mindblower.ro", "4557"), "nume": "Set 6 brățări de Crăciun",
+                     "text": "Șase brățări festive. Le poartă la petrecere și le împarte, la nevoie, cu restul biroului."},
+                ],
+            },
+            {
+                "id": "birou",
+                "titlu": "Colegul cu biroul perfect organizat",
+                "subtitlu": "Are dosare pe culori, iar capsatorul lui nu dispare niciodată.",
+                "intro": "<p>Omul ordinii apreciază <strong>obiectele de birou care arată bine</strong>. "
+                         "Nu-i lua „încă un pix”. Ia-i pixul de care o să vorbească tot etajul.</p>",
+                "produse": [
+                    {"feed": ("Mindblower.ro", "4898"), "nume": "Suport de birou metalic, rose gold",
+                     "text": "Pixuri, foarfecă, rigla, totul la locul lui. Arată ca din revista de amenajări, nu ca din magazinul de papetărie."},
+                    {"feed": ("Giftspot.ro", "M16094A"), "nume": "Separatoare autoadezive pentru foi „Pisici”",
+                     "text": "Semne de carte care arată ca niște pisici ieșind din pagini. Funcționale, dar și imposibil să nu zâmbești când le vezi."},
+                    {"feed": ("Giftspot.ro", "SKDRUMPEN1"), "nume": "Set 2 pixuri „bețe de tobe”",
+                     "text": "Scrie cu ele, apoi cântă la tobe pe marginea biroului în timpul call-urilor lungi. Doar cu camera oprită."},
+                    {"feed": ("Mindblower.ro", "4134"), "nume": "Cutie de prânz portabilă, cu compartimente",
+                     "text": "Pentru colegul care își aduce mâncarea de acasă în caserole asortate. Acum le poate asorta și pe compartimente."},
+                ],
+            },
+        ],
+        "sectiuni_utile": [
+            {
+                "id": "reguli",
+                "titlu": "Regulile nescrise ale Secret Santa",
+                "html": """
+<p>Nimeni nu le spune cu voce tare, dar toată lumea le știe. Pe scurt:</p>
+<ol>
+  <li><strong>Bugetul e sfânt.</strong> Nici mult sub (pare că nu-ți pasă), nici mult peste (îi pui pe ceilalți într-o situație jenantă).</li>
+  <li><strong>Nimic personal.</strong> Fără parfum, haine pe mărimi, cosmetice sau produse „de slăbit”. Orice poate fi citit ca o aluzie, va fi citit ca o aluzie.</li>
+  <li><strong>Alcoolul doar dacă știi sigur.</strong> Un pahar de whisky e o idee bună doar dacă știi că persoana bea whisky.</li>
+  <li><strong>Ambalează-l.</strong> Un cadou de 30 de lei bine ambalat arată ca unul de 60. Hârtie, fundă, gata.</li>
+  <li><strong>Păstrează secretul.</strong> Nu întreba prin birou „ce-i place lui Andrei?”. Toată lumea va ști că tu l-ai tras pe Andrei.</li>
+</ol>
+""",
+            },
+            {
+                "id": "ce-sa-nu-iei",
+                "titlu": "Ce să NU iei (chiar dacă e la reducere)",
+                "html": """
+<ul>
+  <li><strong>Lumânări parfumate „la întâmplare”.</strong> Au devenit cadoul pe care îl dai când n-ai avut timp. Și se vede.</li>
+  <li><strong>Cana cu „Cel mai bun coleg”.</strong> E drăguță prima dată. A cincea cană de acest fel nu mai e.</li>
+  <li><strong>Dulciuri simple.</strong> Doar ca bonus, pe lângă cadou. Singure par cumpărate din benzinărie în drum spre birou.</li>
+  <li><strong>Cadouri-glumă cu subînțeles.</strong> Tot ce ține de vârstă, greutate, chelie sau viața personală. Râde doar cel care l-a cumpărat.</li>
+</ul>
+""",
+            },
+            {
+                "id": "organizare",
+                "titlu": "Tu organizezi? Cum faci tragerea fără bătăi de cap",
+                "html": """
+<ol>
+  <li><strong>Stabilește bugetul și data de la început,</strong> în scris, pe grupul echipei. 50 de lei e bugetul cel mai comun.</li>
+  <li><strong>Tragerea:</strong> bilețele într-un bol, la cafea, sau un generator online de Secret Santa, care trimite fiecăruia numele pe e-mail. Varianta online e bună dacă lucrați și de acasă.</li>
+  <li><strong>Regula „mi-am tras numele”:</strong> se pune bilețelul înapoi și se trage din nou. Simplu.</li>
+  <li><strong>Lista de dorințe (opțional):</strong> fiecare scrie 2–3 lucruri care i-ar plăcea. Salvează pe cei care au tras un coleg nou.</li>
+</ol>
+""",
+            },
+            {
+                "id": "cand-comanzi",
+                "titlu": "Până când comanzi?",
+                "html": """
+<p>Majoritatea petrecerilor de Crăciun cu Secret Santa sunt în a doua și a treia săptămână din decembrie. Ca să nu alergi în ultima zi:</p>
+<ul>
+  <li><strong>Comandă cu cel puțin 5 zile lucrătoare înainte</strong> de petrecere. În decembrie, curierii au cel mai mult de lucru din tot anul.</li>
+  <li><strong>Atenție la transport:</strong> la multe magazine, comenzile mici au transport scump (la Mindblower, sub 60 de lei transportul e 25 de lei). Ia 2–3 cadouri odată (Secret Santa + Moș Nicolae + ceva pentru tine) și treci de prag.</li>
+  <li>Termenul exact de livrare e pe pagina fiecărui produs, în magazin.</li>
+</ul>
+""",
+            },
+        ],
+        "faq": [
+            ("Care e bugetul obișnuit la Secret Santa?",
+             "În România, cel mai des se stabilește un buget de 50 de lei. La echipele mai mici sau între prieteni apare și 100 de lei. Important e ca toată lumea să respecte același buget."),
+            ("Ce cadou de Secret Santa iau unui coleg pe care nu-l cunosc?",
+             "Ceva util, folosit zilnic și fără mărime: o cană sau un pahar de cafea bun, un încălzitor de mâini, o lanternă mică sau un obiect de birou frumos."),
+            ("Ce nu e potrivit la Secret Santa la birou?",
+             "Parfumul, cosmeticele, hainele pe mărimi și glumele despre vârstă, greutate sau viața personală. Alcoolul doar dacă știi sigur că persoanei îi place."),
+            ("Ce fac dacă l-am tras pe șef?",
+             "Respiri și alegi din categoria „colegul pe care nu-l cunoști”: ceva elegant și util, fără glume. Un pahar de cafea cu pereți dubli sau un suport de birou frumos nu dau greș."),
+        ],
+        "biletele": [
+            "Nu-ți spun cine sunt. Îți spun doar că ai fost un coleg pe cinste anul ăsta.",
+            "Pentru ședințele care puteau fi un e-mail. Rezistă. — Secret Santa",
+            "Am întrebat prin birou ce-ți place. Glumesc, n-am întrebat pe nimeni. Sper că am ghicit.",
+            "Cadou oficial de supraviețuire pentru decembrie. Folosește-l cu încredere.",
+            "Dacă nu-ți place, ți-l schimb. Doar că trebuie să afli întâi cine sunt.",
+            "Pentru cafeaua de la 9, de la 11 și de la 15. Nu judec.",
+            "Ho-ho-ho din partea cuiva care stă mai aproape decât crezi.",
+            "Mulțumesc că n-ai furat niciodată pixul meu. Sau cel puțin nu te-am prins.",
+            "Bugetul a fost 50 de lei. Simpatia, nelimitată.",
+            "Anul viitor tragem din nou. Până atunci, ăsta e de la mine. Cine-o fi „mine”…",
+        ],
+        "manual": {},
+        "emag": ("Mai multe idei de Secret Santa pe eMAG", "https://l.profitshare.ro/l/17585461"),
+}
+
+
 GHIDURI = [
     GHID_MOS_NICOLAE,
+    GHID_SECRET_SANTA,
     {
         "slug": "cadouri-craciun-sub-100-lei-pentru-ea",
         "titlu": "Cadouri de Crăciun sub 100 de lei pentru ea (care nu arată deloc a 100 de lei)",
