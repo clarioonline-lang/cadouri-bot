@@ -65,6 +65,25 @@ jobs:
           mkdir -p site/imagini
           cp imagini/reel.mp4 site/imagini/ 2>/dev/null || echo "Niciun Reel azi"
 
+      - name: Pregateste Node pentru Reel-ul animat
+        continue-on-error: true
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+
+      - name: Reel-ul animat pe vitrina (inlocuieste Reel-ul simplu daca iese)
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          python reel_props.py
+          cd video
+          npm ci --no-audit --no-fund
+          npx remotion render Reel ../imagini/reel-animat.mp4 --props=public/azi/props.json --log=error
+          cp ../imagini/reel-animat.mp4 ../site/imagini/reel.mp4
+          echo "Reel animat pe vitrina"
+
       - name: Deseneaza caruselul TikTok (cadouripebuget.online/tiktok/)
         continue-on-error: true
         run: |
