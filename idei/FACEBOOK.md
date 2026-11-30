@@ -1,4 +1,4 @@
-# Postare Facebook – 2026-11-29
+# Postare Facebook – 2026-11-30
 
 ## ⚠️ Linkuri de verificat (1)
 
@@ -7,60 +7,46 @@
 Detalii: idei/linkuri.md
 
 ---
-**Tema:** Top 5 sub 100 lei · **Postare:** automat, ~06:00
+**Tema:** Cadouri sub 50 lei · **Postare:** automat, ~06:00
 
-## Album cu 5 poze
-Salvează pozele de mai jos și pune-le într-o singură postare, în ordinea asta:
+## Produsul ales
 
-1. Lacat Smart cu Amprenta
+**Set 2 Pahare de Vin Diamond** · 48 lei · -30% · 3gifts.ro
 
-![poza 1](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/lacat-smart-cu-amprenta-859674.png)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-2-pahare-sampanie-elegante-love-copie-049132.jpg)
 
-2. Suport pentru o sticla si 6 pahare de vin
-
-![poza 2](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/suport-pentru-o-sticla-si-6-pahare-de-vin-821946.png)
-
-3. Lunch box - Caserola cu baterie de gheata Livoo MEN 287R
-
-![poza 3](https://hotpick.ro/image/catalog/gomag/Lunch-box-Caserola-cu-baterie-de-gheata-Livoo-MEN-287R.jpg)
-
-4. Cana Fitnessi - Strong as F CK
-
-![poza 4](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cana-pentru-sportivi-strong-as-f-ck-754690.png)
-
-5. Perna Decorativa   100 Dolari     Viseaza ca un Milionar!
-
-![poza 5](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/perna-decorativa-100-dolari-viseaza-ca-un-milionar-833788.jpg)
+Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-🏆 Top 5 idei de cadouri sub 100 lei din săptămâna asta:
+Tema zilei: Cadouri sub 50 lei 👇
 📢 #publicitate · conține linkuri de afiliere
 
-1. Lacat Smart cu Amprenta – 88 lei
-2. Suport pentru o sticla si 6 pahare de vin – 61 lei
-3. Lunch box - Caserola cu baterie de gheata Livoo MEN 287R – 30 lei
-4. Cana Fitnessi - Strong as F CK – 48 lei
-5. Perna Decorativa   100 Dolari     Viseaza ca un Milionar! – 52 lei
+🎁 Set 2 Pahare de Vin Diamond
+💸 48 lei în loc de ~69 lei (-30%)
 
-Care îți place? Scrie numărul + CADOU în comentarii și îți trimit link-ul pe Messenger 📩
+Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
-#cadouripebuget #ideicadouri #top5 #afiliere
+Urmărește pagina pentru o idee nouă în fiecare zi 🔔
+
+#cadouripebuget #ideicadouri #cadouri #afiliere
 ```
 
-## Răspuns pe Messenger
+## Răspuns pe Messenger (celor care scriu CADOU)
 
 ```
-Salut! 🎁 Uite link-urile:
-• Lacat Smart cu Amprenta – 88 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Flacat-smart-cu-amprenta.html
-• Suport pentru o sticla si 6 pahare de vin – 61 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsuport-pentru-o-sticla-si-6-pahare-de-vin.html
-• Lunch box - Caserola cu baterie de gheata Livoo MEN 287R – 30 lei: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Flunch-box-caserola-cu-baterie-de-gheata-livoo-men-287r
-• Cana Fitnessi - Strong as F CK – 48 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=cRXd8_0klweO&aff_code=3dece1a07&campaign_unique=d7287555a
-• Perna Decorativa   100 Dolari     Viseaza ca un Milionar! – 52 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=iJGvr4kmgJ8z&aff_code=3dece1a07&campaign_unique=d7287555a
+Salut! 🎁 Uite link-ul:
+• Set 2 Pahare de Vin Diamond – 48 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=VoBwta5er5Dr&aff_code=3dece1a07&campaign_unique=d7287555a
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
+
+## Rezervă (dacă primul nu-ți place)
+
+**Centura Army cu 8 shot-uri din plastic** · 42 lei · -30%
+
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=84c3c59c9&aff_code=3dece1a07&campaign_unique=d7287555a
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -68,24 +54,17 @@ Salut! 🎁 Uite link-urile:
 ## Instagram (manual, de pe telefon)
 
 1. Deschide imaginile de mai jos pe telefon (apar după ~6:10), apasă lung → Salvează.
-2. În Instagram: + → Postare → alege imaginile în ordine.
+2. În Instagram: + → Postare → alege imaginile.
 3. Lipește textul de mai jos și publică.
 
 - https://cadouripebuget.online/imagini/postare-1.jpg
-- https://cadouripebuget.online/imagini/postare-2.jpg
-- https://cadouripebuget.online/imagini/postare-3.jpg
-- https://cadouripebuget.online/imagini/postare-4.jpg
-- https://cadouripebuget.online/imagini/postare-5.jpg
 
 ```
-🏆 Top 5 idei de cadouri sub 100 lei din săptămâna asta:
+Tema zilei: Cadouri sub 50 lei 👇
 📢 #publicitate · conține linkuri de afiliere
 
-1. Lacat Smart cu Amprenta – 88 lei
-2. Suport pentru o sticla si 6 pahare de vin – 61 lei
-3. Lunch box - Caserola cu baterie de gheata Livoo MEN 287R – 30 lei
-4. Cana Fitnessi - Strong as F CK – 48 lei
-5. Perna Decorativa   100 Dolari     Viseaza ca un Milionar! – 52 lei
+🎁 Set 2 Pahare de Vin Diamond
+💸 48 lei în loc de ~69 lei (-30%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -101,12 +80,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Pentru cine zice că „nu vrea nimic” de Crăciun 🎄
+Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Suport pentru o sticla si 6 pahare de vin – 61 lei (în loc de 149 lei)
-2️⃣ Pachet Secret Santa: Rasfat pentru hairstylist – 109 lei (în loc de 272 lei)
-3️⃣ Lacat Smart cu Amprenta – 88 lei (în loc de 232 lei)
+1️⃣ Oglinda de Machiaj Glamour cu LED 60x52cm – 387 lei (în loc de 823 lei)
+2️⃣ Pachet Cadou Auto, Masina Organizata – 256 lei (în loc de 582 lei)
+3️⃣ Pahar cocktail Tiki Samif – 65 lei (în loc de 159 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -122,22 +101,22 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Pentru cine are deja tot 📌 8 cadouri sub 100 de lei care chiar se folosesc (Partea 1)
+Băieți, salvați asta 📌 8 cadouri pentru ea sub 100 de lei (Partea 1)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Cana cafea de Craciun din sticla transparenta – 47 lei
-2. Cana termosensibila Renul vesel – 48 lei
-3. Mini Lampă in Forma de Câine – 49 lei
-4. Breloc cu Lumină LED – 49 lei
-5. Breloc Aparat Foto cu Sunet și Lumină LED – 49 lei
-6. Oglinda cosmetica cu LED Camry – 50 lei
-7. Lampa pentru unghii LED UV Pocket – 51 lei
-8. Set manichiura Perfect – 55 lei
+1. Cutie de bijuterii – 41 lei
+2. Geanta cosmetice Laser Plus – 48 lei
+3. Suport pentru Bijuterii – 49 lei
+4. Cana de cafea Aroma florilor – 56 lei
+5. Ceas dama Quartz – 60 lei
+6. Set Puzzle si Carte – 60 lei
+7. Mini Lampa South Park – 64 lei
+8. Set Lantisor si Bratara Love personalizat cu initiala – 69 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 
-#ideidecadouri #cadouricraciun #cadouripebuget
+#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.

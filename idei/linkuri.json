@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-11-29",
+ "actualizat": "2026-11-30",
  "destinatii": {
   "https://l.profitshare.ro/l/17309362": "https://www.perfectbijoux.ro/cumpara/inel-tennis-luciana-7750291",
   "https://l.profitshare.ro/l/17309366": "https://www.perfectbijoux.ro/cumpara/cercei-cu-perle-mira-7750304",
@@ -200,117 +200,117 @@
    "motiv": "magazinul nu lasă verificarea automată (511)",
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Flacat-smart-cu-amprenta.html": {
-   "nume": "Lacat Smart cu Amprenta",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-auto-masina-organizata.html": {
+   "nume": "Pachet Cadou Auto, Masina Organizata",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/lacat-smart-cu-amprenta.html",
+   "dest": "https://mindblower.ro/pachet-cadou-auto-masina-organizata.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
    "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-secret-santa-rasfat-pentru-hairstylist.html": {
-   "nume": "Pachet Secret Santa: Rasfat pentru hairstylist",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpahar-cocktail-tiki-samif.html": {
+   "nume": "Pahar cocktail Tiki Samif",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/pachet-secret-santa-rasfat-pentru-hairstylist.html",
+   "dest": "https://mindblower.ro/pahar-cocktail-tiki-samif.html",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 64.9,
+   "zile_eroare": 0
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Foglinda-de-machiaj-glamour-cu-led.html": {
+   "nume": "Oglinda de Machiaj Glamour cu LED 60x52cm",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://mindblower.ro/oglinda-de-machiaj-glamour-cu-led.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
    "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-cafea-cu-stil-infuzor-si-accesorii-silver.html": {
-   "nume": "Set cadou Cafea cu Stil Infuzor si accesorii Silver",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-mini-golf.html": {
+   "nume": "Joc de baut mini golf",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/set-cadou-cafea-cu-stil-infuzor-si-accesorii-silver.html",
+   "dest": "https://mindblower.ro/joc-de-baut-mini-golf.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": null,
+   "pret": 74.5,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsuport-pentru-o-sticla-si-6-pahare-de-vin.html": {
-   "nume": "Suport pentru o sticla si 6 pahare de vin",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=VoBwta5er5Dr&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Set 2 Pahare de Vin Diamond",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=84c3c59c9&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Centura Army cu 8 shot-uri din plastic",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=8iZh2hyiU8Sq&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Perna Gamer   Confort si Suport pentru Sesiuni de Joc Legendare!",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=11a414fd2&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Rama foto canvas cu carlige pentru poze (6 poze)",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Flampa-gerber-freescape": {
+   "nume": "Lampa Gerber Freescape",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/suport-pentru-o-sticla-si-6-pahare-de-vin.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 60.9,
-   "zile_eroare": 0
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=cRXd8_0klweO&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Cana Fitnessi - Strong as F CK",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=iJGvr4kmgJ8z&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Perna Decorativa   100 Dolari     Viseaza ca un Milionar!",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=e53321eab&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Set Lantisor si Bratara Love personalizat cu initiala",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=95aaa97f8&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Lantisor cu medalion personalizat    Mami, te iubim",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Flunch-box-caserola-cu-baterie-de-gheata-livoo-men-287r": {
-   "nume": "Lunch box - Caserola cu baterie de gheata Livoo MEN 287R",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://hotpick.ro/lunch-box-caserola-cu-baterie-de-gheata-livoo-men-287r",
+   "dest": "https://hotpick.ro/lampa-gerber-freescape",
    "cod": 451,
    "stare": "eroare",
    "motiv": "eroare 451",
    "zile_eroare": 1
   },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Foglinda-cosmetica-cu-led-camry-cr-2169": {
-   "nume": "Oglinda cosmetica cu LED Camry CR2169, 5x",
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ffierbator-electric-vk-3717-capacitate-1-7-l-2000-w": {
+   "nume": "Fierbator electric VK-3717, Capacitate 1,7 L, 2000 W",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://hotpick.ro/oglinda-cosmetica-cu-led-camry-cr-2169",
+   "dest": "https://hotpick.ro/fierbator-electric-vk-3717-capacitate-1-7-l-2000-w",
    "cod": 451,
    "stare": "eroare",
    "motiv": "eroare 451",
@@ -529,9 +529,10 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-de-craciun/pern%C4%83-gamer.html",
-   "cod": 429,
-   "stare": "blocat",
-   "motiv": "magazinul nu lasă verificarea automată (429)",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 49.0,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-copii%2Fset-cana-gamer-si-masca-de-dormit.html": {
@@ -1002,10 +1003,10 @@
   }
  },
  "feed": {
-  "Mindblower.ro": 585,
+  "Mindblower.ro": 596,
   "Giftspot.ro": 383,
   "Evrik.ro": 52,
-  "3gifts.ro": 1498,
+  "3gifts.ro": 1496,
   "Startdecor.ro": 2933,
   "Hotpick.ro": 666,
   "Watch24.ro": 13
