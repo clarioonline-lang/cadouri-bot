@@ -1,30 +1,22 @@
-# Postare Facebook – 2026-11-30
-
-## ⚠️ Linkuri de verificat (1)
-
-- Pusculita lingou de aur – stoc epuizat (în: listele Systeme)
-
-Detalii: idei/linkuri.md
-
----
-**Tema:** Cadouri sub 50 lei · **Postare:** automat, ~06:00
+# Postare Facebook – 2026-12-01
+**Tema:** Cadouri pentru ghete 👢 (Moș Nicolae) · **Postare:** automat, ~06:00
 
 ## Produsul ales
 
-**Set 2 Pahare de Vin Diamond** · 48 lei · -30% · 3gifts.ro
+**Jucarie interactiva pentru pisici Smart Moving** · 50 lei · -60% · Mindblower.ro
 
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-2-pahare-sampanie-elegante-love-copie-049132.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/jucarie-interactiva-pentru-pisici-smart-moving-869367.png)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-Tema zilei: Cadouri sub 50 lei 👇
+Mai sunt 5 zile până vine Moș Nicolae! 👢
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Set 2 Pahare de Vin Diamond
-💸 48 lei în loc de ~69 lei (-30%)
+🎁 Jucarie interactiva pentru pisici Smart Moving
+💸 50 lei în loc de ~125 lei (-60%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -37,16 +29,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Set 2 Pahare de Vin Diamond – 48 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=VoBwta5er5Dr&aff_code=3dece1a07&campaign_unique=d7287555a
+• Jucarie interactiva pentru pisici Smart Moving – 50 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjucarie-interactiva-pentru-pisici-smart-moving.html
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Centura Army cu 8 shot-uri din plastic** · 42 lei · -30%
+**Set 9 Cuburi din roca pentru whiskey** · 43 lei · -52%
 
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=84c3c59c9&aff_code=3dece1a07&campaign_unique=d7287555a
+🔗 https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcuburi-de-granit-pentru-whiskey.html
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -60,11 +52,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-Tema zilei: Cadouri sub 50 lei 👇
+Mai sunt 5 zile până vine Moș Nicolae! 👢
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Set 2 Pahare de Vin Diamond
-💸 48 lei în loc de ~69 lei (-30%)
+🎁 Jucarie interactiva pentru pisici Smart Moving
+💸 50 lei în loc de ~125 lei (-60%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -80,12 +72,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁
+Etichetează pe cine trebuie să vadă asta 😉🎁
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Oglinda de Machiaj Glamour cu LED 60x52cm – 387 lei (în loc de 823 lei)
-2️⃣ Pachet Cadou Auto, Masina Organizata – 256 lei (în loc de 582 lei)
-3️⃣ Pahar cocktail Tiki Samif – 65 lei (în loc de 159 lei)
+1️⃣ Pachet Cadou pentru Momente Zen la Birou – 246 lei (în loc de 535 lei)
+2️⃣ Pachet Cadou pentru Pasionatul de Vin – 190 lei (în loc de 422 lei)
+3️⃣ Jucarie interactiva pentru pisici Smart Moving – 50 lei (în loc de 125 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -101,22 +93,22 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Băieți, salvați asta 📌 8 cadouri pentru ea sub 100 de lei (Partea 1)
+Pentru ghetuță: salvează asta 📌 8 cadouri de Moș Nicolae sub 50 de lei (Partea 1)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Cutie de bijuterii – 41 lei
-2. Geanta cosmetice Laser Plus – 48 lei
-3. Suport pentru Bijuterii – 49 lei
-4. Cana de cafea Aroma florilor – 56 lei
-5. Ceas dama Quartz – 60 lei
-6. Set Puzzle si Carte – 60 lei
-7. Mini Lampa South Park – 64 lei
-8. Set Lantisor si Bratara Love personalizat cu initiala – 69 lei
+1. Cutie cadou breloc – 16 lei
+2. Lantisor cu pandantiv care proiecteaza cuvantul ”Te Iubesc”… – 19 lei
+3. Bratara din aliaj cu elemente din Zirconiu – 19 lei
+4. Geanta cosmetice Laser Plus cu placuta – 20 lei
+5. Umbrela Indragostitilor – 28 lei
+6. Cana termosensibila Don t panic – 32 lei
+7. Lampa Glob de Cristal cu Inima cadou romantic – 34 lei
+8. Fairy Palaces Magic Painting Book Usborne – 36 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 
-#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget
+#mosnicolae #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.

@@ -1,22 +1,44 @@
-# Idei de cadouri - 2026-11-30
-10 produse alese din 6139 (pret 30-400 lei).
+# Idei de cadouri - 2026-12-01
+10 produse alese din 6147 (pret 30-400 lei).
 
 ---
 
-## 1. Pachet Cadou Auto, Masina Organizata
-**256 lei** · **-56%** · Mindblower.ro · gadget
+## 1. Pachet Cadou pentru Momente Zen la Birou
+**246 lei** · **-54%** · Mindblower.ro · gadget
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pachet-cadou-auto-masina-organizata-348903.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pachet-cadou-pentru-momente-zen-la-birou-748089.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-auto-masina-organizata.html
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-momente-zen-la-birou.html
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Pachet Cadou pentru Momente Zen la Birou
+Acum la 246 lei (redus cu 54% de la 530 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 2. Pachet Cadou pentru Pasionatul de Vin
+**190 lei** · **-55%** · Mindblower.ro · gadget
+
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pachet-cadou-pentru-pasionatul-de-vin-965985.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-pasionatul-de-vin.html
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Pachet Cadou Auto, Masina Organizata
-Acum la 256 lei (redus cu 56% de la 576 lei).
+Pachet Cadou pentru Pasionatul de Vin
+Acum la 190 lei (redus cu 55% de la 418 lei).
 
 Link în bio 🔗
 
@@ -25,42 +47,20 @@ Link în bio 🔗
 
 ---
 
-## 2. Pahar cocktail Tiki Samif
-**65 lei** · **-59%** · Mindblower.ro · Top 100 Cadouri
+## 3. Jucarie interactiva pentru pisici Smart Moving
+**50 lei** · **-60%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pahar-cocktail-tiki-samif-400782.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/jucarie-interactiva-pentru-pisici-smart-moving-869367.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpahar-cocktail-tiki-samif.html
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjucarie-interactiva-pentru-pisici-smart-moving.html
 
 **Caption propus:**
 
 ```
-Idee de cadou care chiar se folosește 👇
+Cadou sub radar, efect garantat ✨
 
-Pahar cocktail Tiki Samif
-Acum la 65 lei (redus cu 59% de la 158 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 3. Oglinda de Machiaj Glamour cu LED 60x52cm
-**387 lei** · **-53%** · Mindblower.ro · gadget
-
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/oglinda-de-machiaj-glamour-cu-led-60x52cm-255307.png)
-
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Foglinda-de-machiaj-glamour-cu-led.html
-
-**Caption propus:**
-
-```
-Nu știi ce să-i iei? 🎁
-
-Oglinda de Machiaj Glamour cu LED 60x52cm
-Acum la 387 lei (redus cu 53% de la 815 lei).
+Jucarie interactiva pentru pisici Smart Moving
+Acum la 50 lei (redus cu 60% de la 124 lei).
 
 Link în bio 🔗
 
@@ -69,86 +69,20 @@ Link în bio 🔗
 
 ---
 
-## 4. Joc de baut mini golf
-**74 lei** · **-50%** · Mindblower.ro · gadget
+## 4. Set 9 Cuburi din roca pentru whiskey
+**43 lei** · **-52%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/joc-de-baut-mini-golf-881437.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-9-cuburi-din-roca-pentru-whiskey-128-9510.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-mini-golf.html
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Joc de baut mini golf
-Acum la 74 lei (redus cu 50% de la 149 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 5. Set 2 Pahare de Vin Diamond
-**48 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
-
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-2-pahare-sampanie-elegante-love-copie-049132.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=VoBwta5er5Dr&aff_code=3dece1a07&campaign_unique=d7287555a
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Set 2 Pahare de Vin Diamond
-Acum la 48 lei (redus cu 30% de la 69 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 6. Centura Army cu 8 shot-uri din plastic
-**42 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
-
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/centura-army-cu-8-shot-uri-din-plastic-464414.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=84c3c59c9&aff_code=3dece1a07&campaign_unique=d7287555a
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Centura Army cu 8 shot-uri din plastic
-Acum la 42 lei (redus cu 30% de la 60 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 7. Perna Gamer   Confort si Suport pentru Sesiuni de Joc Legendare!
-**49 lei** · **-30%** · 3gifts.ro  · Pentru cine
-
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/perna-de-calatorie-friend-copie-031006.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=8iZh2hyiU8Sq&aff_code=3dece1a07&campaign_unique=d7287555a
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcuburi-de-granit-pentru-whiskey.html
 
 **Caption propus:**
 
 ```
 Pentru cine are deja tot 😄
 
-Perna Gamer   Confort si Suport pentru Sesiuni de Joc Legendare!
-Acum la 49 lei (redus cu 30% de la 70 lei).
+Set 9 Cuburi din roca pentru whiskey
+Acum la 43 lei (redus cu 52% de la 89 lei).
 
 Link în bio 🔗
 
@@ -157,20 +91,20 @@ Link în bio 🔗
 
 ---
 
-## 8. Rama foto canvas cu carlige pentru poze (6 poze)
-**66 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
+## 5. Set de 28 biti in forma de dantura
+**62 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
 
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/rama-foto-canvas-cu-carlige-pentru-poze-6-poze-488159.jpg)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-de-unelte-motocicleta-14-piese-copie-023436.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=11a414fd2&aff_code=3dece1a07&campaign_unique=d7287555a
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=5e161fd59&aff_code=3dece1a07&campaign_unique=d7287555a
 
 **Caption propus:**
 
 ```
-Idee de cadou care chiar se folosește 👇
+Pentru cine are deja tot 😄
 
-Rama foto canvas cu carlige pentru poze (6 poze)
-Acum la 66 lei (redus cu 30% de la 95 lei).
+Set de 28 biti in forma de dantura
+Acum la 62 lei (redus cu 30% de la 88 lei).
 
 Link în bio 🔗
 
@@ -179,20 +113,20 @@ Link în bio 🔗
 
 ---
 
-## 9. Lampa Gerber Freescape
-**300 lei** · **-25%** · Hotpick.ro · Lanterne si lampi
+## 6. Joc de petrecere Tik Tok Ring Toss - include 2 pahare
+**69 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
 
-![poza](https://hotpick.ro/image/catalog/gomag/Lampa-Gerber-Freescape.jpg)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/joc-petrecere-toss-1-2842-4306.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Flampa-gerber-freescape
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=11dee8b86&aff_code=3dece1a07&campaign_unique=d7287555a
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Lampa Gerber Freescape
-Acum la 300 lei (redus cu 25% de la 400 lei).
+Joc de petrecere Tik Tok Ring Toss - include 2 pahare
+Acum la 69 lei (redus cu 30% de la 99 lei).
 
 Link în bio 🔗
 
@@ -201,20 +135,86 @@ Link în bio 🔗
 
 ---
 
-## 10. Fierbator electric VK-3717, Capacitate 1,7 L, 2000 W
-**105 lei** · **-34%** · Hotpick.ro · Fierbatoare
+## 7. Ghiozdan TALLINN
+**91 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
 
-![poza](https://hotpick.ro/image/catalog/gomag/Fierbator-electric-VK-3717-Capacitate-1-7-L-2000-W.jpg)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/ghiozdan-tallinn-995525.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ffierbator-electric-vk-3717-capacitate-1-7-l-2000-w
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=gK7dDhlCK5MH&aff_code=3dece1a07&campaign_unique=d7287555a
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Ghiozdan TALLINN
+Acum la 91 lei (redus cu 30% de la 130 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 8. Lantisor cu medalion personalizat Love
+**55 lei** · **-30%** · 3gifts.ro  · Pentru cine
+
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/lantisor-cu-medalion-personalizat-mami-te-iubim-copie-369494.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=3c37bd79c&aff_code=3dece1a07&campaign_unique=d7287555a
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Lantisor cu medalion personalizat Love
+Acum la 55 lei (redus cu 30% de la 79 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 9. Prajitor de paine BT 1002 WH, 800 W
+**100 lei** · **-33%** · Hotpick.ro · Prajitoare paine
+
+![poza](https://hotpick.ro/image/catalog/gomag/Prajitor-de-paine-BT-1002-WH-800-W.jpeg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fprajitor-de-paine-bt-1002-wh-800-w
+
+**Caption propus:**
+
+```
+Cadou sub radar, efect garantat ✨
+
+Prajitor de paine BT 1002 WH, 800 W
+Acum la 100 lei (redus cu 33% de la 150 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 10. Blender de mana Adler AD 4617w, alb
+**85 lei** · **-32%** · Hotpick.ro · Blendere si tocatoare
+
+![poza](https://hotpick.ro/image/catalog/Adler/Adler_nou/Blender-de-mana-Adler-AD-4617w-alb.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fblender-de-mana-adler-ad-4617w-alb
 
 **Caption propus:**
 
 ```
 Idee de cadou care chiar se folosește 👇
 
-Fierbator electric VK-3717, Capacitate 1,7 L, 2000 W
-Acum la 105 lei (redus cu 34% de la 160 lei).
+Blender de mana Adler AD 4617w, alb
+Acum la 85 lei (redus cu 32% de la 125 lei).
 
 Link în bio 🔗
 

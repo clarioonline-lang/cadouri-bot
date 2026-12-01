@@ -1,103 +1,97 @@
 {
- "data": "2026-11-30",
+ "data": "2026-12-01",
  "tema": {
-  "cheie": "ea100",
-  "kicker": "Băieți, salvați asta",
-  "titlu": "cadouri pentru ea sub 100 de lei",
-  "nu": [
-   "barbat",
-   "barba",
-   "pentru el",
-   "baieti"
-  ],
+  "cheie": "mos50",
+  "kicker": "Pentru ghetuță: salvează asta",
+  "titlu": "cadouri de Moș Nicolae sub 50 de lei",
   "pret": [
-   30,
-   100
+   15,
+   50
   ],
-  "tag": "#cadouripentruea"
+  "tag": "#mosnicolae"
  },
  "parte": 1,
  "produse": [
   {
-   "nume": "Cutie de bijuterii, Grey, My love, Bratara 7 Chakre CADOU",
-   "nume_scurt": "Cutie de bijuterii",
-   "pret": 40.9,
-   "pret_vechi": 95.0,
-   "discount": 57,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cutie-de-bijuterii-grey-my-love-bratara-7-chakre-cadou-565257.jpg",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-de-bijuterii-grey-20x15x4-8cm-my-love.html"
-  },
-  {
-   "nume": "Geanta cosmetice Laser Plus",
-   "nume_scurt": "Geanta cosmetice Laser Plus",
-   "pret": 48.3,
-   "pret_vechi": 69.0,
-   "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/geanta-cosmetice-laser-plus-701708.jpg",
-   "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=IT9HQzczPuuU&aff_code=3dece1a07&campaign_unique=d7287555a"
-  },
-  {
-   "nume": "Suport pentru Bijuterii - Pisică",
-   "nume_scurt": "Suport pentru Bijuterii",
-   "pret": 49.0,
-   "pret_vechi": 49.0,
-   "discount": 0,
-   "imagine": "https://www.giftspot.ro/wp-content/uploads/2018/02/suport-pentru-bijuterii-pisica-3.jpg",
-   "magazin": "Giftspot.ro",
-   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fsuport-pentru-bijuterii-pisica%2F"
-  },
-  {
-   "nume": "Cana de cafea Aroma florilor",
-   "nume_scurt": "Cana de cafea Aroma florilor",
-   "pret": 55.9,
-   "pret_vechi": 90.0,
-   "discount": 38,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cana-de-cafea-aroma-florilor-397480.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcana-de-cafea-aroma-florilor.html"
-  },
-  {
-   "nume": "Ceas dama Quartz, Geneva Crystal Auriu",
-   "nume_scurt": "Ceas dama Quartz",
-   "pret": 60.0,
-   "pret_vechi": 120.0,
+   "nume": "Cutie cadou breloc",
+   "nume_scurt": "Cutie cadou breloc",
+   "pret": 15.9,
+   "pret_vechi": 32.0,
    "discount": 50,
-   "imagine": "https://www.watch24.ro/images/products/img1/2292/full/ceas-dama-geneva-crystal-auriu-4521.jpeg",
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cutie-cadou-breloc-887885.jpg",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-cadou-breloc.html"
+  },
+  {
+   "nume": "Lantisor cu pandantiv care proiecteaza cuvantul ”Te Iubesc” in 100 de limbi V2",
+   "nume_scurt": "Lantisor cu pandantiv care proiecteaza cuvantul ”Te Iubesc”…",
+   "pret": 19.0,
+   "pret_vechi": 50.0,
+   "discount": 62,
+   "imagine": "https://www.watch24.ro/images/products/img1/7381/full/generic-bijou3-11540.jpg",
    "magazin": "Watch24.ro",
-   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2292-ceas-dama-quartz-geneva-crystal-auriu%2F"
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fbijuterii%2Fgeneric%2F7381-lantisor-cu-pandantiv-care-proiecteaza-cuvantul-te-iubesc-in-100-de-limbi-v2%2F"
   },
   {
-   "nume": "Set Puzzle si Carte - Beauty and the Beast Usborne Books",
-   "nume_scurt": "Set Puzzle si Carte",
-   "pret": 60.0,
-   "pret_vechi": 60.0,
-   "discount": 0,
-   "imagine": "https://hotpick.ro/image/catalog/Usborne/noi/Set-Puzzle-si-Carte-Beauty-and-the-Beast-Usborne-Books.jpg",
-   "magazin": "Hotpick.ro",
-   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fset-puzzle-si-carte-beauty-and-the-beast-usborne-books"
+   "nume": "Bratara din aliaj cu elemente din Zirconiu",
+   "nume_scurt": "Bratara din aliaj cu elemente din Zirconiu",
+   "pret": 19.0,
+   "pret_vechi": 50.0,
+   "discount": 62,
+   "imagine": "https://www.watch24.ro/images/products/img1/7379/full/generic-bratara-din-aliaj-cu-elemente-din-zirconiu-15043.jpg",
+   "magazin": "Watch24.ro",
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fbijuterii%2Fgeneric%2F7379-bratara-din-aliaj-cu-elemente-din-zirconiu%2F"
   },
   {
-   "nume": "Mini Lampa South Park",
-   "nume_scurt": "Mini Lampa South Park",
-   "pret": 64.0,
-   "pret_vechi": 64.0,
-   "discount": 0,
-   "imagine": "https://www.giftspot.ro/wp-content/uploads/2024/06/mini-lampa-south-park.jpg",
-   "magazin": "Giftspot.ro",
-   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fmini-lampa-south-park%2F"
-  },
-  {
-   "nume": "Set Lantisor si Bratara Love personalizat cu initiala",
-   "nume_scurt": "Set Lantisor si Bratara Love personalizat cu initiala",
-   "pret": 69.3,
-   "pret_vechi": 99.0,
-   "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/bratara-cu-medalion-personalizat-mami-te-iubim-copie-413857.png",
+   "nume": "Geanta cosmetice Laser Plus cu placuta",
+   "nume_scurt": "Geanta cosmetice Laser Plus cu placuta",
+   "pret": 20.0,
+   "pret_vechi": 30.0,
+   "discount": 33,
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/geanta-cosmetice-laser-plus-cu-placuta-048628.jpg",
    "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=e53321eab&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=5a7b2e325&aff_code=3dece1a07&campaign_unique=d7287555a"
+  },
+  {
+   "nume": "Umbrela Indragostitilor, Inima rosie",
+   "nume_scurt": "Umbrela Indragostitilor",
+   "pret": 27.9,
+   "pret_vechi": 155.0,
+   "discount": 82,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/umbrela-indragostitilor-inima-rosie-619978.jpg",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fumbrela-indragostitilor.html"
+  },
+  {
+   "nume": "Cana termosensibila Don t panic",
+   "nume_scurt": "Cana termosensibila Don t panic",
+   "pret": 31.5,
+   "pret_vechi": 45.0,
+   "discount": 30,
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cana-termosensibila-don-t-panic-735503.jpg",
+   "magazin": "3gifts.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=97b075a47&aff_code=3dece1a07&campaign_unique=d7287555a"
+  },
+  {
+   "nume": "Lampa Glob de Cristal cu Inima cadou romantic",
+   "nume_scurt": "Lampa Glob de Cristal cu Inima cadou romantic",
+   "pret": 34.5,
+   "pret_vechi": 69.0,
+   "discount": 50,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/lampa-glob-de-cristal-cu-inima-cadou-romantic-539635.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Flampa-glob-de-cristal-cu-inima-cadou-romantic.html"
+  },
+  {
+   "nume": "Fairy Palaces Magic Painting Book Usborne",
+   "nume_scurt": "Fairy Palaces Magic Painting Book Usborne",
+   "pret": 36.0,
+   "pret_vechi": 45.0,
+   "discount": 20,
+   "imagine": "https://hotpick.ro/image/catalog/gomag/Fairy-Palaces-Magic-Painting-Book-Usborne.jpg",
+   "magazin": "Hotpick.ro",
+   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ffairy-palaces-magic-painting-book-usborne"
   }
  ],
- "text": "Băieți, salvați asta 📌 8 cadouri pentru ea sub 100 de lei (Partea 1)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Cutie de bijuterii – 41 lei\n2. Geanta cosmetice Laser Plus – 48 lei\n3. Suport pentru Bijuterii – 49 lei\n4. Cana de cafea Aroma florilor – 56 lei\n5. Ceas dama Quartz – 60 lei\n6. Set Puzzle si Carte – 60 lei\n7. Mini Lampa South Park – 64 lei\n8. Set Lantisor si Bratara Love personalizat cu initiala – 69 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Pentru ghetuță: salvează asta 📌 8 cadouri de Moș Nicolae sub 50 de lei (Partea 1)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Cutie cadou breloc – 16 lei\n2. Lantisor cu pandantiv care proiecteaza cuvantul ”Te Iubesc”… – 19 lei\n3. Bratara din aliaj cu elemente din Zirconiu – 19 lei\n4. Geanta cosmetice Laser Plus cu placuta – 20 lei\n5. Umbrela Indragostitilor – 28 lei\n6. Cana termosensibila Don t panic – 32 lei\n7. Lampa Glob de Cristal cu Inima cadou romantic – 34 lei\n8. Fairy Palaces Magic Painting Book Usborne – 36 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#mosnicolae #ideidecadouri #cadouricraciun #cadouripebuget"
 }
