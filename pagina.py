@@ -276,6 +276,7 @@ def main():
     <nav>
       <a href="#idei">Ideile de azi</a>
       <a href="cautare/">Caută</a>
+      <a href="reduceri/">Reduceri</a>
       <a href="#bugete">Pe bugete</a>
       <a href="#emag">eMAG</a>
       <a href="ghiduri/">Ghiduri</a>
