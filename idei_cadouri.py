@@ -19,7 +19,7 @@ from pathlib import Path
 
 # ---------------- SETARI (le poti modifica) ----------------
 PRET_MIN = 30          # lei
-PRET_MAX = 200         # lei
+PRET_MAX = 200         # lei (bio-ul promite: sub 50 / sub 100 / sub 200)
 NR_IDEI = 10           # cate produse pe zi
 DISCOUNT_MIN = 0       # % minim de reducere (0 = accepta si fara reducere)
 FOLDER_IESIRE = Path("idei")
