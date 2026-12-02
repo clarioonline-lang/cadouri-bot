@@ -276,7 +276,7 @@ def pret_vechi(p):
 
 def plafon(produse):
     m = max(p["pret"] for p in produse)
-    return (m // 5 + 1) * 5 if m % 5 else m
+    return next((prag for prag in (50, 100, 200) if m <= prag), 200)  # doar sub 50/100/200, ca in bio
 
 
 def ordoneaza(trei):
