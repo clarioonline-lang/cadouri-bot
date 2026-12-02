@@ -132,7 +132,7 @@ def main():
 <meta name='profitshareid' content='22c6ef787053676c47d6e124210c3dd5' />
 <meta name='profitshareid' content='92b8226f14e19abefdc952a064be6a1f' />
 <title>Cadouri pe Buget – cadoul potrivit, la prețul potrivit</title>
-<meta name="description" content="În fiecare dimineață, 10 cadouri reduse între 30 și 400 de lei, din magazine românești.">
+<meta name="description" content="În fiecare dimineață, 10 cadouri reduse între 30 și 200 de lei, din magazine românești.">
 <meta property="og:title" content="Cadouri pe Buget – ideile de azi">
 <meta property="og:description" content="10 cadouri reduse, alese în fiecare dimineață.">
 <meta name="theme-color" content="#f7f1e8">
@@ -289,7 +289,7 @@ def main():
   <div class="erou-text">
     <p class="supra">{data} · ediția de azi</p>
     <h1>Cadoul potrivit,<br><i>la prețul potrivit.</i></h1>
-    <p class="intro">În fiecare dimineață alegem 10 cadouri reduse, între 30 și 400 de lei, din magazine românești. Tu doar alegi.</p>
+    <p class="intro">În fiecare dimineață alegem 10 cadouri reduse, între 30 și 200 de lei, din magazine românești. Tu doar alegi.</p>
     <form class="cauta-acasa" action="cautare/" method="get" role="search">
       <input type="search" name="q" placeholder="pătură, cană, lego…" aria-label="Caută un cadou" autocomplete="off">
       <button type="submit">Caută</button>
