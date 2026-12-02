@@ -275,8 +275,12 @@ def pret_vechi(p):
 
 
 def plafon(produse):
+    """Pragul din titlu: doar 50, 100 sau 200 lei (ca in bio). Niciodata „sub 276”."""
     m = max(p["pret"] for p in produse)
-    return next((prag for prag in (50, 100, 200) if m <= prag), 200)  # doar sub 50/100/200, ca in bio
+    for prag in (50, 100, 200):
+        if m <= prag:
+            return prag
+    return 200
 
 
 def ordoneaza(trei):
@@ -315,7 +319,7 @@ def lista_text(trei):
 
 def texte(indemn, corp):
     from facebook_post import MARCAJ
-    fb = (f"{indemn}\n{MARCAJ}\n\n{corp}\n\n🔗 Linkurile directe sunt în primul comentariu 👇 (sau scrie CADOU și ți le trimitem pe Messenger 📩)\n"
+    fb = (f"{indemn}\n{MARCAJ}\n\n{corp}\n\nVrei linkurile? Scrie CADOU în comentarii și ți le trimit pe Messenger 📩\n"
           f"Toate cele 10 idei de azi sunt și pe site-ul din profilul paginii.\n\n"
           f"#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #afiliere")
     ig = (f"{indemn}\n{MARCAJ}\n\n{corp}\n\n🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.\n"
@@ -388,8 +392,7 @@ def main(forteaza_format=None):
     INFO.write_text(json.dumps({"data": azi.isoformat(), "format": fmt, "fisier": str(IESIRE),
                                 "muzica": muzica.name if muzica else None,
                                 "text_facebook": fb, "text_instagram": ig,
-                                "produse": [p["nume"] for p in alese],
-                                "linkuri": [{"nume": p["nume"], "pret": p["pret"], "link": p["link"]} for p in alese]},
+                                "produse": [p["nume"] for p in alese]},
                                ensure_ascii=False, indent=2), encoding="utf-8")
     if FACEBOOK_MD.exists() and "## Reel" not in FACEBOOK_MD.read_text(encoding="utf-8"):
         with FACEBOOK_MD.open("a", encoding="utf-8") as f:
