@@ -1,22 +1,30 @@
-# Postare Facebook – 2026-12-01
+# Postare Facebook – 2026-12-02
+
+## ⚠️ Linkuri de verificat (1)
+
+- 47011545 – stoc epuizat (în: listele Systeme)
+
+Detalii: idei/linkuri.md
+
+---
 **Tema:** Cadouri pentru ghete 👢 (Moș Nicolae) · **Postare:** automat, ~06:00
 
 ## Produsul ales
 
-**Jucarie interactiva pentru pisici Smart Moving** · 50 lei · -60% · Mindblower.ro
+**Patura Fosforescenta cu Unicorni Flanel 130 x 150 cm** · 77 lei · -57% · Mindblower.ro
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/jucarie-interactiva-pentru-pisici-smart-moving-869367.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/patura-fosforescenta-cu-unicorni-flanel-130-x-150-cm-937136.png)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-Mai sunt 5 zile până vine Moș Nicolae! 👢
+Mai sunt 4 zile până vine Moș Nicolae! 👢
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Jucarie interactiva pentru pisici Smart Moving
-💸 50 lei în loc de ~125 lei (-60%)
+🎁 Patura Fosforescenta cu Unicorni Flanel 130 x 150 cm
+💸 77 lei în loc de ~179 lei (-57%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -29,16 +37,22 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Jucarie interactiva pentru pisici Smart Moving – 50 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjucarie-interactiva-pentru-pisici-smart-moving.html
+• Patura Fosforescenta cu Unicorni Flanel 130 x 150 cm – 77 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-unicorni-flanel-130-x-150-cm.html
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Set 9 Cuburi din roca pentru whiskey** · 43 lei · -52%
+**Patura Fosforescenta cu Astronauti Flanel 130 x 150 cm** · 80 lei · -56%
 
-🔗 https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcuburi-de-granit-pentru-whiskey.html
+🔗 https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-astronauti-flanel-130-x-150-cm.html
+
+## Postare de interacțiune (opțional, seara, fără produs)
+
+```
+Care a fost cel mai ciudat cadou pe care l-ai primit vreodată? 😅 Scrie-ne mai jos!
+```
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -52,11 +66,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-Mai sunt 5 zile până vine Moș Nicolae! 👢
+Mai sunt 4 zile până vine Moș Nicolae! 👢
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Jucarie interactiva pentru pisici Smart Moving
-💸 50 lei în loc de ~125 lei (-60%)
+🎁 Patura Fosforescenta cu Unicorni Flanel 130 x 150 cm
+💸 77 lei în loc de ~179 lei (-57%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -72,12 +86,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Etichetează pe cine trebuie să vadă asta 😉🎁
+Trimite-i asta iubitei 😏🎁 Ca să nu mai primești șosete
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Pachet Cadou pentru Momente Zen la Birou – 246 lei (în loc de 535 lei)
-2️⃣ Pachet Cadou pentru Pasionatul de Vin – 190 lei (în loc de 422 lei)
-3️⃣ Jucarie interactiva pentru pisici Smart Moving – 50 lei (în loc de 125 lei)
+1️⃣ Set 2 Pahare sampanie Elegante   Love – 48 lei (în loc de 69 lei)
+2️⃣ Set cadou Buchet romantic 7 trandafiri de sapun – 82 lei (în loc de 167 lei)
+3️⃣ Pachet Cadou pentru Pasionatii de Ordine – 234 lei (în loc de 498 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -93,17 +107,17 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Pentru ghetuță: salvează asta 📌 8 cadouri de Moș Nicolae sub 50 de lei (Partea 1)
+Pentru ghetuță: salvează asta 📌 8 cadouri de Moș Nicolae sub 50 de lei (Partea 2)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Cutie cadou breloc – 16 lei
-2. Lantisor cu pandantiv care proiecteaza cuvantul ”Te Iubesc”… – 19 lei
-3. Bratara din aliaj cu elemente din Zirconiu – 19 lei
-4. Geanta cosmetice Laser Plus cu placuta – 20 lei
-5. Umbrela Indragostitilor – 28 lei
-6. Cana termosensibila Don t panic – 32 lei
-7. Lampa Glob de Cristal cu Inima cadou romantic – 34 lei
-8. Fairy Palaces Magic Painting Book Usborne – 36 lei
+1. Set brelocuri cuplu – 23 lei
+2. Puzzle in forma de bere – 25 lei
+3. Lampa Glob de Cristal Astronaut – 34 lei
+4. Caiet elegance personalizat pentru profesori – 36 lei
+5. Cana Cafea cu Pereti Dubli 450 ml – 36 lei
+6. Woodland Magic Painting Book Usborne – 36 lei
+7. Dragons Magic Painting Book Usborne – 36 lei
+8. Decor Tort – 36 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)

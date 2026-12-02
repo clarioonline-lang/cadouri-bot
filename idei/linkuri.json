@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-01",
+ "actualizat": "2026-12-02",
  "destinatii": {
   "https://l.profitshare.ro/l/17309362": "https://www.perfectbijoux.ro/cumpara/inel-tennis-luciana-7750291",
   "https://l.profitshare.ro/l/17309366": "https://www.perfectbijoux.ro/cumpara/cercei-cu-perle-mira-7750304",
@@ -200,117 +200,117 @@
    "motiv": "magazinul nu lasă verificarea automată (511)",
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-momente-zen-la-birou.html": {
-   "nume": "Pachet Cadou pentru Momente Zen la Birou",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-pasionatii-de-ordine.html": {
+   "nume": "Pachet Cadou pentru Pasionatii de Ordine",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/pachet-cadou-pentru-momente-zen-la-birou.html",
+   "dest": "https://mindblower.ro/pachet-cadou-pentru-pasionatii-de-ordine.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
    "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-pasionatul-de-vin.html": {
-   "nume": "Pachet Cadou pentru Pasionatul de Vin",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-buchet-romantic-7-trandafiri-de-sapun.html": {
+   "nume": "Set cadou Buchet romantic 7 trandafiri de sapun",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/pachet-cadou-pentru-pasionatul-de-vin.html",
+   "dest": "https://mindblower.ro/set-cadou-buchet-romantic-7-trandafiri-de-sapun.html",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 81.9,
+   "zile_eroare": 0
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-astronauti-flanel-130-x-150-cm.html": {
+   "nume": "Patura Fosforescenta cu Astronauti Flanel 130 x 150 cm",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://mindblower.ro/patura-fosforescenta-cu-astronauti-flanel-130-x-150-cm.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
    "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjucarie-interactiva-pentru-pisici-smart-moving.html": {
-   "nume": "Jucarie interactiva pentru pisici Smart Moving",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-unicorni-flanel-130-x-150-cm.html": {
+   "nume": "Patura Fosforescenta cu Unicorni Flanel 130 x 150 cm",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/jucarie-interactiva-pentru-pisici-smart-moving.html",
+   "dest": "https://mindblower.ro/patura-fosforescenta-cu-unicorni-flanel-130-x-150-cm.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 49.9,
+   "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcuburi-de-granit-pentru-whiskey.html": {
-   "nume": "Set 9 Cuburi din roca pentru whiskey",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=YyPbTI6DFiBi&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Set 2 Pahare sampanie Elegante   Love",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=6e296f1e6&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Patura cu maneci si gluga, moale si calduroasa.",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=82f920097&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Geanta frigorifica pentru bicileta",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=0b82bb974&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Cos pentru picnic SUMMERTIME de 4 persoane",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Firigator-oral-si-periuta-2-in-1-adler-ad2180b-100psi-1700ppm-500ml-cutie-calatorie": {
+   "nume": "Irigator oral si periuta 2 in 1 Adler AD2180b, 100PSI, 1700ppm, 500ml, cutie  calatorie",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/cuburi-de-granit-pentru-whiskey.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 42.9,
-   "zile_eroare": 0
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=5e161fd59&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Set de 28 biti in forma de dantura",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=11dee8b86&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Joc de petrecere Tik Tok Ring Toss - include 2 pahare",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=gK7dDhlCK5MH&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Ghiozdan TALLINN",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=3c37bd79c&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Lantisor cu medalion personalizat Love",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fprajitor-de-paine-bt-1002-wh-800-w": {
-   "nume": "Prajitor de paine BT 1002 WH, 800 W",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://hotpick.ro/prajitor-de-paine-bt-1002-wh-800-w",
+   "dest": "https://hotpick.ro/irigator-oral-si-periuta-2-in-1-adler-ad2180b-100psi-1700ppm-500ml-cutie-calatorie",
    "cod": 451,
    "stare": "eroare",
    "motiv": "eroare 451",
    "zile_eroare": 1
   },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fblender-de-mana-adler-ad-4617w-alb": {
-   "nume": "Blender de mana Adler AD 4617w, alb",
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Faparat-de-calcat-vertical-pliabil-domo-do7058s-1300w-20g-min": {
+   "nume": "Aparat de calcat vertical pliabil Domo DO7058S, 1300W, 20g/min",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://hotpick.ro/blender-de-mana-adler-ad-4617w-alb",
+   "dest": "https://hotpick.ro/aparat-de-calcat-vertical-pliabil-domo-do7058s-1300w-20g-min",
    "cod": 451,
    "stare": "eroare",
    "motiv": "eroare 451",
@@ -661,9 +661,8 @@
    "retea": "Profitshare",
    "dest": "https://www.libris.ro/joc/joc-de-conexiune-pentru-cupluri-noi-2/47011545",
    "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 91.0,
+   "stare": "stoc",
+   "motiv": "stoc epuizat",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-de-craciun%2Fjoc-de-petrecere-tik-tok-ring-toss-include-4-pahare.html": {
@@ -1004,10 +1003,10 @@
   }
  },
  "feed": {
-  "Mindblower.ro": 595,
+  "Mindblower.ro": 601,
   "Giftspot.ro": 383,
   "Evrik.ro": 52,
-  "3gifts.ro": 1509,
+  "3gifts.ro": 1508,
   "Startdecor.ro": 2933,
   "Hotpick.ro": 662,
   "Watch24.ro": 13
