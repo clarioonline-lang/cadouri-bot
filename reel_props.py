@@ -107,7 +107,8 @@ def main(forteaza_format=None):
     reel.INFO.write_text(json.dumps({"data": azi.isoformat(), "format": fmt, "fisier": str(reel.IESIRE),
                                      "muzica": muzica.name if muzica else None,
                                      "text_facebook": fb, "text_instagram": ig,
-                                     "produse": [p["nume"] for p in alese], "linkuri": [{"nume": p["nume"], "pret": p["pret"], "link": p["link"]} for p in alese]},
+                                     "produse": [p["nume"] for p in alese],
+                                "linkuri": [{"nume": p["nume"], "pret": p["pret"], "link": p["link"]} for p in alese]},
                                     ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Props Reel ({fmt}): {', '.join(p['nume'] for p in alese)}")
 
