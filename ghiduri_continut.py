@@ -380,14 +380,356 @@ Ceva util, puțin amuzant și imposibil de luat ca pe o aluzie. Mai jos ai 21 de
 }
 
 
+
+GHID_EL = {'slug': 'cadouri-craciun-barbati-sub-100-lei',
+ 'titlu': 'Cadouri de Crăciun pentru bărbați sub 100 de lei (pentru iubitul, soțul sau tatăl care „nu vrea nimic”)',
+ 'titlu_scurt': 'Cadouri de Crăciun pentru bărbați sub 100 lei',
+ 'titlu_seo': 'Cadouri de Crăciun pentru bărbați sub 100 lei – 22 de idei ieftine pentru iubit, soț sau tată',
+ 'descriere': 'Cadouri de Crăciun ieftine pentru bărbați, sub 100 de lei: idei pentru iubit, soț, tată sau frate. Gadgeturi utile, '
+              'pahare de whiskey, accesorii de grătar, tehnologie și cadouri amuzante, cu prețurile de azi.',
+ 'publicat': '2026-12-03',
+ 'eticheta': 'Pentru bărbați',
+ 'pret_max': 100,
+ 'intro': '\n'
+          '<p>L-ai întrebat ce își dorește de Crăciun. A ridicat din umeri și a zis „nimic, am tot ce-mi trebuie”.\n'
+          'Apoi a continuat să folosească portofelul rupt din 2015 și să deschidă berea cu bricheta.</p>\n'
+          '<p><strong>Bărbații nu „nu vor nimic”. Bărbații nu știu ce vor până nu primesc.</strong> Secretul e să alegi\n'
+          'ceva ce va folosi zilnic sau ceva ce poate arăta prietenilor cu mândrie. Mai jos ai 22 de idei sub 100 de lei,\n'
+          'împărțite pe tipul de bărbat pe care îl ai acasă.</p>\n',
+ 'test_titlu': 'Ce fel de bărbat e el?',
+ 'sectiuni': [{'id': 'practic',
+               'titlu': 'Pentru cel practic, care repară tot cu bandă adezivă',
+               'subtitlu': 'Are o cutie cu „chestii care s-ar putea să-mi trebuiască” și nu aruncă nimic.',
+               'intro': '<p>Pentru el, un cadou e bun dacă <strong>rezolvă o problemă</strong>. Nu trebuie să fie frumos, trebuie să '
+                        'meargă. (Dacă e și frumos, cu atât mai bine. Dar nu-i spune asta.)</p>',
+               'produse': [{'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Funealta-multifunctionala-ciocan-12-in-1.html'),
+                            'nume': 'Unealtă multifuncțională ciocan 12 în 1',
+                            'text': 'Ciocan, clește, cuțit, șurubelnițe, totul într-o singură unealtă. Va spune că are deja trusă de '
+                                    'scule. Pe asta o va folosi.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Flanterna-multifunctionala-de-supravietuire.html'),
+                            'nume': 'Lanternă multifuncțională de supraviețuire',
+                            'text': 'Pentru portbagaj, cort sau pana de curent de la bloc. Bărbații adoră să fie pregătiți pentru '
+                                    'apocalipsă.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fportofel-carbon-din-piele-ecologica-protectie-rfid.html'),
+                            'nume': 'Portofel cu protecție RFID',
+                            'text': 'Pentru portofelul gros cât o carte de bucate. Bonus: protejează cardurile contactless de cititoarele '
+                                    '„curioase”.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fportofel-carduri-rfid-xl.html'),
+                            'nume': 'Portofel compact pentru 14 carduri',
+                            'text': 'Pentru cel care are card de fidelitate de la toate benzinăriile din țară. Acum încap toate, '
+                                    'organizat.'}]},
+              {'id': 'whiskey',
+               'titlu': 'Pentru cel care își toarnă un whiskey vineri seara',
+               'subtitlu': 'Spune „doar un deget”. Are degete mari.',
+               'intro': '<p>Accesoriile de băut sunt cel mai sigur cadou pentru el: <strong>le folosește, le arată musafirilor și se simte '
+                        'un pic James Bond</strong>. Chiar dacă bea suc de mere.</p>',
+               'produse': [{'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcuburi-de-granit-pentru-whiskey.html'),
+                            'nume': 'Set 9 cuburi de piatră pentru whiskey',
+                            'text': 'Răcesc băutura fără să o dilueze. Le ții în congelator și scoți „gheața” care nu se topește '
+                                    'niciodată.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-4-pahare-whiskey-rotating-vertical.html'),
+                            'nume': 'Set 4 pahare de whiskey care se rotesc',
+                            'text': 'Pahare care se învârt pe masă ca un titirez. Nu știm de ce e atât de satisfăcător, dar e.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpahar-whiskey-cu-suport-trabuc.html'),
+                            'nume': 'Pahar de whiskey cu suport pentru trabuc',
+                            'text': 'Pentru momentele „mă simt ca într-un film cu mafioți”. Funcționează și fără trabuc.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-2-pahare-whiskey-costumul-lui-mos-craciun.html'),
+                            'nume': 'Set 2 pahare de whiskey „costumul lui Moș Crăciun”',
+                            'text': 'Cel mai festiv mod de a bea un pahar în seara de Ajun. Moș Crăciun ar aproba.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcarti-de-joc-aurite.html'),
+                            'nume': 'Cărți de joc placate cu aur, în cutie de lemn',
+                            'text': 'Pentru jocul de poker cu băieții. Pierde la fel de mult, dar cu mult mai mult stil.'}]},
+              {'id': 'gratar',
+               'titlu': 'Pentru maestrul grătarului',
+               'subtitlu': 'Iarna e doar o pauză între două grătare.',
+               'intro': '<p>Dacă are o părere fermă despre cărbune versus brichete, ai găsit categoria. <strong>Ustensilele de grătar se '
+                        'strică, se pierd și se „împrumută” la vecini</strong>, deci un set nou e mereu binevenit.</p>',
+               'produse': [{'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-gratar-7-ustensile-cu-husa-textila.html'),
+                            'nume': 'Set ustensile pentru grătar, 7 piese, cu husă',
+                            'text': 'Clește, spatulă, furculiță și restul, într-o husă care se închide. Gata cu căutatul spatulei prin '
+                                    'sertare în iulie.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsort-bbq-soldatul-gratarului.html'),
+                            'nume': 'Șorț de grătar „Soldatul grătarului”',
+                            'text': 'Uniforma oficială a celui care stă lângă grătar și dă sfaturi. Protejează și tricoul, nu doar '
+                                    'reputația.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsort-de-bucatarie-amuzant-king-of-the-grill.html'),
+                            'nume': 'Șorț amuzant „King of the Grill”',
+                            'text': 'Pentru regele grătarului, coroana nu e suficientă. Are nevoie și de șorț.'},
+                           {'feed': ('3gifts.ro',
+                                     'https://event.2performant.com/events/click?ad_type=product_store&unique=aqRmblpBUOPJ&aff_code=3dece1a07&campaign_unique=d7287555a'),
+                            'nume': 'Centură pentru beri cu desfăcător',
+                            'text': 'Mâinile libere pentru clește, berea la brâu. Inginerie aplicată.'}]},
+              {'id': 'tehnologie',
+               'titlu': 'Pentru gamer și pasionatul de gadgeturi',
+               'subtitlu': 'Are mai multe cabluri decât șosete. Și le știe pe toate pe nume.',
+               'intro': '<p>Aici regula e simplă: <strong>orice se încarcă la USB și luminează are șanse mari</strong>. Nu-ți face griji '
+                        'că nu înțelegi ce face. El va înțelege și îți va explica. De două ori.</p>',
+               'produse': [{'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcasti-wireless-in-ear-cu-afisaj-led-s42.html'),
+                            'nume': 'Căști wireless Bluetooth cu afișaj LED',
+                            'text': 'Căști fără fir cu ecran care arată bateria. Pentru sală, autobuz sau „lasă-mă, joc”.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fbricheta-gamer-retro-cu-incarcare-usb.html'),
+                            'nume': 'Brichetă retro de gamer, cu încărcare USB',
+                            'text': "Arată ca un controller de consolă și se încarcă la USB. Nostalgie anilor '90 în buzunar."},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fincarcator-wireless-mouse-pad.html'),
+                            'nume': 'Mouse pad cu încărcare wireless',
+                            'text': 'Pui telefonul pe mouse pad și se încarcă. Un cablu mai puțin pe birou, o ceartă mai puțin acasă.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fbig-enter-tasta-antistres.html'),
+                            'nume': 'Tasta „Big Enter” antistres',
+                            'text': 'Un buton Enter uriaș, care chiar funcționează. Pentru e-mailurile trimise cu satisfacție maximă.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fceas-led-cu-incarcare-wireless.html'),
+                            'nume': 'Ceas LED cu încărcare wireless',
+                            'text': 'Ceas de noptieră care încarcă și telefonul. Dimineața nu mai are scuza „mi s-a descărcat alarma”.'}]},
+              {'id': 'amuzant',
+               'titlu': 'Cadouri amuzante de Crăciun pentru bărbați',
+               'subtitlu': 'Pentru cel care râde la propriile glume. Cineva trebuie să o facă.',
+               'intro': '<p>Un cadou amuzant e perfect pentru frate, prieten sau iubitul care deja are tot. Regula: <strong>glumește cu '
+                        'Crăciunul, nu cu el</strong>.</p>',
+               'produse': [{'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Flenjerie-amuzanta-de-craciun-pentru-barbati.html'),
+                            'nume': 'Lenjerie amuzantă de Crăciun pentru bărbați',
+                            'text': 'Cadoul pe care îl deschide în fața familiei și se înroșește. Recomandăm deschiderea în privat.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-3-perechi-sosete-amuzante-hamburger.html'),
+                            'nume': 'Set 3 perechi de șosete „hamburger”',
+                            'text': 'Vin împachetate ca un hamburger. Nimeni nu a fost vreodată trist primind un hamburger.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-mini-golf.html'),
+                            'nume': 'Joc de petrecere mini golf cu shoturi',
+                            'text': 'Pentru seara cu prietenii de după Crăciun, când toată lumea a mâncat prea mult ca să mai danseze.'},
+                           {'feed': ('3gifts.ro',
+                                     'https://event.2performant.com/events/click?ad_type=product_store&unique=3267d919b&aff_code=3dece1a07&campaign_unique=d7287555a'),
+                            'nume': 'Halbă de bere cu sonerie',
+                            'text': 'Sună clopoțelul, vine berea. În teorie. În practică, depinde de cine e în bucătărie.'}]}],
+ 'sectiuni_utile': [{'id': 'cum-alegi',
+                     'titlu': 'Cum alegi un cadou pentru el, în 3 întrebări',
+                     'html': '\n'
+                             '<ol>\n'
+                             '  <li><strong>Ce folosește zilnic și e vechi sau stricat?</strong> Portofelul, căștile, cana de cafea. Un '
+                             'înlocuitor mai bun e cel mai sigur cadou.</li>\n'
+                             '  <li><strong>Ce face în timpul liber?</strong> Grătar, jocuri, whiskey cu prietenii, mașină. Alege un '
+                             'accesoriu pentru pasiunea lui, nu pentru a ta.</li>\n'
+                             '  <li><strong>Îi place să râdă de el însuși?</strong> Dacă da, un cadou amuzant e perfect. Dacă nu, rămâi la '
+                             'cele practice. Sigur.</li>\n'
+                             '</ol>\n'},
+                    {'id': 'cand-comanzi',
+                     'titlu': 'Până când comanzi ca să ajungă de Crăciun?',
+                     'html': '\n'
+                             '<p>Fiecare magazin are propriile termene, scrise pe pagina produsului, la livrare. Ca regulă de bun-simț:\n'
+                             '<strong>comandă până pe 15–18 decembrie</strong> pentru livrare prin curier, iar după 20 decembrie alege\n'
+                             'produsele marcate „în stoc” cu livrare în 24–48 de ore. Pentru produsele personalizate, mai devreme e mai '
+                             'bine.</p>\n'}],
+ 'faq': [('Ce cadou de Crăciun pentru iubit să aleg sub 100 de lei?',
+          'Ceva ce folosește zilnic (un portofel slim, căști wireless, un ceas cu încărcare wireless) sau ceva legat de pasiunea lui: '
+          'pahare de whiskey, ustensile de grătar, accesorii de gaming.'),
+         ('Ce cadou de Crăciun îi iau tatălui?',
+          'Taților le plac cadourile practice: o unealtă multifuncțională, o lanternă bună, un set de grătar sau pahare de whiskey. Dacă '
+          'are simțul umorului, adaugă un mic cadou amuzant.'),
+         ('Ce să nu-i iei unui bărbat de Crăciun?',
+          'Parfum ales la întâmplare, haine fără să știi mărimea și „ceva pentru casă” care e de fapt pentru tine. Și orice care sugerează '
+          'că ar trebui să slăbească.'),
+         ('Până când comand ca să ajungă de Crăciun?',
+          'Ideal până pe 15–18 decembrie pentru livrare prin curier. După 20 decembrie, alege produse în stoc cu livrare în 24–48 de ore '
+          'și verifică termenul pe pagina magazinului.')],
+ 'biletele': ['Ai zis că nu vrei nimic. Am ignorat. Cu drag.',
+              'Pentru bărbatul care repară tot. Acum ai cu ce.',
+              'Moș Crăciun a zis că ai fost cuminte. Eu am zis că exagerează. Am negociat la ăsta.',
+              'Ca să nu mai deschizi berea cu bricheta. Te rog.',
+              'Pentru cel mai bun tată: a fost greu să găsesc ceva la fel de bun ca glumele tale. Glumesc.',
+              'Instrucțiuni: deschide, zâmbește, spune „nu trebuia”. Apoi folosește-l zilnic.',
+              'Pentru frate-meu, care mi-a stricat jucăriile în 1998. Te-am iertat. Aproape.',
+              'Un mic cadou pentru omul care face grătarul, duce gunoiul și găsește telecomanda.'],
+ 'manual': {},
+ 'emag': ('Mai multe idei pentru el pe eMAG', 'https://l.profitshare.ro/l/17585458')}
+
+
+GHID_COPII = {'slug': 'cadouri-craciun-copii-sub-100-lei',
+ 'titlu': 'Cadouri de Crăciun pentru copii sub 100 de lei (care nu ajung sub pat după o oră)',
+ 'titlu_scurt': 'Cadouri de Crăciun pentru copii sub 100 lei',
+ 'titlu_seo': 'Cadouri de Crăciun pentru copii sub 100 lei – idei pe vârste, pentru băieți și fete',
+ 'descriere': 'Cadouri de Crăciun pentru copii sub 100 de lei, pe vârste (3–5, 6–8, 9–12 ani), pentru băieți și fete: pături care '
+              'strălucesc în întuneric, jocuri creative, puzzle-uri și jocuri logice, cu prețurile de azi.',
+ 'publicat': '2026-12-03',
+ 'eticheta': 'Pentru copii',
+ 'pret_max': 100,
+ 'intro': '\n'
+          '<p>Orice părinte cunoaște scena: copilul deschide cadoul scump, se uită la el 3 minute, apoi se joacă două ore cu cutia.\n'
+          'Nu e vina ta. E legea universului.</p>\n'
+          '<p>Totuși, există cadouri care rezistă mai mult decât ambalajul. <strong>Cele care fac ceva: strălucesc, se construiesc,\n'
+          'se desenează, se rezolvă.</strong> Mai jos ai 16 idei sub 100 de lei, care țin copilul ocupat după masa de Crăciun\n'
+          '(și îți dau ție 20 de minute de liniște).</p>\n',
+ 'test_titlu': 'Pentru ce copil cauți?',
+ 'sectiuni': [{'id': 'seara',
+               'titlu': 'Pentru copilul care nu vrea să se culce',
+               'subtitlu': '„Încă cinci minute” durează, la el, aproximativ o oră și jumătate.',
+               'intro': '<p>Ce strălucește în întuneric transformă culcarea din negociere în aventură. <strong>Pături și lămpi care '
+                        'luminează seara</strong>: cel mai bun aliat al părinților obosiți.</p>',
+               'produse': [{'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-dinozauri-flanel-130-x-150-cm.html'),
+                            'nume': 'Pătură fosforescentă cu dinozauri',
+                            'text': 'Ziua e o pătură moale, seara dinozaurii strălucesc. Copilul merge singur la culcare, „să vadă dacă '
+                                    's-au aprins”.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-astronauti-flanel-130-x-150-cm.html'),
+                            'nume': 'Pătură fosforescentă cu astronauți',
+                            'text': 'Pentru viitorul cosmonaut. Stelele de pe pătură strălucesc în întuneric, deci se poate adormi „în '
+                                    'spațiu”.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-unicorni-flanel-130-x-150-cm.html'),
+                            'nume': 'Pătură fosforescentă cu unicorni',
+                            'text': 'Unicorni care strălucesc noaptea. Nu cunoaștem copil care să refuze asta.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsticker-decorativ-luna-n-casa-editie-fosforescenta.html'),
+                            'nume': 'Lună magică fosforescentă pentru tavan',
+                            'text': 'Se lipește pe tavan și strălucește noaptea. Cel mai ieftin mod de a muta luna în camera copilului.'},
+                           {'feed': ('Giftspot.ro',
+                                     'https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fmini-lampa-in-forma-de-caine%2F'),
+                            'nume': 'Mini lampă în formă de cățel',
+                            'text': 'Lampă de veghe pentru copilul care vrea un cățel. Nu trebuie plimbat, nu roade papucii.'}]},
+              {'id': 'creativ',
+               'titlu': 'Pentru micul artist',
+               'subtitlu': 'Pereții casei tale au fost deja „decorați”. Hai să-i dăm altceva.',
+               'intro': '<p>Cadourile creative țin copilul ocupat ore întregi și <strong>nu au nevoie de ecran</strong>. Bonus: rezultatul '
+                        'ajunge pe frigider, nu pe tapet.</p>',
+               'produse': [{'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftableta-pentru-desenat-led-ligh-a4-ultra-subtire.html'),
+                            'nume': 'Tabletă luminoasă A4 pentru desen',
+                            'text': 'Pui o imagine dedesubt, lumina o face vizibilă prin foaie, iar copilul o desenează. Rezultat: „uite '
+                                    'ce-am desenat SINGUR!”.'},
+                           {'feed': ('Giftspot.ro',
+                                     'https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Ftableta-grafica-pentru-desen%2F'),
+                            'nume': 'Tabletă grafică LCD pentru desen',
+                            'text': 'Desenează cu un creion pe ecran, apoi ștergi cu un buton. Zero hârtie, zero carioci uscate, zero '
+                                    'pereți desenați.'},
+                           {'feed': ('Giftspot.ro',
+                                     'https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fset-creativ-origami%2F'),
+                            'nume': 'Set creativ de origami',
+                            'text': 'Hârtie colorată și instrucțiuni: o după-amiază întreagă fără ecrane. Te învață și pe tine să faci o '
+                                    'broască.'},
+                           {'feed': ('Giftspot.ro',
+                                     'https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fkit-bratari-de-yoga-diy%2F'),
+                            'nume': 'Kit pentru brățări DIY',
+                            'text': 'Pentru copilul care vrea să facă brățări pentru toată clasa. Și pentru bunica. Și pentru pisică.'}]},
+              {'id': 'minte',
+               'titlu': 'Pentru micul geniu (sau cel care întreabă „de ce?” de 200 de ori pe zi)',
+               'subtitlu': 'Ți-a explicat deja cum funcționează un vulcan. Corect.',
+               'intro': '<p>Puzzle-urile și jocurile logice sunt cadoul preferat al părinților: <strong>copilul se distrează, iar creierul '
+                        'lucrează fără să observe</strong>.</p>',
+               'produse': [{'feed': ('Hotpick.ro',
+                                     'https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Flabirint-din-lemn-3d-the-castle-maze'),
+                            'nume': 'Labirint 3D „Castelul”',
+                            'text': 'Ghidezi bila prin labirintul din interiorul unui cub. Imposibil de lăsat din mână, pentru copii și '
+                                    'adulți deopotrivă.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcub-puzzle-transformabil-3d-cu-mecanism-de-deschidere.html'),
+                            'nume': 'Cub puzzle 3D transformabil',
+                            'text': 'Se deschide și se transformă în alte forme. Ține mâinile ocupate la drum lung sau la masa cu '
+                                    'musafiri.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-logic-sudoku-din-lemn.html'),
+                            'nume': 'Joc Sudoku din lemn',
+                            'text': 'Sudoku cu piese de lemn, fără creion și fără gumă. Pentru copilul de peste 6 ani care iubește '
+                                    'provocările.'},
+                           {'feed': ('Hotpick.ro',
+                                     'https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fset-puzzle-300-piese-si-carte-cities-of-the-world'),
+                            'nume': 'Puzzle de 300 de piese + carte „Orașele lumii”',
+                            'text': 'Puzzle-ul îl construiește, cartea îi spune povestea fiecărui oraș. În engleză, deci învață și limba '
+                                    'pe nesimțite.'}]},
+              {'id': 'aventura',
+               'titlu': 'Pentru micul aventurier',
+               'subtitlu': 'Pentru el, curtea blocului e o junglă neexplorată.',
+               'intro': '<p>Copiii care nu stau locului au nevoie de <strong>cadouri cu care să plece în misiune</strong>. Funcționează în '
+                        'parc, în excursie și, sincer, și în sufragerie.</p>',
+               'produse': [{'feed': ('Giftspot.ro',
+                                     'https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fwalkie-talkie-pentru-copii%2F'),
+                            'nume': 'Stații walkie-talkie pentru copii',
+                            'text': 'Două stații, doi copii, o misiune secretă. Comunicarea din camera de alături devine brusc super '
+                                    'importantă.'},
+                           {'feed': ('Giftspot.ro',
+                                     'https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Flanterna-de-mana-pentru-copii-pisica%2F'),
+                            'nume': 'Lanternă de mână pentru copii, în formă de pisică',
+                            'text': 'Pentru explorat sub pat, în cort sau în debara. Lumina are formă de pisică, deci monștrii fug '
+                                    'instant.'},
+                           {'feed': ('Mindblower.ro',
+                                     'https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fmini-lanterna-portabila-multifunctionala.html'),
+                            'nume': 'Mini lanternă portabilă multifuncțională',
+                            'text': 'Mică, puternică și perfectă pentru excursii. Copilul se simte un adevărat explorator.'}]}],
+ 'sectiuni_utile': [{'id': 'pe-varste',
+                     'titlu': 'Cadouri de Crăciun pentru copii, pe vârste: 3–5, 6–8 și 9–12 ani',
+                     'html': """
+<h3>Copii de 3–5 ani (grădiniță)</h3>
+<p>La vârsta asta contează să fie <strong>moale, luminos și sigur</strong>: pături care strălucesc în întuneric, lămpi de veghe,
+lună fosforescentă pentru tavan, tablete luminoase de desen. Evită piesele mici. Merg la fel de bine pentru băieți și pentru fete.</p>
+<h3>Copii de 6–8 ani</h3>
+<p>Vârsta la care vor să facă totul „singuri”: <strong>kituri creative</strong> (origami, brățări), tablete grafice pentru desen,
+stații walkie-talkie. Pentru băieții de 7–8 ani, walkie-talkie-ul și lanterna câștigă aproape mereu; fetițele de 6–7 ani
+iubesc kiturile de brățări și pătura cu unicorni. (Dar nu-i lua copilului nimic doar pentru că „e de fete” sau „e de băieți”: întreabă-l ce-i place.)</p>
+<h3>Copii de 9–12 ani</h3>
+<p>Le place provocarea și să-ți arate că au reușit: <strong>puzzle-uri 3D, labirinturi, Sudoku din lemn, puzzle-uri de 300 de piese</strong>.
+Pentru un băiat de 10 ani sau o fată de 10 ani, un joc logic bate aproape orice jucărie clasică.</p>
+<p>Verifică mereu vârsta minimă scrisă de producător pe pagina produsului, mai ales pentru copiii sub 3 ani.</p>
+"""},
+                    {'id': 'cand-comanzi',
+                     'titlu': 'Până când comanzi ca să ajungă sub brad?',
+                     'html': '\n'
+                             '<p>Fiecare magazin are propriile termene, scrise pe pagina produsului, la livrare. Ca regulă de bun-simț:\n'
+                             '<strong>comandă până pe 15–18 decembrie</strong> pentru livrare prin curier, iar după 20 decembrie alege\n'
+                             'produsele marcate „în stoc” cu livrare în 24–48 de ore. Și ascunde coletul bine: copiii găsesc tot.</p>\n'}],
+ 'faq': [('Ce cadou de Crăciun iau unui copil sub 100 de lei?',
+          'Cadourile care fac ceva țin cel mai mult: o pătură care strălucește în întuneric, o tabletă de desen, un puzzle 3D sau stații '
+          'walkie-talkie. Alege după ce îi place copilului: să creeze, să rezolve sau să exploreze.'),
+         ('Ce cadou de Crăciun iau unui copil de 4–5 ani?',
+          'Lămpi de veghe, pături fosforescente, tablete luminoase pentru desen și jocuri simple fără piese mici. Verifică întotdeauna '
+          'vârsta minimă recomandată de producător.'),
+         ('Ce cadou de Crăciun iau unui băiat de 10 ani?',
+          'Jocuri care îl provoacă: un labirint 3D, un cub puzzle transformabil, un Sudoku din lemn sau un puzzle de 300 de piese. '
+          'Dacă e mai activ, stațiile walkie-talkie sunt un câștig sigur.'),
+         ('Ce cadou de Crăciun iau unei fetițe de 7 ani?',
+          'Un kit de brățări DIY, o tabletă luminoasă pentru desen sau o pătură care strălucește în întuneric (cu unicorni sau cu lună). '
+          'Cel mai bine e să alegi după ce îi place ei: să creeze, să citească sau să exploreze.'),
+         ('Cum aleg un cadou fără ecran pentru copii?',
+          'Caută jocuri creative (origami, brățări, desen), puzzle-uri și jocuri logice sau jucării de explorat (lanterne, walkie-talkie). '
+          'Țin copilul ocupat la fel de mult și nu ai negocieri pentru „încă un episod”.'),
+         ('Până când comand ca să ajungă de Crăciun?',
+          'Ideal până pe 15–18 decembrie pentru livrare prin curier. După 20 decembrie, alege produse în stoc cu livrare în 24–48 de '
+          'ore.')],
+ 'biletele': ['Moș Crăciun a citit scrisoarea. A zis că ai fost cuminte. Aproape tot anul.',
+              'De la Moș Crăciun, care știe că ai mâncat broccoli. O dată. Dar contează.',
+              'Pentru cel mai curajos explorator. Ai grijă la monștrii de sub pat.',
+              'Renii au zburat toată noaptea ca să ajungă cadoul la tine. Spune-le mulțumesc.',
+              'Pentru micul artist: te rog, desenează pe asta, nu pe perete. Cu drag, mami și tati.',
+              'Moș Crăciun a zis că poți să te joci cu el imediat. După ce mănânci.',
+              'Pentru copilul care a pus cel mai frumos glob în brad. Și a spart doar unul.',
+              'Știm că o să te joci și cu cutia. E inclusă gratuit.'],
+ 'manual': {},
+ 'emag': ('Mai multe cadouri pentru copii pe eMAG', 'https://l.profitshare.ro/l/17585459')}
+
 GHIDURI = [
     GHID_MOS_NICOLAE,
     GHID_SECRET_SANTA,
+    GHID_EL,
+    GHID_COPII,
     {
         "slug": "cadouri-craciun-sub-100-lei-pentru-ea",
         "titlu": "Cadouri de Crăciun sub 100 de lei pentru ea (care nu arată deloc a 100 de lei)",
         "titlu_scurt": "Cadouri de Crăciun sub 100 lei pentru ea",
-        "titlu_seo": "Cadouri de Crăciun sub 100 lei pentru ea – 20 de idei care par scumpe",
+        "titlu_seo": "Cadouri de Crăciun pentru femei sub 100 lei – 20 de idei pentru ea care par scumpe",
         "descriere": "Idei de cadouri de Crăciun sub 100 de lei pentru iubită, soție, mamă sau colegă: bijuterii, "
                      "răsfăț și lucruri utile, alese pe tipuri de femei. Plus cum afli mărimea inelului fără să te dai de gol.",
         "publicat": "2026-11-28",
