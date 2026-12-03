@@ -120,6 +120,20 @@ def main():
         banda_supra = "Ghid de Crăciun"
         banda_titlu = "Cadouri de Crăciun sub 100 lei pentru ea"
         banda_text = "20 de idei pe tipuri de femei, plus cum afli mărimea inelului fără să te dai de gol →"
+    # celelalte ghiduri, ca linkuri pe prima pagina (Google considera importante paginile legate de aici)
+    try:
+        from ghiduri_continut import GHIDURI
+    except Exception:
+        GHIDURI = []
+    def ghid_activ(g):
+        if "mos-nicolae" in g["slug"]:
+            return azi.month == 11 or (azi.month == 12 and azi.day <= 6)
+        return True
+    ghiduri_alte = [g for g in GHIDURI if ghid_activ(g) and f"ghiduri/{g['slug']}.html" != banda_link]
+    ghiduri_html = "".join(
+        f'<a class="ghid-mic" href="ghiduri/{e(g["slug"])}.html"><span class="ghid-mic-eticheta">{e(g.get("eticheta", "Ghid"))}</span>'
+        f'<span class="ghid-mic-titlu">{e(g["titlu_scurt"])}</span><span class="ghid-mic-vezi">Vezi ideile →</span></a>'
+        for g in ghiduri_alte)
     carduri = "".join(card(p) for p in restul)
     emag_butoane = "".join(f'\n    <a href="{e(u)}" target="_blank" rel="sponsored noopener"><span>{e(t)}</span><span class="sageata">→</span></a>'
                            for t, u in EMAG)
@@ -244,6 +258,14 @@ def main():
   .ghid-banda-titlu {{ display:block; font-family:var(--serif); font-size:clamp(26px,3.5vw,36px); line-height:1.2; margin-bottom:8px; }}
   .ghid-banda-text {{ display:block; color:#e9d6c2; font-size:16px; }}
   .ghid-banda:hover {{ background:var(--visiniu-inchis); }}
+  .ghiduri-titlu {{ font-size:clamp(22px,2.6vw,28px); margin:34px 0 16px; }}
+  .ghiduri-grila {{ display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:16px; }}
+  .ghid-mic {{ display:flex; flex-direction:column; gap:8px; padding:20px 22px; border-radius:18px; border:1px solid var(--linie2);
+              background:var(--hartie); color:inherit; text-decoration:none; }}
+  .ghid-mic:hover {{ border-color:var(--visiniu); }}
+  .ghid-mic-eticheta {{ font-size:12px; letter-spacing:1.5px; text-transform:uppercase; color:var(--auriu, #8a6a2f); font-weight:600; }}
+  .ghid-mic-titlu {{ font-family:var(--serif); font-size:20px; line-height:1.25; }}
+  .ghid-mic-vezi {{ margin-top:auto; font-size:14px; color:var(--visiniu); font-weight:600; }}
   .emag {{ padding-top:20px; padding-bottom:40px; }}
   .emag-grila {{ display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:14px; }}
   .emag-grila a {{ display:flex; justify-content:space-between; align-items:center; background:var(--hartie); border:1px solid var(--linie2);
@@ -353,6 +375,8 @@ def main():
     <span class="ghid-banda-titlu">{banda_titlu}</span>
     <span class="ghid-banda-text">{banda_text}</span>
   </a>
+  <h2 class="ghiduri-titlu">Ghiduri de cadouri pe care le actualizăm zilnic</h2>
+  <div class="ghiduri-grila">{ghiduri_html}</div>
 </section>
 
 <section id="emag" class="zona emag">
