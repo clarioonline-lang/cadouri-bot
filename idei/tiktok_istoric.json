@@ -3,7 +3,7 @@
   "el100": 1,
   "tot100": 1,
   "ea100": 1,
-  "mos50": 2
+  "mos50": 3
  },
  "folosite": {
   "3gifts.ro|GM5903181016790": "2026-11-28",
@@ -45,8 +45,16 @@
   "Mindblower.ro|4152": "2026-12-02",
   "Hotpick.ro|97081": "2026-12-02",
   "Hotpick.ro|96799": "2026-12-02",
-  "Giftspot.ro|TOPPERKIT1": "2026-12-02"
+  "Giftspot.ro|TOPPERKIT1": "2026-12-02",
+  "Mindblower.ro|3585": "2026-12-03",
+  "Hotpick.ro|96046": "2026-12-03",
+  "Hotpick.ro|96781": "2026-12-03",
+  "3gifts.ro|OB-93/2087-Z1 E": "2026-12-03",
+  "Giftspot.ro|31175": "2026-12-03",
+  "Giftspot.ro|P06C04": "2026-12-03",
+  "3gifts.ro|GM_5903181010545 E": "2026-12-03",
+  "Mindblower.ro|343": "2026-12-03"
  },
- "ultima_zi": "2026-12-02",
+ "ultima_zi": "2026-12-03",
  "ultima_tema": "mos50"
 }
