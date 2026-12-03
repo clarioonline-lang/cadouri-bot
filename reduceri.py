@@ -106,6 +106,12 @@ PAGINA = """<!DOCTYPE html>
 <meta name="description" content="Coduri de reducere verificate și cele mai mari reduceri de azi la cadouri sub 200 de lei, din magazine românești. Actualizat zilnic.">
 <meta name="theme-color" content="#f7f1e8">
 <link rel="canonical" href="https://cadouripebuget.online/reduceri/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:url" content="https://cadouripebuget.online/reduceri/">
+<meta property="og:title" content="Coduri de reducere la cadouri ({luna})">
+<meta property="og:description" content="Coduri active și cele mai mari reduceri de azi la cadouri sub 200 de lei. Codurile expirate dispar singure.">
+<meta property="og:image" content="https://cadouripebuget.online/imagini/postare-1.jpg">
 <link rel="preload" href="../fonturi/playfair.woff2" as="font" type="font/woff2" crossorigin>
 {stil}
 <style>
