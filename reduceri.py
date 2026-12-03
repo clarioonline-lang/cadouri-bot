@@ -155,7 +155,8 @@ PAGINA = """<!DOCTYPE html>
   <h2>Cele mai mari reduceri de azi, sub 200 de lei</h2>
   <div class="grila" style="margin-top:26px">{produse}</div>
   <p class="nota">Prețurile și reducerile sunt cele afișate de magazine azi și se pot schimba. Unele linkuri sunt de afiliere: dacă cumperi prin ele, primim un mic comision, fără niciun cost în plus pentru tine. Codurile se aplică în coșul magazinului, conform condițiilor fiecărei promoții.</p>
-  <p style="margin:-40px 0 70px"><a class="buton" href="../cautare/">Caută alt cadou →</a></p>
+  <p style="margin:-40px 0 24px"><a class="buton" href="../cautare/">Caută alt cadou →</a></p>
+  <p class="nota" style="margin-top:0">Ghidurile noastre de Crăciun: {ghiduri}</p>
 </section>
 
 {subsol}
@@ -178,12 +179,18 @@ def main():
     produse = top_reduceri()
     bloc_promotii = (f'<div class="promotii">{"".join(card_promotie(p, azi) for p in promotii)}</div>' if promotii
                      else '<p class="gol">Acum nu avem coduri active. Revino curând: le adăugăm imediat ce magazinele le lansează.</p>')
+    try:
+        from ghiduri_continut import GHIDURI
+    except Exception:
+        GHIDURI = []
+    ghiduri = " · ".join(f'<a href="../ghiduri/{e(g["slug"])}.html">{e(g["titlu_scurt"])}</a>'
+                         for g in GHIDURI if "mos-nicolae" not in g["slug"])
     stil, antet, subsol = bucati_din_index()
     IESIRE.mkdir(parents=True, exist_ok=True)
     luni_lungi = ["ianuarie", "februarie", "martie", "aprilie", "mai", "iunie", "iulie", "august",
                   "septembrie", "octombrie", "noiembrie", "decembrie"]
     (IESIRE / "index.html").write_text(PAGINA.format(
-        stil=stil, antet=antet, subsol=subsol, promotii=bloc_promotii,
+        stil=stil, antet=antet, subsol=subsol, promotii=bloc_promotii, ghiduri=ghiduri,
         produse="".join(card_produs(r) for r in produse),
         azi=f"{azi.day} {luni_lungi[azi.month - 1]} {azi.year}",
         luna=f"{luni_lungi[azi.month - 1]} {azi.year}"), encoding="utf-8")
