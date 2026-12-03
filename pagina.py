@@ -131,10 +131,24 @@ def main():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name='profitshareid' content='22c6ef787053676c47d6e124210c3dd5' />
 <meta name='profitshareid' content='92b8226f14e19abefdc952a064be6a1f' />
-<title>Cadouri pe Buget – cadoul potrivit, la prețul potrivit</title>
-<meta name="description" content="În fiecare dimineață, 10 cadouri reduse între 30 și 200 de lei, din magazine românești.">
-<meta property="og:title" content="Cadouri pe Buget – ideile de azi">
-<meta property="og:description" content="10 cadouri reduse, alese în fiecare dimineață.">
+<title>Idei de cadouri ieftine sub 50, 100 și 200 lei, reduse azi | Cadouri pe Buget</title>
+<meta name="description" content="Idei de cadouri ieftine din magazine românești: în fiecare dimineață alegem 10 cadouri reduse sub 50, 100 și 200 de lei. Plus coduri de reducere și căutare în mii de produse.">
+<link rel="canonical" href="https://cadouripebuget.online/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cadouri pe Buget">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:url" content="https://cadouripebuget.online/">
+<meta property="og:title" content="Cadouri pe Buget – 10 cadouri reduse, alese azi">
+<meta property="og:description" content="Idei de cadouri sub 50, 100 și 200 de lei, alese în fiecare dimineață din magazine românești.">
+<meta property="og:image" content="https://cadouripebuget.online/imagini/postare-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{{"@context":"https://schema.org","@graph":[
+{{"@type":"WebSite","@id":"https://cadouripebuget.online/#site","url":"https://cadouripebuget.online/","name":"Cadouri pe Buget","inLanguage":"ro-RO",
+"potentialAction":{{"@type":"SearchAction","target":{{"@type":"EntryPoint","urlTemplate":"https://cadouripebuget.online/cautare/?q={{search_term_string}}"}},"query-input":"required name=search_term_string"}}}},
+{{"@type":"Organization","@id":"https://cadouripebuget.online/#org","name":"Cadouri pe Buget","url":"https://cadouripebuget.online/",
+"sameAs":["https://www.facebook.com/profile.php?id=61596931285889"]}}]}}
+</script>
 <meta name="theme-color" content="#f7f1e8">
 <link rel="preload" href="fonturi/playfair.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -276,6 +290,7 @@ def main():
     <nav>
       <a href="#idei">Ideile de azi</a>
       <a href="cautare/">Caută</a>
+      <a href="reduceri/">Reduceri</a>
       <a href="#bugete">Pe bugete</a>
       <a href="#emag">eMAG</a>
       <a href="ghiduri/">Ghiduri</a>
