@@ -298,7 +298,8 @@ def pagina_index(ghiduri, carduri_info):
 
 def sitemap(ghiduri):
     azi = date.today().isoformat()
-    urls = [(f"{SITE}/", "daily", "1.0"), (f"{SITE}/ghiduri/", "weekly", "0.9")]
+    urls = [(f"{SITE}/", "daily", "1.0"), (f"{SITE}/reduceri/", "daily", "0.9"),
+            (f"{SITE}/ghiduri/", "weekly", "0.9"), (f"{SITE}/cautare/", "weekly", "0.6")]
     urls += [(f"{SITE}/ghiduri/{g['slug']}.html", "daily", "0.8") for g in ghiduri]
     urls += [(f"{SITE}/informatii-legale.html", "yearly", "0.2"), (f"{SITE}/confidentialitate.html", "yearly", "0.2")]
     corp = "".join(f"<url><loc>{u}</loc><lastmod>{azi}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>"
