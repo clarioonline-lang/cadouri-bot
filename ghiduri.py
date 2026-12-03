@@ -45,6 +45,7 @@ def incarca_feeduri():
     index = {}
     for p in produse:
         index[(p["magazin"].strip(), str(p["cod"]).strip())] = p
+        index[(p["magazin"].strip(), p["link"].strip())] = p   # ghidurile pot indica produsul si prin linkul lui
     return index
 
 
