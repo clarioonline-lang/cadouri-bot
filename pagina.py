@@ -156,6 +156,7 @@ def main():
 <meta property="og:description" content="Idei de cadouri sub 50, 100 și 200 de lei, alese în fiecare dimineață din magazine românești.">
 <meta property="og:image" content="https://cadouripebuget.online/imagini/postare-1.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="p:domain_verify" content="f842640ff9c1699290b9f1dbfd2ac640"/>
 <script type="application/ld+json">
 {{"@context":"https://schema.org","@graph":[
 {{"@type":"WebSite","@id":"https://cadouripebuget.online/#site","url":"https://cadouripebuget.online/","name":"Cadouri pe Buget","inLanguage":"ro-RO",
