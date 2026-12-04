@@ -316,7 +316,6 @@ def main():
       <a href="cautare/">Caută</a>
       <a href="reduceri/">Reduceri</a>
       <a href="#bugete">Pe bugete</a>
-      <a href="#emag">eMAG</a>
       <a href="ghiduri/">Ghiduri</a>
       <a href="#lista">Lista săptămânală</a>
       <a href="#despre">Despre</a>
@@ -380,15 +379,6 @@ def main():
   </a>
   <h2 class="ghiduri-titlu">Ghiduri de cadouri pe care le actualizăm zilnic</h2>
   <div class="ghiduri-grila">{ghiduri_html}</div>
-</section>
-
-<section id="emag" class="zona emag">
-  <div class="titlu-sectiune">
-    <h2>Caută direct pe eMAG</h2>
-    <p>Mii de idei de cadouri, cu livrare rapidă</p>
-  </div>
-  <div class="emag-grila">{emag_butoane}
-  </div>
 </section>
 
 <section id="lista" class="zona lista">
