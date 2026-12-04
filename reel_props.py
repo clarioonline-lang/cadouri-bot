@@ -100,6 +100,19 @@ def main(forteaza_format=None):
                              for k, (p, img) in enumerate(zip(trei, poze))]}
         corp = reel.lista_text(trei)
 
+    # Seria „X zile până la Crăciun” (5–24 decembrie): banner cu numărătoarea + text care cheamă la urmărire
+    zile = (date(azi.year, 12, 25) - azi).days
+    if 1 <= zile <= 20:
+        if zile == 1:
+            props["banner"] = ["Mâine e Crăciunul.", "Ultima zi!"]
+            serie = "🎄 Ultima zi din serie · Mâine e Crăciunul!"
+        else:
+            nr = f"{zile} de zile" if zile >= 20 else f"{zile} zile"
+            props["banner"] = [f"Mai sunt {nr}", "până la Crăciun"]
+            serie = f"🎄 Ziua {21 - zile}/20 · Mai sunt {nr} până la Crăciun"
+        indemn = f"{serie}\n{indemn}"
+        corp = f"{corp}\n\n🔔 Urmărește-ne: în fiecare zi, până pe 24, 3 cadouri noi sub buget."
+
     props["muzica"] = "azi/muzica.m4a" if muzica else None
     (AZI_DIR / "props.json").write_text(json.dumps(props, ensure_ascii=False, indent=2), encoding="utf-8")
 
