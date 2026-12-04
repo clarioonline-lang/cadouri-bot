@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-03",
+ "actualizat": "2026-12-04",
  "destinatii": {
   "https://l.profitshare.ro/l/17309362": "https://www.perfectbijoux.ro/cumpara/inel-tennis-luciana-7750291",
   "https://l.profitshare.ro/l/17309366": "https://www.perfectbijoux.ro/cumpara/cercei-cu-perle-mira-7750304",
@@ -52,6 +52,32 @@
    ],
    "retea": "Profitshare",
    "dest": "https://www.emag.ro/search/cadouri+secret+santa",
+   "cod": 511,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (511)",
+   "zile_eroare": 0
+  },
+  "https://l.profitshare.ro/l/17585458": {
+   "nume": "Mai multe idei pentru el pe eMAG",
+   "unde": [
+    "ghid cadouri-craciun-barbati-sub-100-lei",
+    "prima pagină"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://www.emag.ro/search/cadouri+pentru+el",
+   "cod": 511,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (511)",
+   "zile_eroare": 0
+  },
+  "https://l.profitshare.ro/l/17585459": {
+   "nume": "Mai multe cadouri pentru copii pe eMAG",
+   "unde": [
+    "ghid cadouri-craciun-copii-sub-100-lei",
+    "prima pagină"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://www.emag.ro/search/cadouri+copii",
    "cod": 511,
    "stare": "blocat",
    "motiv": "magazinul nu lasă verificarea automată (511)",
@@ -164,30 +190,6 @@
    "motiv": "magazinul nu lasă verificarea automată (511)",
    "zile_eroare": 0
   },
-  "https://l.profitshare.ro/l/17585458": {
-   "nume": "eMAG Pentru el",
-   "unde": [
-    "prima pagină"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://www.emag.ro/search/cadouri+pentru+el",
-   "cod": 511,
-   "stare": "blocat",
-   "motiv": "magazinul nu lasă verificarea automată (511)",
-   "zile_eroare": 0
-  },
-  "https://l.profitshare.ro/l/17585459": {
-   "nume": "eMAG Pentru copii",
-   "unde": [
-    "prima pagină"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://www.emag.ro/search/cadouri+copii",
-   "cod": 511,
-   "stare": "blocat",
-   "motiv": "magazinul nu lasă verificarea automată (511)",
-   "zile_eroare": 0
-  },
   "https://l.profitshare.ro/l/17585462": {
    "nume": "eMAG Coșuri cadou",
    "unde": [
@@ -200,117 +202,117 @@
    "motiv": "magazinul nu lasă verificarea automată (511)",
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-dinozauri-flanel-130-x-150-cm.html": {
-   "nume": "Patura Fosforescenta cu Dinozauri Flanel 130 x 150 cm",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftermos-tata-superhero.html": {
+   "nume": "Termos Tata Superhero",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/patura-fosforescenta-cu-dinozauri-flanel-130-x-150-cm.html",
+   "dest": "https://mindblower.ro/termos-tata-superhero.html",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 63.9,
+   "zile_eroare": 0
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-iubitorul-de-gatit.html": {
+   "nume": "Pachet Cadou pentru Iubitorul de Gatit",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://mindblower.ro/pachet-cadou-pentru-iubitorul-de-gatit.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
    "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-3-perechi-sosete-amuzante-hamburger.html": {
-   "nume": "Set 3 perechi sosete amuzante hamburger",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-bufnite-flanel-130-x-150-cm.html": {
+   "nume": "Patura Fosforescenta cu Bufnite Flanel 130 x 150 cm",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/set-3-perechi-sosete-amuzante-hamburger.html",
+   "dest": "https://mindblower.ro/patura-fosforescenta-cu-bufnite-flanel-130-x-150-cm.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
    "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-2-chei-multifunctionale-fulg-de-nea.html": {
-   "nume": "Set 2 Chei Multifunctionale Fulg de Nea",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-pentru-manichiura-si-pedichiura-pentru-barbati-18-piese.html": {
+   "nume": "Set pentru manichiura si pedichiura pentru barbati, 18 piese",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/set-2-chei-multifunctionale-fulg-de-nea.html",
+   "dest": "https://mindblower.ro/set-pentru-manichiura-si-pedichiura-pentru-barbati-18-piese.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
    "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpahar-sampanie-din-otel-inoxidabil-silver.html": {
-   "nume": "Pahar sampanie din Otel inoxidabil Silver",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=qjZcz3j-qB40&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Ghiozdan TALLINN",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=xW_MMLdyBcvb&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Organizator de frigider reglabil Friwer  SET 2 bucati",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=6ca71d7f6&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Seif dictionar",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=3e073481d&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Suport metalic in forma de Violoncel pentru 4 sticle si 2 pahare",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ffierbator-apa-ts-499-1-7-l": {
+   "nume": "Fierbator apa TS-499, 1,7 L",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/pahar-sampanie-din-otel-inoxidabil-silver.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 56.9,
-   "zile_eroare": 0
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=7268a6608&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Set Golf pentru toaleta",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=959697e2a&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Decantor cu 2 pahare in forma de diamant",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=xkLE-O1KhetY&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Suport  3 sticle de vin din bambus personalizat",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=7f22c779e&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Umbrela in forma de sticla Bere",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Faeroterma-domo-do7324f-2000-w": {
-   "nume": "Aeroterma Domo DO7324F, 2000 W",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://hotpick.ro/aeroterma-domo-do7324f-2000-w",
+   "dest": "https://hotpick.ro/fierbator-apa-ts-499-1-7-l",
    "cod": 451,
    "stare": "eroare",
    "motiv": "eroare 451",
    "zile_eroare": 1
   },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fprajitor-de-paine-crispo-900-w-rosu": {
-   "nume": "Prajitor de paine Crispo, 900 W, Rosu",
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fperna-electrica-adler-ad-7415": {
+   "nume": "Perna electrica Adler AD 7415",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://hotpick.ro/prajitor-de-paine-crispo-900-w-rosu",
+   "dest": "https://hotpick.ro/perna-electrica-adler-ad-7415",
    "cod": 451,
    "stare": "eroare",
    "motiv": "eroare 451",
@@ -764,7 +766,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 180.0,
+   "pret": 173.0,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=0099d91f4&redirect_to=https%3A%2F%2Fwww.glowmania.ro%2Flampi-cu-lava-si-glitter%2F12433-lampa-de-veghe-magma-efect-tornada-led-rgb-006w-355-cm-alimentare-duala-28019.html": {
@@ -1001,12 +1003,12 @@
   }
  },
  "feed": {
-  "Mindblower.ro": 601,
+  "Mindblower.ro": 580,
   "Giftspot.ro": 383,
   "Evrik.ro": 52,
-  "3gifts.ro": 1505,
+  "3gifts.ro": 1503,
+  "Hotpick.ro": 664,
   "Startdecor.ro": 2927,
-  "Hotpick.ro": 661,
   "Watch24.ro": 11
  }
 }

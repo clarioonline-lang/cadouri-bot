@@ -1,18 +1,30 @@
 {
-  "data": "2026-12-03",
-  "format": "ghiceste",
+  "data": "2026-12-04",
+  "format": "lista",
   "fisier": "imagini/reel.mp4",
-  "muzica": "jingle_cowbells.m4a",
-  "text_facebook": "Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!\n📢 #publicitate · conține linkuri de afiliere\n\n🎁 Patura Fosforescenta cu Dinozauri Flanel 130 x 150 cm\n💸 Răspunsul: 80 lei în loc de 182 lei (-56%)\n\nVrei linkurile? Scrie CADOU în comentarii și ți le trimit pe Messenger 📩\nToate cele 10 idei de azi sunt și pe site-ul din profilul paginii.\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #afiliere",
-  "text_instagram": "Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!\n📢 #publicitate · conține linkuri de afiliere\n\n🎁 Patura Fosforescenta cu Dinozauri Flanel 130 x 150 cm\n💸 Răspunsul: 80 lei în loc de 182 lei (-56%)\n\n🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.\nSalvează Reel-ul ca să-l ai la îndemână 📌\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #cadou #romania #afiliere",
+  "muzica": "sleigh_ride_serenade.m4a",
+  "text_facebook": "Etichetează pe cine trebuie să vadă asta 😉🎁\n📢 #publicitate · conține linkuri de afiliere\n\n1️⃣ Pachet Cadou pentru Iubitorul de Gatit – 161 lei (în loc de 335 lei)\n2️⃣ Patura Fosforescenta cu Bufnite Flanel 130 x 150 cm – 80 lei (în loc de 182 lei)\n3️⃣ Termos Tata Superhero – 64 lei (în loc de 149 lei)\n\n🔗 Linkurile directe sunt în primul comentariu 👇 (sau scrie CADOU și ți le trimitem pe Messenger 📩)\nToate cele 10 idei de azi sunt și pe site-ul din profilul paginii.\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #afiliere",
+  "text_instagram": "Etichetează pe cine trebuie să vadă asta 😉🎁\n📢 #publicitate · conține linkuri de afiliere\n\n1️⃣ Pachet Cadou pentru Iubitorul de Gatit – 161 lei (în loc de 335 lei)\n2️⃣ Patura Fosforescenta cu Bufnite Flanel 130 x 150 cm – 80 lei (în loc de 182 lei)\n3️⃣ Termos Tata Superhero – 64 lei (în loc de 149 lei)\n\n🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.\nSalvează Reel-ul ca să-l ai la îndemână 📌\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #cadou #romania #afiliere",
   "produse": [
-    "Patura Fosforescenta cu Dinozauri Flanel 130 x 150 cm"
+    "Pachet Cadou pentru Iubitorul de Gatit",
+    "Patura Fosforescenta cu Bufnite Flanel 130 x 150 cm",
+    "Termos Tata Superhero"
   ],
   "linkuri": [
     {
-      "nume": "Patura Fosforescenta cu Dinozauri Flanel 130 x 150 cm",
+      "nume": "Pachet Cadou pentru Iubitorul de Gatit",
+      "pret": 161,
+      "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-iubitorul-de-gatit.html"
+    },
+    {
+      "nume": "Patura Fosforescenta cu Bufnite Flanel 130 x 150 cm",
       "pret": 80,
-      "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-dinozauri-flanel-130-x-150-cm.html"
+      "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-bufnite-flanel-130-x-150-cm.html"
+    },
+    {
+      "nume": "Termos Tata Superhero",
+      "pret": 64,
+      "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftermos-tata-superhero.html"
     }
   ]
 }

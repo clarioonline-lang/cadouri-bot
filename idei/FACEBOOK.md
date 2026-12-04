@@ -1,4 +1,4 @@
-# Postare Facebook – 2026-12-03
+# Postare Facebook – 2026-12-04
 
 ## ⚠️ Linkuri de verificat (3)
 
@@ -13,20 +13,20 @@ Detalii: idei/linkuri.md
 
 ## Produsul ales
 
-**Patura Fosforescenta cu Dinozauri Flanel 130 x 150 cm** · 80 lei · -56% · Mindblower.ro
+**Termos Tata Superhero** · 64 lei · -57% · Mindblower.ro
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/patura-fosforescenta-cu-dinozauri-flanel-130-x-150-cm-441203.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/termos-tata-superhero-212750.png)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-Mai sunt 3 zile până vine Moș Nicolae! 👢
+Mai sunt 2 zile până vine Moș Nicolae! 👢
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Patura Fosforescenta cu Dinozauri Flanel 130 x 150 cm
-💸 80 lei în loc de ~182 lei (-56%)
+🎁 Termos Tata Superhero
+💸 64 lei în loc de ~149 lei (-57%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -39,16 +39,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Patura Fosforescenta cu Dinozauri Flanel 130 x 150 cm – 80 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-dinozauri-flanel-130-x-150-cm.html
+• Termos Tata Superhero – 64 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftermos-tata-superhero.html
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Pahar sampanie din Otel inoxidabil Silver** · 57 lei · -55%
+**Patura Fosforescenta cu Bufnite Flanel 130 x 150 cm** · 80 lei · -56%
 
-🔗 https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpahar-sampanie-din-otel-inoxidabil-silver.html
+🔗 https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-bufnite-flanel-130-x-150-cm.html
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -62,11 +62,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-Mai sunt 3 zile până vine Moș Nicolae! 👢
+Mai sunt 2 zile până vine Moș Nicolae! 👢
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Patura Fosforescenta cu Dinozauri Flanel 130 x 150 cm
-💸 80 lei în loc de ~182 lei (-56%)
+🎁 Termos Tata Superhero
+💸 64 lei în loc de ~149 lei (-57%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -82,11 +82,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!
+Etichetează pe cine trebuie să vadă asta 😉🎁
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Patura Fosforescenta cu Dinozauri Flanel 130 x 150 cm
-💸 Răspunsul: 80 lei în loc de 182 lei (-56%)
+1️⃣ Pachet Cadou pentru Iubitorul de Gatit – 161 lei (în loc de 335 lei)
+2️⃣ Patura Fosforescenta cu Bufnite Flanel 130 x 150 cm – 80 lei (în loc de 182 lei)
+3️⃣ Termos Tata Superhero – 64 lei (în loc de 149 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -102,17 +103,17 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Pentru ghetuță: salvează asta 📌 8 cadouri de Moș Nicolae sub 50 de lei (Partea 3)
+Pentru ghetuță: salvează asta 📌 8 cadouri de Moș Nicolae sub 50 de lei (Partea 4)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Sosete Amuzante Holy Socks I m Drunk – 19 lei
-2. Animals Magic Painting Book Usborne – 36 lei
-3. Mermaids Magic Painting Book Usborne – 36 lei
-4. Joc de baut shoturi Pong – 38 lei
-5. Ceas Magnetic pentru Frigider – 39 lei
-6. Lumini stop Bicicleta – 39 lei
-7. Cana TOXIC – 40 lei
-8. Set 9 Cuburi din roca pentru whiskey – 43 lei
+1. Kit Broderie DIY – 24 lei
+2. Set cadou pentru ea perie faciala si bentita cosmetica… – 26 lei
+3. Semn de Carte – 26 lei
+4. The Unworry Magic Painting Book Usborne – 36 lei
+5. Bugs Magic Painting Book Usborne – 36 lei
+6. Unicorns Magic Painting Book Usborne – 36 lei
+7. Cutie de Pranz Portabila cu Compartimente – 39 lei
+8. Set Golf pentru toaleta – 47 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)

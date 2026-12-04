@@ -1,21 +1,65 @@
-# Idei de cadouri - 2026-12-03
-10 produse alese din 6141 (pret 30-200 lei).
+# Idei de cadouri - 2026-12-04
+10 produse alese din 6120 (pret 30-200 lei).
 
 ---
 
-## 1. Patura Fosforescenta cu Dinozauri Flanel 130 x 150 cm
+## 1. Termos Tata Superhero
+**64 lei** · **-57%** · Mindblower.ro · Top 100 Cadouri
+
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/termos-tata-superhero-212750.png)
+
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftermos-tata-superhero.html
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Termos Tata Superhero
+Acum la 64 lei (redus cu 57% de la 149 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 2. Pachet Cadou pentru Iubitorul de Gatit
+**161 lei** · **-52%** · Mindblower.ro · gadget
+
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pachet-cadou-pentru-iubitorul-de-gatit-620255.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-iubitorul-de-gatit.html
+
+**Caption propus:**
+
+```
+Pentru cine are deja tot 😄
+
+Pachet Cadou pentru Iubitorul de Gatit
+Acum la 161 lei (redus cu 52% de la 332 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 3. Patura Fosforescenta cu Bufnite Flanel 130 x 150 cm
 **80 lei** · **-56%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/patura-fosforescenta-cu-dinozauri-flanel-130-x-150-cm-441203.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/patura-fosforescenta-cu-bufnite-flanel-130-x-150-cm-516492.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-dinozauri-flanel-130-x-150-cm.html
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-bufnite-flanel-130-x-150-cm.html
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Patura Fosforescenta cu Dinozauri Flanel 130 x 150 cm
+Patura Fosforescenta cu Bufnite Flanel 130 x 150 cm
 Acum la 80 lei (redus cu 56% de la 179 lei).
 
 Link în bio 🔗
@@ -25,20 +69,20 @@ Link în bio 🔗
 
 ---
 
-## 2. Set 3 perechi sosete amuzante hamburger
-**70 lei** · **-50%** · Mindblower.ro · gadget
+## 4. Set pentru manichiura si pedichiura pentru barbati, 18 piese
+**64 lei** · **-50%** · Mindblower.ro · cadouri secret santa
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-3-perechi-sosete-amuzante-hamburger-120950.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-pentru-manichiura-si-pedichiura-pentru-barbati-18-piese-216861.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-3-perechi-sosete-amuzante-hamburger.html
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-pentru-manichiura-si-pedichiura-pentru-barbati-18-piese.html
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Set 3 perechi sosete amuzante hamburger
-Acum la 70 lei (redus cu 50% de la 139 lei).
+Set pentru manichiura si pedichiura pentru barbati, 18 piese
+Acum la 64 lei (redus cu 50% de la 128 lei).
 
 Link în bio 🔗
 
@@ -47,20 +91,20 @@ Link în bio 🔗
 
 ---
 
-## 3. Set 2 Chei Multifunctionale Fulg de Nea
-**39 lei** · **-50%** · Mindblower.ro · gadget
+## 5. Ghiozdan TALLINN
+**91 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-2-chei-multifunctionale-fulg-de-nea-223217.png)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/ghiozdan-tallinn-533562.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-2-chei-multifunctionale-fulg-de-nea.html
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=qjZcz3j-qB40&aff_code=3dece1a07&campaign_unique=d7287555a
 
 **Caption propus:**
 
 ```
-Cadou sub radar, efect garantat ✨
+Pentru cine are deja tot 😄
 
-Set 2 Chei Multifunctionale Fulg de Nea
-Acum la 39 lei (redus cu 50% de la 78 lei).
+Ghiozdan TALLINN
+Acum la 91 lei (redus cu 30% de la 130 lei).
 
 Link în bio 🔗
 
@@ -69,20 +113,20 @@ Link în bio 🔗
 
 ---
 
-## 4. Pahar sampanie din Otel inoxidabil Silver
-**57 lei** · **-55%** · Mindblower.ro · gadget
+## 6. Organizator de frigider reglabil Friwer  SET 2 bucati
+**48 lei** · **-30%** · 3gifts.ro  · Organizatoare
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pahar-sampanie-din-otel-inoxidabil-silver-252670.png)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/sita-pentru-oale-copie-1821-4457.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpahar-sampanie-din-otel-inoxidabil-silver.html
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=xW_MMLdyBcvb&aff_code=3dece1a07&campaign_unique=d7287555a
 
 **Caption propus:**
 
 ```
-Cadou sub radar, efect garantat ✨
+Pentru cine are deja tot 😄
 
-Pahar sampanie din Otel inoxidabil Silver
-Acum la 57 lei (redus cu 55% de la 126 lei).
+Organizator de frigider reglabil Friwer  SET 2 bucati
+Acum la 48 lei (redus cu 30% de la 69 lei).
 
 Link în bio 🔗
 
@@ -91,20 +135,64 @@ Link în bio 🔗
 
 ---
 
-## 5. Set Golf pentru toaleta
-**47 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
+## 7. Seif dictionar
+**62 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
 
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/potty_putter_1-874-5254.jpg)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/seif-dictionar-2372.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=7268a6608&aff_code=3dece1a07&campaign_unique=d7287555a
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=6ca71d7f6&aff_code=3dece1a07&campaign_unique=d7287555a
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Seif dictionar
+Acum la 62 lei (redus cu 30% de la 88 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 8. Suport metalic in forma de Violoncel pentru 4 sticle si 2 pahare
+**189 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
+
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/suport-metalic-in-forma-de-violoncel-pentru-4-sticle-si-2-pahare-462744.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=3e073481d&aff_code=3dece1a07&campaign_unique=d7287555a
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Suport metalic in forma de Violoncel pentru 4 sticle si 2 pahare
+Acum la 189 lei (redus cu 30% de la 270 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 9. Fierbator apa TS-499, 1,7 L
+**80 lei** · **-27%** · Hotpick.ro · Fierbatoare
+
+![poza](https://hotpick.ro/image/catalog/gomag/Fierbator-apa-TS-499-1-7-L.png)
+
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ffierbator-apa-ts-499-1-7-l
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Set Golf pentru toaleta
-Acum la 47 lei (redus cu 30% de la 67 lei).
+Fierbator apa TS-499, 1,7 L
+Acum la 80 lei (redus cu 27% de la 110 lei).
 
 Link în bio 🔗
 
@@ -113,108 +201,20 @@ Link în bio 🔗
 
 ---
 
-## 6. Decantor cu 2 pahare in forma de diamant
-**132 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
+## 10. Perna electrica Adler AD 7415
+**80 lei** · **-27%** · Hotpick.ro · Paturi si perne electrice
 
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-2-pahare-diamond-copie-338604.jpg)
+![poza](https://hotpick.ro/image/catalog/gomag/Perna-electrica-Adler-AD-7415.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=959697e2a&aff_code=3dece1a07&campaign_unique=d7287555a
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Decantor cu 2 pahare in forma de diamant
-Acum la 132 lei (redus cu 30% de la 189 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 7. Suport  3 sticle de vin din bambus personalizat
-**69 lei** · **-30%** · 3gifts.ro  · Pentru cine
-
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/suport-3-sticle-de-vin-din-bambus-personalizat-802997.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=xkLE-O1KhetY&aff_code=3dece1a07&campaign_unique=d7287555a
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fperna-electrica-adler-ad-7415
 
 **Caption propus:**
 
 ```
-Pentru cine are deja tot 😄
+Nu știi ce să-i iei? 🎁
 
-Suport  3 sticle de vin din bambus personalizat
-Acum la 69 lei (redus cu 30% de la 99 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 8. Umbrela in forma de sticla Bere
-**46 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
-
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/umbrela-in-forma-de-sticla-bere-196481.jpeg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=7f22c779e&aff_code=3dece1a07&campaign_unique=d7287555a
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Umbrela in forma de sticla Bere
-Acum la 46 lei (redus cu 30% de la 65 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 9. Aeroterma Domo DO7324F, 2000 W
-**105 lei** · **-32%** · Hotpick.ro · Convectoare/Aeroterme
-
-![poza](https://hotpick.ro/image/catalog/Domo/ian2023/DO7324F_main.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Faeroterma-domo-do7324f-2000-w
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Aeroterma Domo DO7324F, 2000 W
-Acum la 105 lei (redus cu 32% de la 155 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 10. Prajitor de paine Crispo, 900 W, Rosu
-**165 lei** · **-31%** · Hotpick.ro · Prajitoare paine
-
-![poza](https://hotpick.ro/image/catalog/gomag/Prajitor-de-paine-Crispo-900-W-Rosu.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fprajitor-de-paine-crispo-900-w-rosu
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Prajitor de paine Crispo, 900 W, Rosu
-Acum la 165 lei (redus cu 31% de la 240 lei).
+Perna electrica Adler AD 7415
+Acum la 80 lei (redus cu 27% de la 110 lei).
 
 Link în bio 🔗
 

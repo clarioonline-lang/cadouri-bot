@@ -1,4 +1,4 @@
-# Verificarea linkurilor de afiliere – 2026-12-03
+# Verificarea linkurilor de afiliere – 2026-12-04
 
 Verificate: **76 linkuri** (paginile magazinelor).
 
@@ -22,11 +22,11 @@ Produsele puse de mână în ghiduri care au dispărut sau nu mai sunt pe stoc s
 
 ## Produse în feed-uri, pe magazine
 
-- 3gifts.ro: 1505
+- 3gifts.ro: 1503
 - Evrik.ro: 52
 - Giftspot.ro: 383
-- Hotpick.ro: 661
-- Mindblower.ro: 601
+- Hotpick.ro: 664
+- Mindblower.ro: 580
 - Startdecor.ro: 2927
 - Watch24.ro: 11
 
