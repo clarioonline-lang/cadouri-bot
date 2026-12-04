@@ -190,7 +190,7 @@ def pagina_ghid(g, feed, toate):
 <body>
 <header class="sus"><div class="zona-lata">
   <a class="logo" href="/">Cadouri <i>pe</i> Buget</a>
-  <nav><a href="/">Ideile de azi</a><a href="/ghiduri/">Ghiduri</a><a href="/#emag">eMAG</a></nav>
+  <nav><a href="/">Ideile de azi</a><a href="/ghiduri/">Ghiduri</a><a href="/cautare/">Caută</a></nav>
 </div></header>
 
 <main>
@@ -222,8 +222,8 @@ def pagina_ghid(g, feed, toate):
 
     <section class="sectiune emag-cutie">
       <h2>N-ai găsit ce căutai?</h2>
-      <p>Mai sunt mii de idei pe eMAG, cu livrare rapidă și retur ușor.</p>
-      <a class="buton mare" href="{e(emag_link)}" target="_blank" rel="sponsored noopener">{e(emag_txt)} →</a>
+      <p>Caută printre peste 3.000 de idei de cadouri, cu prețurile de azi.</p>
+      <a class="buton mare" href="/cautare/">Caută un cadou →</a>
     </section>
 
     <section class="sectiune faq">
@@ -280,7 +280,7 @@ def pagina_index(ghiduri, carduri_info):
 <body>
 <header class="sus"><div class="zona-lata">
   <a class="logo" href="/">Cadouri <i>pe</i> Buget</a>
-  <nav><a href="/">Ideile de azi</a><a href="/ghiduri/">Ghiduri</a><a href="/#emag">eMAG</a></nav>
+  <nav><a href="/">Ideile de azi</a><a href="/ghiduri/">Ghiduri</a><a href="/cautare/">Caută</a></nav>
 </div></header>
 <main class="zona cap">
   <p class="supra">Blog</p>
