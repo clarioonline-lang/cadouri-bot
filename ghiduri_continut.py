@@ -559,6 +559,86 @@ GHID_EL = {'slug': 'cadouri-craciun-barbati-sub-100-lei',
  'emag': ('Mai multe idei pentru el pe eMAG', 'https://l.profitshare.ro/l/17585458')}
 
 
+# Ghid fara sezon (tot anul) – aceleasi produse ca ghidul de Craciun pentru barbati, fara cele tematice de Craciun
+import copy as _copy
+GHID_EL_AN = _copy.deepcopy(GHID_EL)
+GHID_EL_AN.update({
+ 'slug': 'cadouri-pentru-el-sub-100-lei',
+ 'titlu': 'Cadouri pentru el sub 100 de lei (pentru iubitul, soțul sau tatăl care „are tot”)',
+ 'titlu_scurt': 'Cadouri pentru el sub 100 lei',
+ 'titlu_seo': 'Cadouri pentru el sub 100 lei – 20 de idei ieftine pentru iubit, soț, tată sau prieten',
+ 'descriere': 'Cadouri ieftine pentru bărbați, sub 100 de lei: idei pentru iubit, soț, tată, frate sau prieten, de ziua lui, '
+              'la aniversare sau fără motiv. Gadgeturi utile, accesorii de whiskey și grătar, tehnologie și cadouri amuzante, cu prețurile de azi.',
+ 'publicat': '2026-12-04',
+ 'intro': '\n'
+          '<p>L-ai întrebat ce își dorește de ziua lui. A ridicat din umeri și a zis „nimic, am tot ce-mi trebuie”.\n'
+          'Apoi a continuat să folosească portofelul rupt din 2015 și să deschidă berea cu bricheta.</p>\n'
+          '<p><strong>Bărbații nu „nu vor nimic”. Bărbații nu știu ce vor până nu primesc.</strong> Secretul e să alegi\n'
+          'ceva ce va folosi zilnic sau ceva ce poate arăta prietenilor cu mândrie. Mai jos ai 20 de idei sub 100 de lei,\n'
+          'împărțite pe tipul de bărbat pe care îl ai acasă, bune pentru zi de naștere, aniversare, Ziua Tatălui sau o surpriză fără motiv.</p>\n',
+})
+for _s in GHID_EL_AN['sectiuni']:
+    _s['produse'] = [x for x in _s['produse'] if 'raciun' not in x['nume'] and 'raciun' not in x['feed'][1]]
+    if _s['id'] == 'gratar':
+        _s['subtitlu'] = 'Pentru el, orice weekend cu soare e un motiv de grătar.'
+    if _s['id'] == 'amuzant':
+        _s['titlu'] = 'Cadouri amuzante pentru bărbați'
+        _s['intro'] = ('<p>Un cadou amuzant e perfect pentru frate, prieten sau iubitul care deja are tot. Regula: <strong>glumește cu '
+                       'situația, nu cu el</strong>. Nimeni nu vrea un cadou care îi amintește de burtă sau de chelie.</p>')
+    for _x in _s['produse']:
+        if _x['nume'].startswith('Joc de petrecere mini golf'):
+            _x['text'] = 'Pentru seara cu prietenii, când toată lumea a mâncat prea mult ca să mai danseze.'
+GHID_EL_AN['sectiuni_utile'] = [
+ GHID_EL['sectiuni_utile'][0],
+ {'id': 'pe-ocazii', 'titlu': 'Ce cadou alegi, în funcție de ocazie',
+  'html': '\n<ul>\n'
+          '  <li><strong>De ziua lui:</strong> ceva legat de pasiunea lui (whiskey, grătar, jocuri). Arată că îl cunoști, nu doar că ai ținut minte data.</li>\n'
+          '  <li><strong>Aniversare de cuplu:</strong> ceva ce folosește zilnic și îți amintește de tine: un portofel nou, căști, un ceas de noptieră.</li>\n'
+          '  <li><strong>Ziua Tatălui sau pentru socru:</strong> cadouri practice, care rezolvă o problemă: unealtă multifuncțională, lanternă, set de grătar.</li>\n'
+          '  <li><strong>Pentru un coleg sau prieten:</strong> un cadou amuzant sub 50 de lei. Dacă râde, ai câștigat.</li>\n'
+          '  <li><strong>Fără motiv:</strong> cel mai frumos tip de cadou. Orice din lista de mai sus, cu un bilețel scris de mână.</li>\n'
+          '</ul>\n'},
+ {'id': 'greseli', 'titlu': '5 greșeli la cadourile pentru bărbați',
+  'html': '\n<ol>\n'
+          '  <li><strong>Parfumul ales la întâmplare.</strong> Mirosul e personal. Dacă nu știi exact ce folosește, sari peste.</li>\n'
+          '  <li><strong>Haine fără să știi mărimea.</strong> Se termină cu un drum la retur și un „mulțumesc” forțat.</li>\n'
+          '  <li><strong>Un cadou „pentru casă” care e de fapt pentru tine.</strong> El vede asta imediat.</li>\n'
+          '  <li><strong>Ceva care sugerează că trebuie să se schimbe:</strong> abonament la sală, carte despre productivitate.</li>\n'
+          '  <li><strong>Prețul mare ca scuză.</strong> Un cadou de 50 de lei ales cu grijă bate unul de 300 de lei luat în grabă.</li>\n'
+          '</ol>\n'},
+ {'id': 'livrare', 'titlu': 'În cât timp ajunge cadoul?',
+  'html': '\n<p>Majoritatea magazinelor din listă livrează prin curier în <strong>1–3 zile lucrătoare</strong>. Termenul exact e scris\n'
+          'pe pagina fiecărui produs. Dacă ai o dată fixă (o zi de naștere, o aniversare), comandă cu cel puțin o săptămână înainte\n'
+          'și alege produsele marcate „în stoc”.</p>\n'},
+]
+GHID_EL_AN['faq'] = [
+ ('Ce cadou pentru iubit să aleg sub 100 de lei?',
+  'Ceva ce folosește zilnic (un portofel slim, căști wireless, un ceas cu încărcare wireless) sau ceva legat de pasiunea lui: '
+  'pahare de whiskey, ustensile de grătar, accesorii de gaming.'),
+ ('Ce cadou îi iau tatălui de ziua lui?',
+  'Taților le plac cadourile practice: o unealtă multifuncțională, o lanternă bună, un set de grătar sau pahare de whiskey. Dacă '
+  'are simțul umorului, adaugă un mic cadou amuzant.'),
+ ('Ce cadou ieftin pentru un bărbat care are tot?',
+  'Alege ceva ce nu și-ar cumpăra singur, dar ar folosi: cuburi de piatră pentru whiskey, un mouse pad cu încărcare wireless sau '
+  'un cadou amuzant, cum ar fi halba de bere cu sonerie.'),
+ ('Ce să nu-i iei unui bărbat cadou?',
+  'Parfum ales la întâmplare, haine fără să știi mărimea și „ceva pentru casă” care e de fapt pentru tine. Și orice care sugerează '
+  'că ar trebui să slăbească.'),
+ ('Prețurile din ghid sunt actuale?',
+  'Da. Prețurile se actualizează zilnic din magazinele partenere, iar produsele care nu mai sunt pe stoc dispar automat din listă.'),
+]
+GHID_EL_AN['biletele'] = [
+ 'Ai zis că nu vrei nimic. Am ignorat. Cu drag.',
+ 'Pentru bărbatul care repară tot. Acum ai cu ce.',
+ 'Ca să nu mai deschizi berea cu bricheta. Te rog.',
+ 'Pentru cel mai bun tată: a fost greu să găsesc ceva la fel de bun ca glumele tale. Glumesc.',
+ 'Instrucțiuni: deschide, zâmbește, spune „nu trebuia”. Apoi folosește-l zilnic.',
+ 'Pentru frate-meu, care mi-a stricat jucăriile în 1998. Te-am iertat. Aproape.',
+ 'Un mic cadou pentru omul care face grătarul, duce gunoiul și găsește telecomanda.',
+ 'La mulți ani! Încă un an în care eu am dreptate și tu te prefaci că nu.',
+]
+
+
 GHID_COPII = {'slug': 'cadouri-craciun-copii-sub-100-lei',
  'titlu': 'Cadouri de Crăciun pentru copii sub 100 de lei (care nu ajung sub pat după o oră)',
  'titlu_scurt': 'Cadouri de Crăciun pentru copii sub 100 lei',
@@ -724,6 +804,7 @@ GHIDURI = [
     GHID_MOS_NICOLAE,
     GHID_SECRET_SANTA,
     GHID_EL,
+    GHID_EL_AN,
     GHID_COPII,
     {
         "slug": "cadouri-craciun-sub-100-lei-pentru-ea",
