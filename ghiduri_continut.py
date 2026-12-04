@@ -1022,3 +1022,113 @@ produsele marcate „în stoc” cu livrare în 24–48 de ore. Pentru bijuterii
         "emag": ("Mai multe idei pentru ea pe eMAG", "https://l.profitshare.ro/l/17585454"),
     },
 ]
+
+
+# Ghiduri fara sezon (tot anul) pentru ea si pentru copii – aceleasi produse, fara textele de Craciun
+def _fara_sezon(original, campuri, texte=None, scoate=(), subtitluri=None, titluri_sectiuni=None):
+    g = _copy.deepcopy(original)
+    g.update(campuri)
+    for s in g['sectiuni']:
+        s['produse'] = [x for x in s['produse'] if not any(k in (x.get('nume') or '') for k in scoate)]
+        for x in s['produse']:
+            cheie = x.get('nume') or x.get('manual')
+            if texte and cheie in texte:
+                x['text'] = texte[cheie]
+        if subtitluri and s['id'] in subtitluri:
+            s['subtitlu'] = subtitluri[s['id']]
+        if titluri_sectiuni and s['id'] in titluri_sectiuni:
+            s['titlu'] = titluri_sectiuni[s['id']]
+    return g
+
+
+_LIVRARE = {'id': 'livrare', 'titlu': 'În cât timp ajunge cadoul?',
+            'html': '\n<p>Majoritatea magazinelor din listă livrează prin curier în <strong>1–3 zile lucrătoare</strong>. Termenul exact e scris\n'
+                    'pe pagina fiecărui produs. Dacă ai o dată fixă (o zi de naștere, o aniversare), comandă cu cel puțin o săptămână înainte\n'
+                    'și alege produsele marcate „în stoc”.</p>\n'}
+
+_EA = next(x for x in GHIDURI if x['slug'] == 'cadouri-craciun-sub-100-lei-pentru-ea')
+GHID_EA_AN = _fara_sezon(_EA, {
+    'slug': 'cadouri-pentru-ea-sub-100-lei',
+    'titlu': 'Cadouri pentru ea sub 100 de lei (care nu arată deloc a 100 de lei)',
+    'titlu_scurt': 'Cadouri pentru ea sub 100 lei',
+    'titlu_seo': 'Cadouri pentru ea sub 100 lei – idei pentru iubită, soție, mamă sau colegă care par scumpe',
+    'descriere': 'Idei de cadouri sub 100 de lei pentru iubită, soție, mamă sau colegă: bijuterii, răsfăț și lucruri utile, alese pe '
+                 'tipuri de femei, pentru zi de naștere, aniversare sau fără motiv. Plus cum afli mărimea inelului fără să te dai de gol.',
+    'publicat': '2026-12-04',
+    'intro': _EA['intro'].replace('ai rezolvat Crăciunul înainte de cafea', 'ai rezolvat cadoul înainte de cafea'),
+}, texte={
+    'pb-mira': 'Perlele sunt blugii bijuteriilor: merg cu orice, de la ședința de luni la masa de duminică cu soacra. Imposibil să greșești cu ele.',
+    'pb-marlene': 'Cercei lungi cu perle, pentru nunți, petreceri și orice seară în oraș. Bonus: îi rezolvi întrebarea „ce port?”, care, statistic, apare cu o oră înainte de plecare.',
+    'Set cadou vintage: jurnal + pix, „Copacul vieții”': 'Jurnal vintage cu pix asortat. O să-l folosească pentru planuri, liste și idei și, probabil, pentru lista de cadouri de anul viitor (unde vei fi și tu).',
+}, scoate=('Crăciun',), subtitluri={
+    'romantica': 'Plânge la filmele romantice și păstrează biletele de la cinema din 2017.',
+})
+GHID_EA_AN['sectiuni_utile'] = [u for u in GHID_EA_AN['sectiuni_utile'] if u['id'] != 'cand-comanzi']
+for _u in GHID_EA_AN['sectiuni_utile']:
+    if _u['id'] == 'ambalaj':
+        _u['html'] = _u['html'].replace(
+            '<strong>O crenguță de brad sau de cimbru</strong> prinsă sub sfoară. Miroase a Crăciun și pare că ai muncit la asta o oră.',
+            '<strong>O crenguță de cimbru sau de lavandă</strong> prinsă sub sfoară. Miroase frumos și pare că ai muncit la asta o oră.')
+    if _u['id'] == 'greseli':
+        _u['html'] = _u['html'].replace(
+            '<strong>Cumpărat pe 23 decembrie.</strong> Plătești mai mult, alegi din ce a rămas și riști să ajungă după Revelion.',
+            '<strong>Cumpărat în ultima zi.</strong> Plătești mai mult, alegi din ce a rămas și riști să ajungă după eveniment.')
+GHID_EA_AN['sectiuni_utile'].insert(1, {'id': 'pe-ocazii', 'titlu': 'Ce cadou alegi, în funcție de ocazie',
+    'html': '\n<ul>\n'
+            '  <li><strong>De ziua ei:</strong> o bijuterie mică și discretă sau ceva pentru răsfăț. Arată că ai fost atent, nu doar că ai ținut minte data.</li>\n'
+            '  <li><strong>Aniversare de cuplu:</strong> ceva romantic care rămâne: trandafiri de săpun, un colier, o lampă cu inimă.</li>\n'
+            '  <li><strong>Pentru mama:</strong> ceva practic și frumos, folosit zilnic: o cană bună, un ceas, o pătură caldă.</li>\n'
+            '  <li><strong>Pentru o colegă:</strong> cana, infuzorul de ceai sau organizatorul. Bijuteriile le lași pentru apropiați.</li>\n'
+            '  <li><strong>Fără motiv:</strong> cel mai frumos tip de cadou. Orice mic din listă, cu un bilețel scris de mână.</li>\n'
+            '</ul>\n'})
+GHID_EA_AN['sectiuni_utile'].append(_LIVRARE)
+GHID_EA_AN['faq'] = [
+    ('Ce cadou sub 100 de lei îi iau iubitei?',
+     'Bijuteriile mici (cercei cu perle, un inel simplu) și cadourile de răsfăț (o pătură, o mască de dormit) sunt cele mai sigure. '
+     'Alege după ce face ea seara, nu după ce e la reducere.'),
+    ('Ce îi iau mamei de ziua ei sub 100 de lei?',
+     'Ceva practic și frumos: o cană bună, un ceas, o pătură caldă sau un jurnal. Mamele apreciază cadourile pe care le folosesc zilnic.'),
+    ('Ce cadou îi iau unei colege, fără să fie prea personal?', _EA['faq'][2][1]),
+    ('Ce fac dacă nu-i place cadoul?', _EA['faq'][3][1]),
+    ('Prețurile din ghid sunt actuale?',
+     'Da. Prețurile se actualizează zilnic din magazinele partenere, iar produsele care nu mai sunt pe stoc dispar automat din listă.'),
+]
+GHID_EA_AN['biletele'] = [b for b in _EA['biletele'] if 'Crăciun' not in b] + [
+    'La mulți ani! Încă un an în care ești cea mai frumoasă din cameră. Și cea mai deșteaptă.']
+
+GHID_COPII_AN = _fara_sezon(GHID_COPII, {
+    'slug': 'cadouri-pentru-copii-sub-100-lei',
+    'titlu': 'Cadouri pentru copii sub 100 de lei (care nu ajung sub pat după o oră)',
+    'titlu_scurt': 'Cadouri pentru copii sub 100 lei',
+    'titlu_seo': 'Cadouri pentru copii sub 100 lei – idei pe vârste, pentru băieți și fete (3–12 ani)',
+    'descriere': 'Idei de cadouri pentru copii sub 100 de lei, pe vârste (3–5, 6–8, 9–12 ani), pentru băieți și fete: jucării creative, '
+                 'jocuri logice, pături care strălucesc și jucării de explorat, fără ecrane. Pentru zi de naștere sau orice ocazie.',
+    'publicat': '2026-12-04',
+    'intro': GHID_COPII['intro'].replace('care țin copilul ocupat după masa de Crăciun', 'care țin copilul ocupat după petrecerea de ziua lui'),
+})
+GHID_COPII_AN['sectiuni_utile'] = [u for u in GHID_COPII_AN['sectiuni_utile'] if u['id'] != 'cand-comanzi']
+for _u in GHID_COPII_AN['sectiuni_utile']:
+    if _u['id'] == 'pe-varste':
+        _u['titlu'] = 'Cadouri pentru copii, pe vârste: 3–5, 6–8 și 9–12 ani'
+GHID_COPII_AN['sectiuni_utile'].insert(1, {'id': 'pe-ocazii', 'titlu': 'Ce cadou alegi, în funcție de ocazie',
+    'html': '\n<ul>\n'
+            '  <li><strong>Zi de naștere:</strong> ceva cu care se joacă imediat, la petrecere: walkie-talkie, labirint 3D, kit de brățări.</li>\n'
+            '  <li><strong>Invitat la ziua unui coleg:</strong> un cadou sigur, care merge la orice copil: set de origami, puzzle, lanternă amuzantă.</li>\n'
+            '  <li><strong>Pentru nepoți, de la bunici:</strong> pături care strălucesc sau lămpi de veghe. Îl vor ține minte în fiecare seară.</li>\n'
+            '  <li><strong>1 Iunie sau fără motiv:</strong> ceva creativ, care îl ține departe de ecrane o după-amiază întreagă.</li>\n'
+            '</ul>\n'})
+GHID_COPII_AN['sectiuni_utile'].append(_LIVRARE)
+GHID_COPII_AN['faq'] = [(q.replace('cadou de Crăciun', 'cadou'), a) for q, a in GHID_COPII['faq'] if 'ajungă' not in q] + [
+    ('Prețurile din ghid sunt actuale?',
+     'Da. Prețurile se actualizează zilnic din magazinele partenere, iar produsele care nu mai sunt pe stoc dispar automat din listă.')]
+GHID_COPII_AN['biletele'] = [
+    'Pentru cel mai curajos explorator. Ai grijă la monștrii de sub pat.',
+    'Pentru micul artist: te rog, desenează pe asta, nu pe perete. Cu drag, mami și tati.',
+    'Știm că o să te joci și cu cutia. E inclusă gratuit.',
+    'La mulți ani! Ai crescut atât de mult, că abia te mai ajungem din urmă.',
+    'Poți să te joci cu el imediat. După ce mănânci.',
+    'Pentru cel mai bun prieten de joacă. Împarte cu frate-tău. Măcar puțin.',
+]
+
+GHIDURI.insert(GHIDURI.index(GHID_COPII) + 1, GHID_COPII_AN)
+GHIDURI.insert(GHIDURI.index(_EA) + 1, GHID_EA_AN)
