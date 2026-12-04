@@ -106,6 +106,23 @@ jobs:
           git commit -m "Idei cadouri $(date +%F)" || echo "Nimic nou"
           git push
 
+      - name: Pastreaza Reel-ul zilei pentru Instagram (ramura reel-zilnic)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          test -f imagini/reel.mp4 || { echo "Nu exista reel.mp4 azi"; exit 0; }
+          rm -rf /tmp/rz && mkdir -p /tmp/rz
+          cp imagini/reel.mp4 /tmp/rz/reel.mp4
+          cp idei/reel.json /tmp/rz/reel.json
+          cd /tmp/rz
+          git init -q
+          git checkout -q -b reel-zilnic
+          git add reel.mp4 reel.json
+          git -c user.name="cadouri-bot" -c user.email="cadouri-bot@users.noreply.github.com" commit -qm "Reel $(date +%F)"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" reel-zilnic
+          echo "Reel salvat pe ramura reel-zilnic"
+
       - name: Posteaza Reel-ul pe Facebook
         continue-on-error: true   # daca nu merge, pasul urmator posteaza poza
         env:
