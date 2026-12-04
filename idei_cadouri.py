@@ -116,6 +116,11 @@ def citeste_csv(text):
     return list(csv.DictReader(io.StringIO(text), dialect=dialect))
 
 
+# Magazine pe care NU le promovam deloc (site-ul are pagina de coduri de reducere, iar ei nu accepta asta):
+# eMAG (cerinta Profitshare, dec. 2026) si Evrik (interzice site-urile de cupoane)
+MAGAZINE_EXCLUSE = ("emag.ro", "evrik.ro")
+
+
 def incarca_produse(urls):
     produse = []
     for nr, url in enumerate(urls, 1):
@@ -157,7 +162,8 @@ def incarca_produse(urls):
                 "discount": discount,
                 "cod": r.get(col.get("cod", ""), "") if "cod" in col else "",
             })
-    return produse
+    return [p for p in produse
+            if not any(m in p["magazin"].lower() or m in p["link"].lower() for m in MAGAZINE_EXCLUSE)]
 
 
 # Cuvinte care arata ca produsul e potrivit / nepotrivit pentru cadou
