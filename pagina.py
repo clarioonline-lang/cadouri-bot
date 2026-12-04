@@ -76,7 +76,7 @@ def vedeta(p, de_pe_fb):
     vechi = pret_vechi(p)
     vechi_html = f'<span class="vechi">{vechi} lei</span>' if vechi else ""
     insigna = f'<span class="insigna mare">−{p["discount"]}%</span>' if vechi else ""
-    poza = (f'<img src="{e(p["poza"])}" alt="{e(p["nume"])}" loading="eager">'
+    poza = (f'<img src="{e(p["poza"])}" alt="{e(p["nume"])}" loading="eager" fetchpriority="high">'
             if p["poza"] else '<span class="fara-poza">Cadou</span>')
     eticheta = "Ideea zilei de pe Facebook" if de_pe_fb else "Recomandarea zilei"
     return f"""
@@ -172,8 +172,8 @@ def main():
   @font-face {{ font-family:"Inter"; src:url("fonturi/inter.woff2") format("woff2"); font-weight:100 900; font-display:swap; }}
   :root {{
     --crem:#f7f1e8; --hartie:#fffdf9; --nisip:#efe4d3; --linie:#e4d6c1; --linie2:#d9c3a0;
-    --visiniu:#611c15; --visiniu-inchis:#3f110c; --auriu:#8a6a2f; --auriu-cald:#dba666;
-    --text:#2a1a14; --text2:#5a4538; --gri:#8c7a6c;
+    --visiniu:#611c15; --visiniu-inchis:#3f110c; --auriu:#7a5c24; --auriu-cald:#dba666;
+    --text:#2a1a14; --text2:#5a4538; --gri:#6f5e52;
     --serif:"Playfair Display", Georgia, "Times New Roman", serif;
     --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }}
@@ -181,6 +181,7 @@ def main():
   html {{ scroll-behavior:smooth; }}
   body {{ margin:0; background:var(--crem); color:var(--text); font-family:var(--sans); line-height:1.5; }}
   a {{ color:var(--visiniu); text-decoration:none; }}
+  main p a:not(.buton) {{ text-decoration:underline; text-underline-offset:3px; }}
   .zona {{ max-width:1180px; margin:0 auto; padding-left:32px; padding-right:32px; }}
   .supra {{ margin:0 0 16px; font-size:13px; letter-spacing:3px; text-transform:uppercase; color:var(--auriu); font-weight:600; }}
 
@@ -323,6 +324,7 @@ def main():
   </div>
 </header>
 
+<main>
 <section class="zona erou">
   <div class="erou-text">
     <p class="supra">{data} · ediția de azi</p>
@@ -395,6 +397,8 @@ def main():
   <p class="mic">Fără spam. Te dezabonezi oricând, cu un click.</p>
   <a class="buton plin" href="{LISTE}#form-input-8976bb08" target="_blank" rel="noopener">Vreau lista pe e-mail</a>
 </section>
+
+</main>
 
 <footer id="despre">
   <div class="zona">
