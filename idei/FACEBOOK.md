@@ -1,10 +1,8 @@
-# Postare Facebook – 2026-12-04
+# Postare Facebook – 2026-12-05
 
-## ⚠️ Linkuri de verificat (3)
+## ⚠️ Linkuri de verificat (1)
 
-- 47011545 – stoc epuizat (în: listele Systeme)
-- Set cadou pentru soferi 2 – stoc epuizat (în: listele Systeme)
-- Set cadou pentru geniu – stoc epuizat (în: listele Systeme)
+- Feed: Evrik.ro: 52 → 0 produse
 
 Detalii: idei/linkuri.md
 
@@ -13,20 +11,20 @@ Detalii: idei/linkuri.md
 
 ## Produsul ales
 
-**Termos Tata Superhero** · 64 lei · -57% · Mindblower.ro
+**Joc de baut Bouncing Shots** · 92 lei · -52% · Mindblower.ro
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/termos-tata-superhero-212750.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/joc-de-baut-bouncing-shots-085058.png)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-Mai sunt 2 zile până vine Moș Nicolae! 👢
+Mai sunt 1 zile până vine Moș Nicolae! 👢
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Termos Tata Superhero
-💸 64 lei în loc de ~149 lei (-57%)
+🎁 Joc de baut Bouncing Shots
+💸 92 lei în loc de ~192 lei (-52%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -39,16 +37,22 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Termos Tata Superhero – 64 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftermos-tata-superhero.html
+• Joc de baut Bouncing Shots – 92 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-bouncing-shots.html
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Patura Fosforescenta cu Bufnite Flanel 130 x 150 cm** · 80 lei · -56%
+**Joc de baut Biliard cu shoturi** · 53 lei · -50%
 
-🔗 https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-bufnite-flanel-130-x-150-cm.html
+🔗 https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-biliard-cu-shoturi.html
+
+## Postare de interacțiune (opțional, seara, fără produs)
+
+```
+Buget de cadouri anul ăsta: 50, 100 sau 200 lei de persoană? Votează în comentarii 👇
+```
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -62,11 +66,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-Mai sunt 2 zile până vine Moș Nicolae! 👢
+Mai sunt 1 zile până vine Moș Nicolae! 👢
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Termos Tata Superhero
-💸 64 lei în loc de ~149 lei (-57%)
+🎁 Joc de baut Bouncing Shots
+💸 92 lei în loc de ~192 lei (-52%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -82,12 +86,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Etichetează pe cine trebuie să vadă asta 😉🎁
+Pentru cine zice că „nu vrea nimic” de Crăciun 🎄
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Pachet Cadou pentru Iubitorul de Gatit – 161 lei (în loc de 335 lei)
-2️⃣ Patura Fosforescenta cu Bufnite Flanel 130 x 150 cm – 80 lei (în loc de 182 lei)
-3️⃣ Termos Tata Superhero – 64 lei (în loc de 149 lei)
+1️⃣ Joc de baut Biliard cu shoturi – 53 lei (în loc de 106 lei)
+2️⃣ Joc de baut Bouncing Shots – 92 lei (în loc de 192 lei)
+3️⃣ Pachet Cadou pentru Bucatarul Familiei – 156 lei (în loc de 347 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -103,17 +107,17 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Pentru ghetuță: salvează asta 📌 8 cadouri de Moș Nicolae sub 50 de lei (Partea 4)
+Pentru ghetuță: salvează asta 📌 8 cadouri de Moș Nicolae sub 50 de lei (Partea 5)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Kit Broderie DIY – 24 lei
-2. Set cadou pentru ea perie faciala si bentita cosmetica… – 26 lei
-3. Semn de Carte – 26 lei
-4. The Unworry Magic Painting Book Usborne – 36 lei
-5. Bugs Magic Painting Book Usborne – 36 lei
-6. Unicorns Magic Painting Book Usborne – 36 lei
-7. Cutie de Pranz Portabila cu Compartimente – 39 lei
-8. Set Golf pentru toaleta – 47 lei
+1. Rucsac Ghiozdan Chap diverse culori – 20 lei
+2. Cubul Magic Infinite Galaxii puzzle 3D unic – 24 lei
+3. Magical Creatures Magic Painting Book Usborne – 36 lei
+4. Narwhals and Other Sea Creatures Magic Painting Book Usborne – 37 lei
+5. Cana The Best – 42 lei
+6. Set 3 sticle apa pentru sport cu mesaje motivationale – 44 lei
+7. Set 8 Puzzle + Carte – 45 lei
+8. Cana Fitnessi – 48 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)

@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-04",
+ "actualizat": "2026-12-05",
  "destinatii": {
   "https://l.profitshare.ro/l/17309362": "https://www.perfectbijoux.ro/cumpara/inel-tennis-luciana-7750291",
   "https://l.profitshare.ro/l/17309366": "https://www.perfectbijoux.ro/cumpara/cercei-cu-perle-mira-7750304",
@@ -28,7 +28,8 @@
   "https://l.profitshare.ro/l/17309369": "https://www.libris.ro/joc/dixit-joc-de-societate/28594300",
   "https://l.profitshare.ro/l/17309370": "https://www.libris.ro/joc/joc-alias-original/28594363",
   "https://l.profitshare.ro/l/17309376": "https://www.educlass.ro/jocuri-de-masa/tiki-tan-game-lab/joc-tomanap-avioanele-caramizi-colorate/",
-  "https://l.profitshare.ro/l/17309373": "https://www.evrik.ro/produs/perna-memory-evrik-premium/"
+  "https://l.profitshare.ro/l/17309373": "https://www.evrik.ro/produs/perna-memory-evrik-premium/",
+  "https://l.profitshare.ro/l/17820881": "https://www.libris.ro/joc/joc-pentru-cupluri-conexiune/44808659"
  },
  "rezultate": {
   "https://l.profitshare.ro/l/17585460": {
@@ -61,6 +62,7 @@
    "nume": "Mai multe idei pentru el pe eMAG",
    "unde": [
     "ghid cadouri-craciun-barbati-sub-100-lei",
+    "ghid cadouri-pentru-el-sub-100-lei",
     "prima pagină"
    ],
    "retea": "Profitshare",
@@ -74,6 +76,7 @@
    "nume": "Mai multe cadouri pentru copii pe eMAG",
    "unde": [
     "ghid cadouri-craciun-copii-sub-100-lei",
+    "ghid cadouri-pentru-copii-sub-100-lei",
     "prima pagină"
    ],
    "retea": "Profitshare",
@@ -87,6 +90,7 @@
    "nume": "Inel tennis Luciana",
    "unde": [
     "ghid cadouri-craciun-sub-100-lei-pentru-ea",
+    "ghid cadouri-pentru-ea-sub-100-lei",
     "listele Systeme"
    ],
    "retea": "Profitshare",
@@ -101,6 +105,7 @@
    "nume": "Cercei cu perle Mira",
    "unde": [
     "ghid cadouri-craciun-sub-100-lei-pentru-ea",
+    "ghid cadouri-pentru-ea-sub-100-lei",
     "listele Systeme"
    ],
    "retea": "Profitshare",
@@ -114,7 +119,8 @@
   "https://l.profitshare.ro/l/17519393": {
    "nume": "Cercei-floare cu cristale Floris",
    "unde": [
-    "ghid cadouri-craciun-sub-100-lei-pentru-ea"
+    "ghid cadouri-craciun-sub-100-lei-pentru-ea",
+    "ghid cadouri-pentru-ea-sub-100-lei"
    ],
    "retea": "Profitshare",
    "dest": "https://www.perfectbijoux.ro/cumpara/cercei-in-forma-de-floare-cu-cristale-albe-floris-7750633",
@@ -128,6 +134,7 @@
    "nume": "Colier Vanessa, placat cu aur roz",
    "unde": [
     "ghid cadouri-craciun-sub-100-lei-pentru-ea",
+    "ghid cadouri-pentru-ea-sub-100-lei",
     "listele Systeme"
    ],
    "retea": "Profitshare",
@@ -141,7 +148,8 @@
   "https://l.profitshare.ro/l/17519396": {
    "nume": "Pandantiv Helena cu lănțișor",
    "unde": [
-    "ghid cadouri-craciun-sub-100-lei-pentru-ea"
+    "ghid cadouri-craciun-sub-100-lei-pentru-ea",
+    "ghid cadouri-pentru-ea-sub-100-lei"
    ],
    "retea": "Profitshare",
    "dest": "https://www.perfectbijoux.ro/cumpara/pandantiv-auriu-cu-cristale-multicolore-helena-cu-lantisor-7754767",
@@ -154,7 +162,8 @@
   "https://l.profitshare.ro/l/17519394": {
    "nume": "Cercei lungi cu perle Marlene",
    "unde": [
-    "ghid cadouri-craciun-sub-100-lei-pentru-ea"
+    "ghid cadouri-craciun-sub-100-lei-pentru-ea",
+    "ghid cadouri-pentru-ea-sub-100-lei"
    ],
    "retea": "Profitshare",
    "dest": "https://www.perfectbijoux.ro/cumpara/cercei-lungi-cu-perle-marlene-7750346",
@@ -167,7 +176,8 @@
   "https://l.profitshare.ro/l/17519395": {
    "nume": "Inel de argint cu piatră albastră Elena",
    "unde": [
-    "ghid cadouri-craciun-sub-100-lei-pentru-ea"
+    "ghid cadouri-craciun-sub-100-lei-pentru-ea",
+    "ghid cadouri-pentru-ea-sub-100-lei"
    ],
    "retea": "Profitshare",
    "dest": "https://www.perfectbijoux.ro/cumpara/inel-cu-piatra-albastra-ag925-elena-7750352",
@@ -181,6 +191,7 @@
    "nume": "Mai multe idei pentru ea pe eMAG",
    "unde": [
     "ghid cadouri-craciun-sub-100-lei-pentru-ea",
+    "ghid cadouri-pentru-ea-sub-100-lei",
     "prima pagină"
    ],
    "retea": "Profitshare",
@@ -202,117 +213,117 @@
    "motiv": "magazinul nu lasă verificarea automată (511)",
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftermos-tata-superhero.html": {
-   "nume": "Termos Tata Superhero",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-bouncing-shots.html": {
+   "nume": "Joc de baut Bouncing Shots",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/termos-tata-superhero.html",
+   "dest": "https://mindblower.ro/joc-de-baut-bouncing-shots.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 63.9,
+   "pret": 91.9,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-iubitorul-de-gatit.html": {
-   "nume": "Pachet Cadou pentru Iubitorul de Gatit",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fproiector-smart-cer-cu-stele.html": {
+   "nume": "Proiector Smart Cer cu stele",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/pachet-cadou-pentru-iubitorul-de-gatit.html",
+   "dest": "https://mindblower.ro/proiector-smart-cer-cu-stele.html",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 149.5,
+   "zile_eroare": 0
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-biliard-cu-shoturi.html": {
+   "nume": "Joc de baut Biliard cu shoturi",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://mindblower.ro/joc-de-baut-biliard-cu-shoturi.html",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 53.5,
+   "zile_eroare": 0
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-bucatarul-familiei.html": {
+   "nume": "Pachet Cadou pentru Bucatarul Familiei",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://mindblower.ro/pachet-cadou-pentru-bucatarul-familiei.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
    "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-fosforescenta-cu-bufnite-flanel-130-x-150-cm.html": {
-   "nume": "Patura Fosforescenta cu Bufnite Flanel 130 x 150 cm",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=9006bb06d&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Rucsac MARINA",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=24ddd576b&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Set ustensile din lemn pentru bucatarie",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=95b1c8f43&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Rucsac multifunctional Instyle negru",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=8c2db0362&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Patura cu maneci si gluga, moale si calduroasa.",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fpatura-electrica-cu-incalzire-adler-ad-7425": {
+   "nume": "Patura Electrica cu Incalzire Adler AD 7425",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/patura-fosforescenta-cu-bufnite-flanel-130-x-150-cm.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": null,
-   "zile_eroare": 0
-  },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-pentru-manichiura-si-pedichiura-pentru-barbati-18-piese.html": {
-   "nume": "Set pentru manichiura si pedichiura pentru barbati, 18 piese",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://mindblower.ro/set-pentru-manichiura-si-pedichiura-pentru-barbati-18-piese.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": null,
-   "zile_eroare": 0
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=qjZcz3j-qB40&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Ghiozdan TALLINN",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=xW_MMLdyBcvb&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Organizator de frigider reglabil Friwer  SET 2 bucati",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=6ca71d7f6&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Seif dictionar",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=3e073481d&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Suport metalic in forma de Violoncel pentru 4 sticle si 2 pahare",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ffierbator-apa-ts-499-1-7-l": {
-   "nume": "Fierbator apa TS-499, 1,7 L",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://hotpick.ro/fierbator-apa-ts-499-1-7-l",
+   "dest": "https://hotpick.ro/patura-electrica-cu-incalzire-adler-ad-7425",
    "cod": 451,
    "stare": "eroare",
    "motiv": "eroare 451",
    "zile_eroare": 1
   },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fperna-electrica-adler-ad-7415": {
-   "nume": "Perna electrica Adler AD 7415",
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fdon-t-tickle-the-hippo": {
+   "nume": "Don't Tickle the Hippo!",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://hotpick.ro/perna-electrica-adler-ad-7415",
+   "dest": "https://hotpick.ro/don-t-tickle-the-hippo",
    "cod": 451,
    "stare": "eroare",
    "motiv": "eroare 451",
@@ -351,10 +362,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-pentru-copii/pusculita-travel-fund-15-cm.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 36.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=0099d91f4&redirect_to=https%3A%2F%2Fwww.glowmania.ro%2Fgloburi-geografice-iluminate%2F30355-harta-razuibila-a-lumii-rigla-cu-lupa-sickere-ace-atasare-foto-825-x-594-cm-669578.html": {
@@ -416,10 +426,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/idei-haioase-de-cadou/poster-razbuibil-100-filme-de-neratat.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 38.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fidei-haioase-de-cadou%2Fposter-razuibil-100-de-zile-de-fitness.html": {
@@ -655,16 +664,17 @@
    "pret": 69.99,
    "zile_eroare": 0
   },
-  "https://l.profitshare.ro/l/17309365": {
-   "nume": "47011545",
+  "https://l.profitshare.ro/l/17820881": {
+   "nume": "44808659",
    "unde": [
     "listele Systeme"
    ],
    "retea": "Profitshare",
-   "dest": "https://www.libris.ro/joc/joc-de-conexiune-pentru-cupluri-noi-2/47011545",
+   "dest": "https://www.libris.ro/joc/joc-pentru-cupluri-conexiune/44808659",
    "cod": 200,
-   "stare": "stoc",
-   "motiv": "stoc epuizat",
+   "stare": "ok",
+   "motiv": "",
+   "pret": 91.0,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-de-craciun%2Fjoc-de-petrecere-tik-tok-ring-toss-include-4-pahare.html": {
@@ -719,16 +729,17 @@
    "pret": 63.0,
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-barbati%2Fset-cadou-pentru-soferi-2.html": {
-   "nume": "Set cadou pentru soferi 2",
+  "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-barbati%2Fcana-pentru-soferi.html": {
+   "nume": "Cana pentru soferi",
    "unde": [
     "listele Systeme"
    ],
    "retea": "2Performant",
-   "dest": "https://www.3gifts.ro/cadouri-pentru-barbati/set-cadou-pentru-soferi-2.html",
+   "dest": "https://www.3gifts.ro/cadouri-pentru-barbati/cana-pentru-soferi.html",
    "cod": 200,
-   "stare": "stoc",
-   "motiv": "stoc epuizat",
+   "stare": "ok",
+   "motiv": "",
+   "pret": 51.1,
    "zile_eroare": 0
   },
   "https://l.profitshare.ro/l/17317708": {
@@ -795,16 +806,17 @@
    "pret": 189.0,
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-de-craciun%2Fset-cadou-pentru-geniu.html": {
-   "nume": "Set cadou pentru geniu",
+  "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-barbati%2Fminibar-din-lemn-6-pahare-si-o-sticluta-in-locomotiva.html": {
+   "nume": "Minibar din lemn 6 pahare si o sticluta in locomotiva",
    "unde": [
     "listele Systeme"
    ],
    "retea": "2Performant",
-   "dest": "https://www.3gifts.ro/cadouri-de-craciun/set-cadou-pentru-geniu.html",
+   "dest": "https://www.3gifts.ro/cadouri-pentru-barbati/minibar-din-lemn-6-pahare-si-o-sticluta-in-locomotiva.html",
    "cod": 200,
-   "stare": "stoc",
-   "motiv": "stoc epuizat",
+   "stare": "ok",
+   "motiv": "",
+   "pret": 130.0,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fidei-haioase-de-cadou%2Fprosop-de-baie-pentru-bogati-dollar.html": {
@@ -943,10 +955,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-pentru-barbati/suport-vin-forma-butoi-12-sticle-cu-placheta-personalizabila-la-multi-ani.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 140.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-de-craciun%2Fset-pentru-gamer-can%25C4%2583-suport-pentru-can%25C4%2583-%25C8%2599i-breloc-%25C3%25AEn-form%25C4%2583-de-controller-%25C3%25AEntr-o-hus%25C4%2583-neagr%25C4%2583-elegant%25C4%2583.html": {
@@ -1005,9 +1016,8 @@
  "feed": {
   "Mindblower.ro": 580,
   "Giftspot.ro": 383,
-  "Evrik.ro": 52,
   "3gifts.ro": 1503,
-  "Hotpick.ro": 664,
+  "Hotpick.ro": 662,
   "Startdecor.ro": 2927,
   "Watch24.ro": 11
  }
