@@ -1,0 +1,48 @@
+name: Reduceri pe Telegram
+
+# Posteaza cele mai bune reduceri pe canalul de Telegram, de 3 ori pe zi
+# (~10:17, 15:17, 20:17 ora Romaniei iarna; GitHub poate intarzia cateva minute).
+# Secrete: TELEGRAM_TOKEN, TELEGRAM_CHAT, FEED_URL, FEED_URL_2
+on:
+  schedule:
+    - cron: "17 8,13,18 * * *"
+  workflow_dispatch:        # buton "Run workflow" pentru o rulare manuala
+
+permissions:
+  contents: write           # salveaza preturile si ce s-a postat
+
+concurrency:
+  group: telegram
+  cancel-in-progress: false
+
+jobs:
+  posteaza:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gaseste reducerile si posteaza pe Telegram
+        env:
+          FEED_URL: ${{ secrets.FEED_URL }}
+          FEED_URL_2: ${{ secrets.FEED_URL_2 }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+        run: python telegram_reduceri.py
+
+      - name: Salveaza preturile si postarile in repo
+        run: |
+          git config user.name "cadouri-bot"
+          git config user.email "cadouri-bot@users.noreply.github.com"
+          git add idei/telegram_preturi.json idei/telegram_postat.json 2>/dev/null || true
+          git commit -m "Telegram $(date +%F' '%H:%M)" || { echo "Nimic nou"; exit 0; }
+          # botul zilnic poate fi impins intre timp: luam ce e nou si incercam din nou
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q && exit 0
+            sleep 10
+          done
+          exit 1
