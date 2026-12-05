@@ -134,6 +134,8 @@ PAGINA = """<!DOCTYPE html>
              border:1px solid var(--visiniu); background:transparent; color:var(--visiniu); }}
   .promo .buton {{ align-self:flex-start; }}
   .gol {{ padding:24px; border-radius:18px; border:1px solid var(--linie2); color:var(--text2); margin:30px 0 64px; }}
+  .telegram {{ display:flex; flex-wrap:wrap; align-items:center; gap:14px; margin:22px 0 0; }}
+  .telegram span {{ font-size:14px; color:var(--text2); }}
   .nota {{ font-size:13px; color:var(--text2); margin:26px 0 70px; max-width:760px; }}
 </style>
 </head>
@@ -144,6 +146,8 @@ PAGINA = """<!DOCTYPE html>
   <p class="supra">Actualizat {azi}</p>
   <h1>Reduceri la <i>cadouri</i></h1>
   <p class="intro">Coduri de reducere de la magazinele cu care lucrăm și cele mai mari reduceri de azi la cadouri sub 200 de lei. Le verificăm zilnic; cele expirate dispar singure.</p>
+  <p class="telegram"><a class="buton plin" href="https://t.me/reduceri_cadouri" target="_blank" rel="noopener">Primește reducerile pe Telegram →</a>
+    <span>Postăm de 3 ori pe zi cele mai mari scăderi de preț. Gratuit.</span></p>
 </section>
 
 <section class="zona">
