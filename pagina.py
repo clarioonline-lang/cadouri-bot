@@ -47,6 +47,7 @@ def e(text):
 ZILE = ["Luni", "Marți", "Miercuri", "Joi", "Vineri", "Sâmbătă", "Duminică"]
 INSTAGRAM = "https://www.instagram.com/cadouripebuget/"
 FACEBOOK = "https://www.facebook.com/profile.php?id=61596931285889"
+TELEGRAM = "https://t.me/reduceri_cadouri"
 
 
 def pret_vechi(p):
@@ -394,7 +395,7 @@ def main():
   <div class="zona">
     <div>
       <span class="logo">Cadouri pe Buget</span>
-      <p>O idee nouă în fiecare zi și pe <a href="{FACEBOOK}" target="_blank" rel="noopener" style="color:#dba666">pagina noastră de Facebook</a>. Linkurile sunt de afiliere: dacă cumperi,
+      <p>O idee nouă în fiecare zi și pe <a href="{FACEBOOK}" target="_blank" rel="noopener" style="color:#dba666">pagina noastră de Facebook</a>, iar reducerile mari, de 3 ori pe zi, pe <a href="{TELEGRAM}" target="_blank" rel="noopener" style="color:#dba666">canalul de Telegram</a>. Linkurile sunt de afiliere: dacă cumperi,
       primim un mic comision, fără niciun cost în plus pentru tine. Prețurile și stocul se pot schimba în timpul zilei,
       verifică pe site-ul magazinului.</p>
       <p class="mic-jos">© {azi.year} Lazar Eugen Grigore, Sibiu · <a href="mailto:cadouripebuget@gmail.com" style="color:#dba666">cadouripebuget@gmail.com</a></p>
@@ -404,6 +405,7 @@ def main():
       <a href="confidentialitate.html">Confidențialitate</a>
       <a href="{FACEBOOK}" target="_blank" rel="noopener">Facebook</a>
       <a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>
+      <a href="{TELEGRAM}" target="_blank" rel="noopener">Telegram</a>
       <a href="{LISTE}" target="_blank" rel="noopener">Liste pe bugete</a>
     </nav>
   </div>
