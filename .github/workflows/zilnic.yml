@@ -83,6 +83,13 @@ jobs:
           mv ../imagini/reel-animat.mp4 ../imagini/reel.mp4
           echo "Reel animat gata"
 
+      - name: Voce in primele secunde ale Reel-ului (TTS romana, gratuit; daca nu merge, ramane fara voce)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          pip install --quiet edge-tts
+          python voce.py
+
       - name: Alege produsele pentru caruselul TikTok
         continue-on-error: true
         env:
