@@ -67,6 +67,7 @@ def main(forteaza_format=None):
                      "titlu": ["Cât crezi", "că costă?"], "subtitlu": "Scrie în comentarii 👇",
                      "produse": [produs(p, salveaza_poza(img, "p1.jpg"))]}
             indemn = "Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!"
+            voce = "Ghicește cât costă. Scrie în comentarii, apoi uită-te până la final."
             corp = (f"🎁 {p['nume']}\n💸 Răspunsul: {p['pret']} lei în loc de {reel.pret_vechi(p)} lei "
                     f"(-{p['discount']}%)")
 
@@ -78,17 +79,27 @@ def main(forteaza_format=None):
             banner = ["Trimite-i asta", "iubitului. Acum."]
             titlu, sub = ["3 cadouri", "pentru ea"], f"sub {reel.plafon(trei)} lei, care par scumpe"
             indemn = "Trimite-i asta iubitului 👀💝 (sau ia-ți singură unul)"
+            voce = f"Trei cadouri pentru ea, sub {reel.plafon(trei)} de lei, care par mult mai scumpe."
         elif fmt == "el":
             trei = reel.alege_trei(produse, reel.CUVINTE_EL)
             banner = ["Trimite-i asta", "iubitei. Pe față."]
             titlu, sub = ["3 cadouri", "pentru el"], f"sub {reel.plafon(trei)} lei, care chiar îi plac"
             indemn = "Trimite-i asta iubitei 😏🎁 Ca să nu mai primești șosete"
+            voce = f"Trei cadouri pentru el, sub {reel.plafon(trei)} de lei. Gata cu șosetele."
         else:
             trei = reel.alege_trei(produse)
             i = azi.toordinal()
             banner = list(reel.INDEMNURI[i % len(reel.INDEMNURI)][:2])
             titlu, sub = ["3 cadouri", f"sub {reel.plafon(trei)} lei"], reel.SUBTITLURI[i % len(reel.SUBTITLURI)]
             indemn = reel.INDEMNURI[i % len(reel.INDEMNURI)][2]
+            voce = f"Trei cadouri sub {reel.plafon(trei)} de lei, care par mult mai scumpe."
+            # cârlig preț-contrast pe produsul cu cea mai mare reducere: „Arată a 233 lei. Costă 107.”
+            reduse = [p for p in trei if reel.pret_vechi(p) and p["discount"] >= 40]
+            if reduse:
+                top = max(reduse, key=lambda p: p["discount"])
+                vechi, nou = reel.pret_vechi(top), round(top["pret"])
+                titlu, sub = ["Arată a", f"{vechi} lei."], f"Costă {nou} lei 👀 (și încă 2 idei)"
+                voce = f"Arată a {vechi} de lei. Costă doar {nou}. Și mai am două idei."
         if len(trei) < 3:
             sys.exit("Sub 3 produse cu poza - nu fac Reel.")
         poze = [descarca_poza(p["poza"]) for p in trei]
@@ -113,12 +124,19 @@ def main(forteaza_format=None):
         indemn = f"{serie}\n{indemn}"
         corp = f"{corp}\n\n🔔 Urmărește-ne: în fiecare zi, până pe 24, 3 cadouri noi sub buget."
 
+    # Urgență de livrare (oamenii se plâng de livrarea lentă): până pe 18 dec. „ajunge sub brad”
+    if azi.month == 12 and 6 <= azi.day <= 18:
+        corp = f"{corp}\n🚚 Comandă până pe 18 decembrie, ca să ajungă sigur sub brad."
+    elif azi.month == 12 and 19 <= azi.day <= 23:
+        corp = f"{corp}\n🚚 Mai e timp: alege livrarea rapidă și verifică termenul pe pagina produsului."
+
     props["muzica"] = "azi/muzica.m4a" if muzica else None
     (AZI_DIR / "props.json").write_text(json.dumps(props, ensure_ascii=False, indent=2), encoding="utf-8")
 
     fb, ig = reel.texte(indemn, corp)
     reel.INFO.write_text(json.dumps({"data": azi.isoformat(), "format": fmt, "fisier": str(reel.IESIRE),
                                      "muzica": muzica.name if muzica else None,
+                                     "voce": voce,
                                      "text_facebook": fb, "text_instagram": ig,
                                      "produse": [p["nume"] for p in alese],
                                 "linkuri": [{"nume": p["nume"], "pret": p["pret"], "link": p["link"]} for p in alese]},
