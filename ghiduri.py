@@ -235,7 +235,8 @@ def pagina_ghid(g, feed, toate):
       <h2>Vrei idei noi în fiecare zi?</h2>
       <p>În fiecare dimineață alegem 10 cadouri reduse, verificate. Le găsești pe prima pagină și pe
       <a href="https://www.facebook.com/profile.php?id=61596931285889" target="_blank" rel="noopener">Facebook</a> și
-      <a href="https://www.instagram.com/cadouripebuget/" target="_blank" rel="noopener">Instagram</a>.</p>
+      <a href="https://www.instagram.com/cadouripebuget/" target="_blank" rel="noopener">Instagram</a>.
+      Reducerile mari le punem de 3 ori pe zi pe <a href="https://t.me/reduceri_cadouri" target="_blank" rel="noopener">canalul de Telegram</a>.</p>
       <a class="buton mare" href="/">Vezi ideile de azi →</a>
       <div class="alte">{alte_html}</div>
     </section>
