@@ -1,97 +1,97 @@
 {
- "data": "2026-12-05",
+ "data": "2026-12-06",
  "tema": {
-  "cheie": "mos50",
-  "kicker": "Pentru ghetuță: salvează asta",
-  "titlu": "cadouri de Moș Nicolae sub 50 de lei",
+  "cheie": "tot100",
+  "kicker": "Pentru cine are deja tot",
+  "titlu": "cadouri sub 100 de lei care chiar se folosesc",
   "pret": [
-   15,
-   50
+   30,
+   100
   ],
-  "tag": "#mosnicolae"
+  "tag": "#ideidecadouri"
  },
- "parte": 5,
+ "parte": 2,
  "produse": [
   {
-   "nume": "Rucsac    Ghiozdan  Chap diverse culori",
-   "nume_scurt": "Rucsac Ghiozdan Chap diverse culori",
-   "pret": 20.3,
-   "pret_vechi": 29.0,
-   "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/rucsac-ghiozdan-negru-chap-819-4883.jpg",
-   "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=1c9bc22a2&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "nume": "Lampă de Citit LED",
+   "nume_scurt": "Lampă de Citit LED",
+   "pret": 49.0,
+   "pret_vechi": 49.0,
+   "discount": 0,
+   "imagine": "https://www.giftspot.ro/wp-content/uploads/2025/02/lampa-de-citit-led.jpg",
+   "magazin": "Giftspot.ro",
+   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Flampa-de-citit-led%2F"
   },
   {
-   "nume": "Cubul Magic Infinite Galaxii puzzle 3D unic",
-   "nume_scurt": "Cubul Magic Infinite Galaxii puzzle 3D unic",
-   "pret": 23.9,
-   "pret_vechi": 48.0,
+   "nume": "Perna Decorativa   100 Dolari     Viseaza ca un Milionar!",
+   "nume_scurt": "Perna Decorativa 100 Dolari Viseaza ca un Milionar!",
+   "pret": 52.5,
+   "pret_vechi": 75.0,
+   "discount": 30,
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/perna-decorativa-100-dolari-viseaza-ca-un-milionar-833788.jpg",
+   "magazin": "3gifts.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=iJGvr4kmgJ8z&aff_code=3dece1a07&campaign_unique=d7287555a"
+  },
+  {
+   "nume": "Breloc Luminos – Mini Felinar",
+   "nume_scurt": "Breloc Luminos",
+   "pret": 59.0,
+   "pret_vechi": 59.0,
+   "discount": 0,
+   "imagine": "https://www.giftspot.ro/wp-content/uploads/2026/10/breloc-luminos-mini-felinar-01.jpg",
+   "magazin": "Giftspot.ro",
+   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fbreloc-luminos-mini-felinar%2F"
+  },
+  {
+   "nume": "Lampa UV plianta pentru dezinfectie Nilum",
+   "nume_scurt": "Lampa UV plianta pentru dezinfectie Nilum",
+   "pret": 65.1,
+   "pret_vechi": 93.0,
+   "discount": 30,
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/lampa-uv-plianta-pentru-dezinfec-ie-nilum-innovagoods_136690-1-1560-1197.jpg",
+   "magazin": "3gifts.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=2be840adc&aff_code=3dece1a07&campaign_unique=d7287555a"
+  },
+  {
+   "nume": "Ceas Unisex, Quartz, Marea Sunrise B35325/33",
+   "nume_scurt": "Ceas Unisex",
+   "pret": 70.0,
+   "pret_vechi": 140.0,
    "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cubul-magic-infinite-galaxii-puzzle-3d-unic-152880.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcubul-magic-infinite-galaxii-puzzle-3d-unic.html"
+   "imagine": "https://www.watch24.ro/images/products/img1/6982/full/ceas-dama-marea-b35325-33-sunrise-10015.png",
+   "magazin": "Watch24.ro",
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fmarea%2F6982-ceas-unisex-quartz-marea-sunrise-b35325-33%2F"
   },
   {
-   "nume": "Magical Creatures Magic Painting Book Usborne",
-   "nume_scurt": "Magical Creatures Magic Painting Book Usborne",
-   "pret": 36.0,
-   "pret_vechi": 45.0,
-   "discount": 20,
-   "imagine": "https://hotpick.ro/image/catalog/gomag/Magical-Creatures-Magic-Painting-Book-Usborne.jpg",
-   "magazin": "Hotpick.ro",
-   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fmagical-creatures-magic-painting-book-usborne"
-  },
-  {
-   "nume": "Narwhals and Other Sea Creatures Magic Painting Book Usborne",
-   "nume_scurt": "Narwhals and Other Sea Creatures Magic Painting Book Usborne",
-   "pret": 36.99,
-   "pret_vechi": 45.0,
-   "discount": 18,
-   "imagine": "https://hotpick.ro/image/catalog/gomag/Narwhals-and-Other-Sea-Creatures-Magic-Painting-Book-Usborne.jpg",
-   "magazin": "Hotpick.ro",
-   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fnarwhals-and-other-sea-creatures-magic-painting-book-usborne"
-  },
-  {
-   "nume": "Cana The Best",
-   "nume_scurt": "Cana The Best",
-   "pret": 42.0,
-   "pret_vechi": 60.0,
+   "nume": "Mini Umidificator Difuzor de Arome Black",
+   "nume_scurt": "Mini Umidificator Difuzor de Arome Black",
+   "pret": 77.0,
+   "pret_vechi": 110.0,
    "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cana-big-boss-copie-2644-2280.jpg",
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/mini-umidificator-difuzor-de-arome-black-innovagoods_93649-6-1627-3229.jpg",
    "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=36db967b4&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=a9f3bb370&aff_code=3dece1a07&campaign_unique=d7287555a"
   },
   {
-   "nume": "Set 3 sticle apa pentru sport cu mesaje motivationale",
-   "nume_scurt": "Set 3 sticle apa pentru sport cu mesaje motivationale",
-   "pret": 44.5,
-   "pret_vechi": 89.0,
-   "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-3-sticle-apa-pentru-sport-cu-mesaje-motivationale-479183.png",
+   "nume": "Pila electrica pentru talpi set 10 accesorii",
+   "nume_scurt": "Pila electrica pentru talpi set 10 accesorii",
+   "pret": 79.9,
+   "pret_vechi": 199.0,
+   "discount": 60,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pila-electrica-pentru-talpi-set-10-accesorii-729397.png",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-3-sticle-apa-pentru-sport-cu-mesaje-motivationale.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpila-electrica-pentru-talpi-set-10-accesorii.html"
   },
   {
-   "nume": "Set 8 Puzzle + Carte - First Jigsaws And Book Garden Usborne",
-   "nume_scurt": "Set 8 Puzzle + Carte",
-   "pret": 44.99,
-   "pret_vechi": 52.0,
-   "discount": 13,
-   "imagine": "https://hotpick.ro/image/catalog/Usborne/noi/carti_august_2024/Usborne_First_Jigsaws_And_Book_Garden.jpg",
+   "nume": "Fierbator apa TS-499, 1,7 L",
+   "nume_scurt": "Fierbator apa",
+   "pret": 79.99,
+   "pret_vechi": 109.99,
+   "discount": 27,
+   "imagine": "https://hotpick.ro/image/catalog/gomag/Fierbator-apa-TS-499-1-7-L.png",
    "magazin": "Hotpick.ro",
-   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fset-8-puzzle-carte-first-jigsaws-and-book-garden-usborne"
-  },
-  {
-   "nume": "Cana Fitnessi - Strong as F CK",
-   "nume_scurt": "Cana Fitnessi",
-   "pret": 48.3,
-   "pret_vechi": 69.0,
-   "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cana-pentru-sportivi-strong-as-f-ck-754690.png",
-   "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=cRXd8_0klweO&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ffierbator-apa-ts-499-1-7-l"
   }
  ],
- "text": "Pentru ghetuță: salvează asta 📌 8 cadouri de Moș Nicolae sub 50 de lei (Partea 5)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Rucsac Ghiozdan Chap diverse culori – 20 lei\n2. Cubul Magic Infinite Galaxii puzzle 3D unic – 24 lei\n3. Magical Creatures Magic Painting Book Usborne – 36 lei\n4. Narwhals and Other Sea Creatures Magic Painting Book Usborne – 37 lei\n5. Cana The Best – 42 lei\n6. Set 3 sticle apa pentru sport cu mesaje motivationale – 44 lei\n7. Set 8 Puzzle + Carte – 45 lei\n8. Cana Fitnessi – 48 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#mosnicolae #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Pentru cine are deja tot 📌 8 cadouri sub 100 de lei care chiar se folosesc (Partea 2)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Lampă de Citit LED – 49 lei\n2. Perna Decorativa 100 Dolari Viseaza ca un Milionar! – 52 lei\n3. Breloc Luminos – 59 lei\n4. Lampa UV plianta pentru dezinfectie Nilum – 65 lei\n5. Ceas Unisex – 70 lei\n6. Mini Umidificator Difuzor de Arome Black – 77 lei\n7. Pila electrica pentru talpi set 10 accesorii – 80 lei\n8. Fierbator apa – 80 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#ideidecadouri #cadouricraciun #cadouripebuget"
 }
