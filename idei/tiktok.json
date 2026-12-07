@@ -1,97 +1,103 @@
 {
- "data": "2026-12-06",
+ "data": "2026-12-07",
  "tema": {
-  "cheie": "tot100",
-  "kicker": "Pentru cine are deja tot",
-  "titlu": "cadouri sub 100 de lei care chiar se folosesc",
+  "cheie": "ea100",
+  "kicker": "Băieți, salvați asta",
+  "titlu": "cadouri pentru ea sub 100 de lei",
+  "nu": [
+   "barbat",
+   "barba",
+   "pentru el",
+   "baieti"
+  ],
   "pret": [
    30,
    100
   ],
-  "tag": "#ideidecadouri"
+  "tag": "#cadouripentruea"
  },
  "parte": 2,
  "produse": [
   {
-   "nume": "Lampă de Citit LED",
-   "nume_scurt": "Lampă de Citit LED",
-   "pret": 49.0,
-   "pret_vechi": 49.0,
-   "discount": 0,
-   "imagine": "https://www.giftspot.ro/wp-content/uploads/2025/02/lampa-de-citit-led.jpg",
-   "magazin": "Giftspot.ro",
-   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Flampa-de-citit-led%2F"
-  },
-  {
-   "nume": "Perna Decorativa   100 Dolari     Viseaza ca un Milionar!",
-   "nume_scurt": "Perna Decorativa 100 Dolari Viseaza ca un Milionar!",
-   "pret": 52.5,
-   "pret_vechi": 75.0,
+   "nume": "Geanta frigorifica pentru bicileta",
+   "nume_scurt": "Geanta frigorifica pentru bicileta",
+   "pret": 48.3,
+   "pret_vechi": 69.0,
    "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/perna-decorativa-100-dolari-viseaza-ca-un-milionar-833788.jpg",
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/bike_beverage_cooler_bag__for_6_cans_bottles__60883-2845-4662.png",
    "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=iJGvr4kmgJ8z&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=82f920097&aff_code=3dece1a07&campaign_unique=d7287555a"
   },
   {
-   "nume": "Breloc Luminos – Mini Felinar",
-   "nume_scurt": "Breloc Luminos",
-   "pret": 59.0,
-   "pret_vechi": 59.0,
+   "nume": "Lift-the-flap Count to Ten and Back Again Usborne Books",
+   "nume_scurt": "Lift-the-flap Count to Ten and Back Again Usborne Books",
+   "pret": 61.99,
+   "pret_vechi": 61.99,
    "discount": 0,
-   "imagine": "https://www.giftspot.ro/wp-content/uploads/2026/10/breloc-luminos-mini-felinar-01.jpg",
-   "magazin": "Giftspot.ro",
-   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fbreloc-luminos-mini-felinar%2F"
+   "imagine": "https://hotpick.ro/image/catalog/Usborne/noi/nou/Lift-the-flap-Count-to-Ten-and-Back-Again-Usborne-Books.jpg",
+   "magazin": "Hotpick.ro",
+   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Flift-the-flap-count-to-ten-and-back-again-usborne-books"
   },
   {
-   "nume": "Lampa UV plianta pentru dezinfectie Nilum",
-   "nume_scurt": "Lampa UV plianta pentru dezinfectie Nilum",
-   "pret": 65.1,
-   "pret_vechi": 93.0,
-   "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/lampa-uv-plianta-pentru-dezinfec-ie-nilum-innovagoods_136690-1-1560-1197.jpg",
-   "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=2be840adc&aff_code=3dece1a07&campaign_unique=d7287555a"
-  },
-  {
-   "nume": "Ceas Unisex, Quartz, Marea Sunrise B35325/33",
-   "nume_scurt": "Ceas Unisex",
-   "pret": 70.0,
-   "pret_vechi": 140.0,
+   "nume": "Joc de baut Beer Pong Party",
+   "nume_scurt": "Joc de baut Beer Pong Party",
+   "pret": 63.5,
+   "pret_vechi": 127.0,
    "discount": 50,
-   "imagine": "https://www.watch24.ro/images/products/img1/6982/full/ceas-dama-marea-b35325-33-sunrise-10015.png",
-   "magazin": "Watch24.ro",
-   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fmarea%2F6982-ceas-unisex-quartz-marea-sunrise-b35325-33%2F"
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/joc-de-baut-beer-pong-party-847368.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-beer-pong-party.html"
   },
   {
-   "nume": "Mini Umidificator Difuzor de Arome Black",
-   "nume_scurt": "Mini Umidificator Difuzor de Arome Black",
-   "pret": 77.0,
-   "pret_vechi": 110.0,
+   "nume": "Geanta sport NARVIK",
+   "nume_scurt": "Geanta sport NARVIK",
+   "pret": 73.5,
+   "pret_vechi": 105.0,
    "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/mini-umidificator-difuzor-de-arome-black-innovagoods_93649-6-1627-3229.jpg",
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/geanta-sport-narvik-777074.jpg",
    "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=a9f3bb370&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=4dd92a08a&aff_code=3dece1a07&campaign_unique=d7287555a"
   },
   {
-   "nume": "Pila electrica pentru talpi set 10 accesorii",
-   "nume_scurt": "Pila electrica pentru talpi set 10 accesorii",
+   "nume": "Kit Brățări de Yoga DIY",
+   "nume_scurt": "Kit Brățări de Yoga DIY",
+   "pret": 74.0,
+   "pret_vechi": 74.0,
+   "discount": 0,
+   "imagine": "https://www.giftspot.ro/wp-content/uploads/2020/08/kit-bratari-de-yoga-diy-2.jpg",
+   "magazin": "Giftspot.ro",
+   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fkit-bratari-de-yoga-diy%2F"
+  },
+  {
+   "nume": "Aparat de peeling ultrasonic pentru fata",
+   "nume_scurt": "Aparat de peeling ultrasonic pentru fata",
    "pret": 79.9,
    "pret_vechi": 199.0,
    "discount": 60,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pila-electrica-pentru-talpi-set-10-accesorii-729397.png",
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/aparat-de-peeling-ultrasonic-pentru-fata-977889.png",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpila-electrica-pentru-talpi-set-10-accesorii.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Faparat-de-peeling-ultrasonic-pentru-fata.html"
   },
   {
-   "nume": "Fierbator apa TS-499, 1,7 L",
-   "nume_scurt": "Fierbator apa",
-   "pret": 79.99,
+   "nume": "Set cadou Buchet romantic 7 trandafiri de sapun",
+   "nume_scurt": "Set cadou Buchet romantic 7 trandafiri de sapun",
+   "pret": 81.9,
+   "pret_vechi": 167.0,
+   "discount": 51,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-cadou-buchet-romantic-7-trandafiri-de-sapun-551929.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-buchet-romantic-7-trandafiri-de-sapun.html"
+  },
+  {
+   "nume": "Uscator de par, sistem montare pe perete, Adler AD 2252",
+   "nume_scurt": "Uscator de par",
+   "pret": 94.99,
    "pret_vechi": 109.99,
-   "discount": 27,
-   "imagine": "https://hotpick.ro/image/catalog/gomag/Fierbator-apa-TS-499-1-7-L.png",
+   "discount": 14,
+   "imagine": "https://hotpick.ro/image/catalog/gomag/Uscator-de-par-sistem-montare-pe-perete-Adler-AD-2252.jpg",
    "magazin": "Hotpick.ro",
-   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ffierbator-apa-ts-499-1-7-l"
+   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fuscator-de-par-sistem-montare-pe-perete-adler-ad-2252"
   }
  ],
- "text": "Pentru cine are deja tot 📌 8 cadouri sub 100 de lei care chiar se folosesc (Partea 2)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Lampă de Citit LED – 49 lei\n2. Perna Decorativa 100 Dolari Viseaza ca un Milionar! – 52 lei\n3. Breloc Luminos – 59 lei\n4. Lampa UV plianta pentru dezinfectie Nilum – 65 lei\n5. Ceas Unisex – 70 lei\n6. Mini Umidificator Difuzor de Arome Black – 77 lei\n7. Pila electrica pentru talpi set 10 accesorii – 80 lei\n8. Fierbator apa – 80 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Băieți, salvați asta 📌 8 cadouri pentru ea sub 100 de lei (Partea 2)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Geanta frigorifica pentru bicileta – 48 lei\n2. Lift-the-flap Count to Ten and Back Again Usborne Books – 62 lei\n3. Joc de baut Beer Pong Party – 64 lei\n4. Geanta sport NARVIK – 74 lei\n5. Kit Brățări de Yoga DIY – 74 lei\n6. Aparat de peeling ultrasonic pentru fata – 80 lei\n7. Set cadou Buchet romantic 7 trandafiri de sapun – 82 lei\n8. Uscator de par – 95 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget"
 }

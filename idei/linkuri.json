@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-06",
+ "actualizat": "2026-12-07",
  "destinatii": {
   "https://l.profitshare.ro/l/17309362": "https://www.perfectbijoux.ro/cumpara/inel-tennis-luciana-7750291",
   "https://l.profitshare.ro/l/17309366": "https://www.perfectbijoux.ro/cumpara/cercei-cu-perle-mira-7750304",
@@ -213,60 +213,60 @@
    "motiv": "magazinul nu lasă verificarea automată (511)",
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Faparat-curatare-cu-ultrasunete.html": {
-   "nume": "Aparat curatare cu ultrasunete",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-bowling-cu-shoturi.html": {
+   "nume": "Joc de baut Bowling cu shoturi",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/aparat-curatare-cu-ultrasunete.html",
+   "dest": "https://mindblower.ro/joc-de-baut-bowling-cu-shoturi.html",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 68.5,
+   "zile_eroare": 0
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-trio-rucsac-laptop-cu-usb-gri.html": {
+   "nume": "Set 3 in 1 Rucsac calatorie si laptop cu USB, Geanta si Portofel, Rucsac 41x30x13 cm, Poliester durabil, Ideal pentru scoala, birou si City Break, Gri",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://mindblower.ro/set-trio-rucsac-laptop-cu-usb-gri.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
    "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-tacamuri-si-farfurii-pentru-picnic-20-piese.html": {
-   "nume": "Set tacamuri si farfurii pentru picnic 20 piese",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-2-pahare-whiskey-costumul-lui-mos-craciun.html": {
+   "nume": "Set 2 Pahare whiskey costumul lui Mos Craciun",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/set-tacamuri-si-farfurii-pentru-picnic-20-piese.html",
+   "dest": "https://mindblower.ro/set-2-pahare-whiskey-costumul-lui-mos-craciun.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 137.0,
+   "pret": 71.9,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fghiveci-purificator-de-aer-cu-usb.html": {
-   "nume": "Ghiveci purificator de aer cu USB",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fgenerator-de-ozon-portabil-dual-mode.html": {
+   "nume": "Generator de Ozon portabil Dual Mode",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/ghiveci-purificator-de-aer-cu-usb.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": null,
-   "zile_eroare": 0
-  },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-3-sticle-apa-pentru-sport-cu-mesaje-motivationale.html": {
-   "nume": "Set 3 sticle apa pentru sport cu mesaje motivationale",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://mindblower.ro/set-3-sticle-apa-pentru-sport-cu-mesaje-motivationale.html",
+   "dest": "https://mindblower.ro/generator-de-ozon-portabil-dual-mode.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
    "pret": null,
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=4dd92a08a&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Geanta sport NARVIK",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=f6b389c5b&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Perna pentru boieri 500 euro",
    "unde": [
     "ideile de azi"
    ],
@@ -275,8 +275,8 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=139174fe3&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Tablou decorativ Home  cu 2 poze si 90 litere si simboluri",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=1G1R1akzSx7J&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Pahar de vin cu clopotel - Pentru lenesi",
    "unde": [
     "ideile de azi"
    ],
@@ -285,8 +285,8 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=695d2799d&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Seif dictionar",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=c7f169096&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Decantor Whisky , On the Rocks 1300 ml",
    "unde": [
     "ideile de azi"
    ],
@@ -295,8 +295,8 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=0YT2iOpR93gm&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Pahar de Gin Urias cu Spinner Interactiv   ,Spin for Gin",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=tP183jQw2vE_&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Perna de calatorie FRIEND",
    "unde": [
     "ideile de azi"
    ],
@@ -305,25 +305,25 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fmasina-de-tuns-barba-incarcare-usb-camry-cr-2833": {
-   "nume": "Masina de tuns barba incarcare USB Camry CR 2833",
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fset-platou-din-lemn-si-cutit-pentru-servire-pizza-livoo-mes138": {
+   "nume": "Set platou din lemn si cutit pentru servire pizza Livoo MES138",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://hotpick.ro/masina-de-tuns-barba-incarcare-usb-camry-cr-2833",
+   "dest": "https://hotpick.ro/set-platou-din-lemn-si-cutit-pentru-servire-pizza-livoo-mes138",
    "cod": 451,
    "stare": "eroare",
    "motiv": "eroare 451",
    "zile_eroare": 1
   },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Faparat-de-sandwich-5-in-1-do9242w-cu-placi-interschimbabile-pentru-pregatire-sandwich-waffe-gogosi-750-w": {
-   "nume": "Aparat de sandwich 5 in 1 DO9242W cu placi interschimbabile, pentru pregatire sandwich, waffe, gogosi 750 W",
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fcamera-de-supraveghere-clip-sonic-x95pc-wifi": {
+   "nume": "Camera de supraveghere Clip Sonic X95PC, Wifi",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://hotpick.ro/aparat-de-sandwich-5-in-1-do9242w-cu-placi-interschimbabile-pentru-pregatire-sandwich-waffe-gogosi-750-w",
+   "dest": "https://hotpick.ro/camera-de-supraveghere-clip-sonic-x95pc-wifi",
    "cod": 451,
    "stare": "eroare",
    "motiv": "eroare 451",
@@ -415,9 +415,8 @@
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/idei-haioase-de-cadou/clepsidra-amuzanta-verifica-perfomanta-iubitului.html",
    "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 43.0,
+   "stare": "stoc",
+   "motiv": "stoc epuizat",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fidei-haioase-de-cadou%2Fposter-razbuibil-100-filme-de-neratat.html": {
@@ -543,9 +542,8 @@
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-de-craciun/pern%C4%83-gamer.html",
    "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 49.0,
+   "stare": "stoc",
+   "motiv": "stoc epuizat",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-copii%2Fset-cana-gamer-si-masca-de-dormit.html": {
@@ -1015,11 +1013,11 @@
   }
  },
  "feed": {
-  "Mindblower.ro": 577,
+  "Mindblower.ro": 576,
   "Giftspot.ro": 383,
-  "3gifts.ro": 1500,
-  "Hotpick.ro": 674,
-  "Startdecor.ro": 2929,
+  "3gifts.ro": 1497,
+  "Hotpick.ro": 671,
+  "Startdecor.ro": 2923,
   "Watch24.ro": 11
  }
 }
