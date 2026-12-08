@@ -1,33 +1,31 @@
-# Postare Facebook – 2026-12-07
+# Postare Facebook – 2026-12-08
 
-## ⚠️ Linkuri de verificat (4)
+## ⚠️ Linkuri de verificat (2)
 
-- Clepsidra amuzanta verifica perfomanta iubitului – stoc epuizat (în: listele Systeme)
-- 47849354 – stoc epuizat (în: listele Systeme)
-- Pernă gamer – stoc epuizat (în: listele Systeme)
-- Minibar din lemn 6 pahare si o sticluta in locomotiva – stoc epuizat (în: listele Systeme)
+- 30355 harta razuibila a lumii rigla cu lupa sickere ace atasare foto 825 x 594 cm 669578 – stoc epuizat (în: listele Systeme)
+- Set pentru iubitorii pianulu – stoc epuizat (în: listele Systeme)
 
 Detalii: idei/linkuri.md
 
 ---
-**Tema:** Cadouri sub 50 lei · **Postare:** automat, ~06:00
+**Tema:** Pentru ea · **Postare:** automat, ~06:00
 
 ## Produsul ales
 
-**Perna pentru boieri 500 euro** · 42 lei · -30% · 3gifts.ro
+**Cutie de bijuterii  neagra, My Treasure, Bratara 7 Chakre CADOU** · 60 lei · -50% · Mindblower.ro
 
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/perna-pentru-boieri-500-euro-544738.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cutie-de-bijuterii-neagra-my-treasure-bratara-7-chakre-cadou-706206.jpg)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-Cadouri sub 50 lei: ideea de azi ✨
+Nu știi ce să cumperi? Pentru ea 🎁
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Perna pentru boieri 500 euro
-💸 42 lei în loc de ~60 lei (-30%)
+🎁 Cutie de bijuterii  neagra, My Treasure, Bratara 7 Chakre CADOU
+💸 60 lei în loc de ~120 lei (-50%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -40,10 +38,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Perna pentru boieri 500 euro – 42 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=f6b389c5b&aff_code=3dece1a07&campaign_unique=d7287555a
+• Cutie de bijuterii  neagra, My Treasure, Bratara 7 Chakre CADOU – 60 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-de-bijuterii-neagra-21x13x5-8cm-my-treasure.html
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
+
+## Rezervă (dacă primul nu-ți place)
+
+**Geanta Sport Relax** · 51 lei · -30%
+
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=6acbf345c&aff_code=3dece1a07&campaign_unique=d7287555a
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -57,11 +61,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-Cadouri sub 50 lei: ideea de azi ✨
+Nu știi ce să cumperi? Pentru ea 🎁
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Perna pentru boieri 500 euro
-💸 42 lei în loc de ~60 lei (-30%)
+🎁 Cutie de bijuterii  neagra, My Treasure, Bratara 7 Chakre CADOU
+💸 60 lei în loc de ~120 lei (-50%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -77,12 +81,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Etichetează pe cine trebuie să vadă asta 😉🎁
+Trimite-i asta iubitului 👀💝 (sau ia-ți singură unul)
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Set 2 Pahare whiskey costumul lui Mos Craciun – 72 lei (în loc de 144 lei)
-2️⃣ Joc de baut Bowling cu shoturi – 68 lei (în loc de 136 lei)
-3️⃣ Generator de Ozon portabil Dual Mode – 150 lei (în loc de 326 lei)
+1️⃣ Geanta Sport Relax – 51 lei (în loc de 73 lei)
+2️⃣ Joc de baut Beer Pong Party – 64 lei (în loc de 128 lei)
+3️⃣ Cutie de bijuterii  neagra, My Treasure, Bratara 7 Chakre CADOU – 60 lei (în loc de 120 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -98,22 +102,22 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Băieți, salvați asta 📌 8 cadouri pentru ea sub 100 de lei (Partea 2)
+Fete, salvați asta 📌 8 cadouri pentru el sub 200 de lei (Partea 1)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Geanta frigorifica pentru bicileta – 48 lei
-2. Lift-the-flap Count to Ten and Back Again Usborne Books – 62 lei
-3. Joc de baut Beer Pong Party – 64 lei
-4. Geanta sport NARVIK – 74 lei
-5. Kit Brățări de Yoga DIY – 74 lei
-6. Aparat de peeling ultrasonic pentru fata – 80 lei
-7. Set cadou Buchet romantic 7 trandafiri de sapun – 82 lei
-8. Uscator de par – 95 lei
+1. Husa protectoare de masina pentru animale de companie – 66 lei
+2. Suport 3 sticle de vin din bambus personalizat – 69 lei
+3. Manusi de bucatarie Pisicuta – 69 lei
+4. Ceas LED cu incarcare wireless – 70 lei
+5. Ceas barbatesc Quartz – 90 lei
+6. Pachet Cadou pentru Bucatarul Ordonat – 104 lei
+7. Pachet Cadou Barbati – 106 lei
+8. Set de ingrijire multifunctional 6 in 1 Adler – 110 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 
-#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget
+#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.

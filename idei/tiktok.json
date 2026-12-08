@@ -1,103 +1,109 @@
 {
- "data": "2026-12-07",
+ "data": "2026-12-08",
  "tema": {
-  "cheie": "ea100",
-  "kicker": "Băieți, salvați asta",
-  "titlu": "cadouri pentru ea sub 100 de lei",
+  "cheie": "el200",
+  "kicker": "Fete, salvați asta",
+  "titlu": "cadouri pentru el sub 200 de lei",
   "nu": [
-   "barbat",
-   "barba",
-   "pentru el",
-   "baieti"
+   "dama",
+   "femei",
+   "bijuter",
+   "cercei",
+   "colier",
+   "ruj",
+   "machiaj",
+   "unghii",
+   "pentru ea",
+   "fete"
   ],
   "pret": [
-   30,
-   100
+   60,
+   200
   ],
-  "tag": "#cadouripentruea"
+  "tag": "#cadouripentruel"
  },
- "parte": 2,
+ "parte": 1,
  "produse": [
   {
-   "nume": "Geanta frigorifica pentru bicileta",
-   "nume_scurt": "Geanta frigorifica pentru bicileta",
-   "pret": 48.3,
-   "pret_vechi": 69.0,
+   "nume": "Husa protectoare de masina pentru animale de companie",
+   "nume_scurt": "Husa protectoare de masina pentru animale de companie",
+   "pret": 66.5,
+   "pret_vechi": 95.0,
    "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/bike_beverage_cooler_bag__for_6_cans_bottles__60883-2845-4662.png",
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/husa-protectoare-de-ma-ina-pentru-animale-de-companie-innovagoods-(1).jpg-1511-5596.jpg",
    "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=82f920097&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=df56559c1&aff_code=3dece1a07&campaign_unique=d7287555a"
   },
   {
-   "nume": "Lift-the-flap Count to Ten and Back Again Usborne Books",
-   "nume_scurt": "Lift-the-flap Count to Ten and Back Again Usborne Books",
-   "pret": 61.99,
-   "pret_vechi": 61.99,
-   "discount": 0,
-   "imagine": "https://hotpick.ro/image/catalog/Usborne/noi/nou/Lift-the-flap-Count-to-Ten-and-Back-Again-Usborne-Books.jpg",
-   "magazin": "Hotpick.ro",
-   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Flift-the-flap-count-to-ten-and-back-again-usborne-books"
+   "nume": "Suport  3 sticle de vin din bambus personalizat",
+   "nume_scurt": "Suport 3 sticle de vin din bambus personalizat",
+   "pret": 69.3,
+   "pret_vechi": 99.0,
+   "discount": 30,
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/suport-3-sticle-de-vin-din-bambus-personalizat-802997.jpg",
+   "magazin": "3gifts.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=xkLE-O1KhetY&aff_code=3dece1a07&campaign_unique=d7287555a"
   },
   {
-   "nume": "Joc de baut Beer Pong Party",
-   "nume_scurt": "Joc de baut Beer Pong Party",
-   "pret": 63.5,
-   "pret_vechi": 127.0,
+   "nume": "Manusi de bucatarie Pisicuta",
+   "nume_scurt": "Manusi de bucatarie Pisicuta",
+   "pret": 69.3,
+   "pret_vechi": 99.0,
+   "discount": 30,
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/manusi-de-bucatarie-pisicuta-090750.jpg",
+   "magazin": "3gifts.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=ae374dca2&aff_code=3dece1a07&campaign_unique=d7287555a"
+  },
+  {
+   "nume": "Ceas LED cu incarcare wireless",
+   "nume_scurt": "Ceas LED cu incarcare wireless",
+   "pret": 69.5,
+   "pret_vechi": 139.0,
    "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/joc-de-baut-beer-pong-party-847368.png",
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/ceas-led-cu-incarcare-wireless-466671.png",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-beer-pong-party.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fceas-led-cu-incarcare-wireless.html"
   },
   {
-   "nume": "Geanta sport NARVIK",
-   "nume_scurt": "Geanta sport NARVIK",
-   "pret": 73.5,
-   "pret_vechi": 105.0,
-   "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/geanta-sport-narvik-777074.jpg",
-   "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=4dd92a08a&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "nume": "Ceas barbatesc Quartz, BUSINESS Cronograf, Data, Zi a saptamanii",
+   "nume_scurt": "Ceas barbatesc Quartz",
+   "pret": 90.0,
+   "pret_vechi": 180.0,
+   "discount": 50,
+   "imagine": "https://www.watch24.ro/images/products/img1/4937/full/ceas-barbatesc-oubels-business-cronograf-data-zi-a-saptamanii-70330.png",
+   "magazin": "Watch24.ro",
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-barbatesti%2Foubels%2F4937-ceas-barbatesc-quartz-business-cronograf-data-zi-a-saptamanii%2F"
   },
   {
-   "nume": "Kit Brățări de Yoga DIY",
-   "nume_scurt": "Kit Brățări de Yoga DIY",
-   "pret": 74.0,
-   "pret_vechi": 74.0,
-   "discount": 0,
-   "imagine": "https://www.giftspot.ro/wp-content/uploads/2020/08/kit-bratari-de-yoga-diy-2.jpg",
-   "magazin": "Giftspot.ro",
-   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fkit-bratari-de-yoga-diy%2F"
-  },
-  {
-   "nume": "Aparat de peeling ultrasonic pentru fata",
-   "nume_scurt": "Aparat de peeling ultrasonic pentru fata",
-   "pret": 79.9,
-   "pret_vechi": 199.0,
-   "discount": 60,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/aparat-de-peeling-ultrasonic-pentru-fata-977889.png",
+   "nume": "Pachet Cadou pentru Bucatarul Ordonat",
+   "nume_scurt": "Pachet Cadou pentru Bucatarul Ordonat",
+   "pret": 104.1,
+   "pret_vechi": 234.0,
+   "discount": 56,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pachet-cadou-pentru-bucatarul-ordonat-716304.jpg",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Faparat-de-peeling-ultrasonic-pentru-fata.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-bucatarul-ordonat.html"
   },
   {
-   "nume": "Set cadou Buchet romantic 7 trandafiri de sapun",
-   "nume_scurt": "Set cadou Buchet romantic 7 trandafiri de sapun",
-   "pret": 81.9,
-   "pret_vechi": 167.0,
-   "discount": 51,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-cadou-buchet-romantic-7-trandafiri-de-sapun-551929.png",
+   "nume": "Pachet Cadou Barbati, Pentru Soferul cu Personalitate",
+   "nume_scurt": "Pachet Cadou Barbati",
+   "pret": 106.2,
+   "pret_vechi": 327.0,
+   "discount": 68,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pachet-cadou-barbati-pentru-soferul-cu-personalitate-871495.jpg",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-buchet-romantic-7-trandafiri-de-sapun.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-barbati-pentru-soferul-cu-personalitate.html"
   },
   {
-   "nume": "Uscator de par, sistem montare pe perete, Adler AD 2252",
-   "nume_scurt": "Uscator de par",
-   "pret": 94.99,
-   "pret_vechi": 109.99,
-   "discount": 14,
-   "imagine": "https://hotpick.ro/image/catalog/gomag/Uscator-de-par-sistem-montare-pe-perete-Adler-AD-2252.jpg",
+   "nume": "Set de ingrijire multifunctional  6 in 1 Adler AD 2944 , Tuns Facial Si Corporal, Cu Diverse Accesorii",
+   "nume_scurt": "Set de ingrijire multifunctional 6 in 1 Adler",
+   "pret": 109.99,
+   "pret_vechi": 129.99,
+   "discount": 15,
+   "imagine": "https://hotpick.ro/image/catalog/Adler/MAI2024/ad_2944.jpg",
    "magazin": "Hotpick.ro",
-   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fuscator-de-par-sistem-montare-pe-perete-adler-ad-2252"
+   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fset-de-ingrijire-multifunctional-6-in-1-adler-ad-2944-tuns-facial-si-corporal-cu-diverse-accesorii"
   }
  ],
- "text": "Băieți, salvați asta 📌 8 cadouri pentru ea sub 100 de lei (Partea 2)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Geanta frigorifica pentru bicileta – 48 lei\n2. Lift-the-flap Count to Ten and Back Again Usborne Books – 62 lei\n3. Joc de baut Beer Pong Party – 64 lei\n4. Geanta sport NARVIK – 74 lei\n5. Kit Brățări de Yoga DIY – 74 lei\n6. Aparat de peeling ultrasonic pentru fata – 80 lei\n7. Set cadou Buchet romantic 7 trandafiri de sapun – 82 lei\n8. Uscator de par – 95 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Fete, salvați asta 📌 8 cadouri pentru el sub 200 de lei (Partea 1)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Husa protectoare de masina pentru animale de companie – 66 lei\n2. Suport 3 sticle de vin din bambus personalizat – 69 lei\n3. Manusi de bucatarie Pisicuta – 69 lei\n4. Ceas LED cu incarcare wireless – 70 lei\n5. Ceas barbatesc Quartz – 90 lei\n6. Pachet Cadou pentru Bucatarul Ordonat – 104 lei\n7. Pachet Cadou Barbati – 106 lei\n8. Set de ingrijire multifunctional 6 in 1 Adler – 110 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget"
 }

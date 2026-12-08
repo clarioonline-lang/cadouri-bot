@@ -1,22 +1,22 @@
-# Idei de cadouri - 2026-12-07
-10 produse alese din 6061 (pret 30-200 lei).
+# Idei de cadouri - 2026-12-08
+10 produse alese din 6088 (pret 30-200 lei).
 
 ---
 
-## 1. Joc de baut Bowling cu shoturi
-**68 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
+## 1. Patura Luna Fosforescenta Gri Flanel 130 x 150 cm
+**80 lei** · **-56%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/joc-de-baut-bowling-cu-shoturi-834276.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/patura-luna-fosforescenta-gri-flanel-130-x-150-cm-316433.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-bowling-cu-shoturi.html
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-luna-fosforescenta-gri-flanel-130-x-150-cm.html
 
 **Caption propus:**
 
 ```
-Nu știi ce să-i iei? 🎁
+Pentru cine are deja tot 😄
 
-Joc de baut Bowling cu shoturi
-Acum la 68 lei (redus cu 50% de la 137 lei).
+Patura Luna Fosforescenta Gri Flanel 130 x 150 cm
+Acum la 80 lei (redus cu 56% de la 179 lei).
 
 Link în bio 🔗
 
@@ -25,20 +25,20 @@ Link în bio 🔗
 
 ---
 
-## 2. Set 3 in 1 Rucsac calatorie si laptop cu USB, Geanta si Portofel, Rucsac 41x30x13 cm, Poliester durabil, Ideal pentru scoala, birou si City Break, Gri
-**80 lei** · **-50%** · Mindblower.ro · cadouri secret santa
+## 2. Cutie de bijuterii  neagra, My Treasure, Bratara 7 Chakre CADOU
+**60 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-3-in-1-rucsac-calatorie-si-laptop-cu-usb-geanta-si-portofel-brand-rucsac-41x30x13-cm-poliester-durabil-ideal-pentru-scoala-birou-si-city-break-gri-487553.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cutie-de-bijuterii-neagra-my-treasure-bratara-7-chakre-cadou-706206.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-trio-rucsac-laptop-cu-usb-gri.html
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-de-bijuterii-neagra-21x13x5-8cm-my-treasure.html
 
 **Caption propus:**
 
 ```
 Idee de cadou care chiar se folosește 👇
 
-Set 3 in 1 Rucsac calatorie si laptop cu USB, Geanta si Portofel, Rucsac 41x30x13 cm, Poliester durabil, Ideal pentru scoala, birou si City Break, Gri
-Acum la 80 lei (redus cu 50% de la 159 lei).
+Cutie de bijuterii  neagra, My Treasure, Bratara 7 Chakre CADOU
+Acum la 60 lei (redus cu 50% de la 119 lei).
 
 Link în bio 🔗
 
@@ -47,20 +47,108 @@ Link în bio 🔗
 
 ---
 
-## 3. Set 2 Pahare whiskey costumul lui Mos Craciun
-**72 lei** · **-50%** · Mindblower.ro · gadget
+## 3. Joc de baut Beer Pong Party
+**64 lei** · **-50%** · Mindblower.ro · cadouri colegi birou
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-2-pahare-whiskey-costumul-lui-mos-craciun-690432.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/joc-de-baut-beer-pong-party-847368.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-2-pahare-whiskey-costumul-lui-mos-craciun.html
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-beer-pong-party.html
+
+**Caption propus:**
+
+```
+Cadou sub radar, efect garantat ✨
+
+Joc de baut Beer Pong Party
+Acum la 64 lei (redus cu 50% de la 127 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 4. Patura Picnic Fun cu Buzunar
+**111 lei** · **-53%** · Mindblower.ro · Top 100 Cadouri
+
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/patura-picnic-fun-cu-buzunar-919354.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-picnic-fun-cu-buzunar.html
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Patura Picnic Fun cu Buzunar
+Acum la 111 lei (redus cu 53% de la 235 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 5. Geanta Sport Relax
+**51 lei** · **-30%** · 3gifts.ro  · Sport si timp liber
+
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/geanta-sport-relax-915724.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=6acbf345c&aff_code=3dece1a07&campaign_unique=d7287555a
+
+**Caption propus:**
+
+```
+Cadou sub radar, efect garantat ✨
+
+Geanta Sport Relax
+Acum la 51 lei (redus cu 30% de la 73 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 6. Geanta sport MARINA
+**69 lei** · **-30%** · 3gifts.ro  · Reducere
+
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/geanta-sport-marina-195785.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=c0a854f88&aff_code=3dece1a07&campaign_unique=d7287555a
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Geanta sport MARINA
+Acum la 69 lei (redus cu 30% de la 99 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 7. Set Cadou pentru pasionatul de muzica- Agenda +Set scris + Cana
+**180 lei** · 3gifts.ro  · Cadouri personalizate
+
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-cadou-pentru-avocat-agenda-set-scris-cana-copie-276323.png)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=sQDCfOR3J25l&aff_code=3dece1a07&campaign_unique=d7287555a
 
 **Caption propus:**
 
 ```
 Pentru cine are deja tot 😄
 
-Set 2 Pahare whiskey costumul lui Mos Craciun
-Acum la 72 lei (redus cu 50% de la 144 lei).
+Set Cadou pentru pasionatul de muzica- Agenda +Set scris + Cana
+Costă 180 lei.
 
 Link în bio 🔗
 
@@ -69,64 +157,20 @@ Link în bio 🔗
 
 ---
 
-## 4. Generator de Ozon portabil Dual Mode
-**150 lei** · **-54%** · Mindblower.ro · Top 100 Cadouri
+## 8. Cadou pentru profesor de geografie- Agenda +Set scris + Cana
+**180 lei** · 3gifts.ro  · Cadouri personalizate
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/generator-de-ozon-portabil-dual-mode-174132.jpg)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cadou-pentru-profesor-de-informatica-agenda-set-scris-cana-copie-109755.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fgenerator-de-ozon-portabil-dual-mode.html
-
-**Caption propus:**
-
-```
-Cadou sub radar, efect garantat ✨
-
-Generator de Ozon portabil Dual Mode
-Acum la 150 lei (redus cu 54% de la 323 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 5. Perna pentru boieri 500 euro
-**42 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
-
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/perna-pentru-boieri-500-euro-544738.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=f6b389c5b&aff_code=3dece1a07&campaign_unique=d7287555a
-
-**Caption propus:**
-
-```
-Nu știi ce să-i iei? 🎁
-
-Perna pentru boieri 500 euro
-Acum la 42 lei (redus cu 30% de la 60 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 6. Pahar de vin cu clopotel - Pentru lenesi
-**55 lei** · **-30%** · 3gifts.ro  · Cadouri evenimente
-
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/pahar-de-vin-pentru-lenes-ring-for-wine-825149.png)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=1G1R1akzSx7J&aff_code=3dece1a07&campaign_unique=d7287555a
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=QahnVSHKUZqp&aff_code=3dece1a07&campaign_unique=d7287555a
 
 **Caption propus:**
 
 ```
 Pentru cine are deja tot 😄
 
-Pahar de vin cu clopotel - Pentru lenesi
-Acum la 55 lei (redus cu 30% de la 79 lei).
+Cadou pentru profesor de geografie- Agenda +Set scris + Cana
+Costă 180 lei.
 
 Link în bio 🔗
 
@@ -135,20 +179,20 @@ Link în bio 🔗
 
 ---
 
-## 7. Decantor Whisky , On the Rocks 1300 ml
-**104 lei** · **-30%** · 3gifts.ro  · Pentru cine
+## 9. Tigaie rosie cu capac MEP131R, diametru 26 cm
+**120 lei** · **-25%** · Hotpick.ro · Tigai si Tigai electrice
 
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/decantor-whisky-on-the-rocks-1300-ml-613449.jpeg)
+![poza](https://hotpick.ro/image/catalog/gomag/Tigaie-rosie-cu-capac-MEP131R-diametru-26-cm.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=c7f169096&aff_code=3dece1a07&campaign_unique=d7287555a
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ftigaie-rosie-cu-capac-mep131r-diametru-26-cm
 
 **Caption propus:**
 
 ```
-Cadou sub radar, efect garantat ✨
+Idee de cadou care chiar se folosește 👇
 
-Decantor Whisky , On the Rocks 1300 ml
-Acum la 104 lei (redus cu 30% de la 149 lei).
+Tigaie rosie cu capac MEP131R, diametru 26 cm
+Acum la 120 lei (redus cu 25% de la 160 lei).
 
 Link în bio 🔗
 
@@ -157,64 +201,20 @@ Link în bio 🔗
 
 ---
 
-## 8. Perna de calatorie FRIEND
-**70 lei** · **-30%** · 3gifts.ro  · Pentru cine
+## 10. Pistol de masaj Livoo DOS200, 6 viteze, 40 min, 4 capete, 24W
+**100 lei** · **-29%** · Hotpick.ro · Aparate masaj
 
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/perna-decorativa-100-dolari-viseaza-ca-un-milionar-copie-601050.jpg)
+![poza](https://hotpick.ro/image/catalog/Livoo/DOS200/wireless-massage-gun.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=tP183jQw2vE_&aff_code=3dece1a07&campaign_unique=d7287555a
-
-**Caption propus:**
-
-```
-Nu știi ce să-i iei? 🎁
-
-Perna de calatorie FRIEND
-Acum la 70 lei (redus cu 30% de la 100 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 9. Set platou din lemn si cutit pentru servire pizza Livoo MES138
-**110 lei** · **-21%** · Hotpick.ro · Tavi si Platouri Servire
-
-![poza](https://hotpick.ro/image/catalog/Delta/LIVOO/Ian2023/MES138_HD_01.JPG)
-
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fset-platou-din-lemn-si-cutit-pentru-servire-pizza-livoo-mes138
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fpistol-de-masaj-livoo-dos200-6-viteze-40-min-4-capete-24w
 
 **Caption propus:**
 
 ```
-Cadou sub radar, efect garantat ✨
+Idee de cadou care chiar se folosește 👇
 
-Set platou din lemn si cutit pentru servire pizza Livoo MES138
-Acum la 110 lei (redus cu 21% de la 140 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 10. Camera de supraveghere Clip Sonic X95PC, Wifi
-**130 lei** · **-28%** · Hotpick.ro · Camere foto si video
-
-![poza](https://hotpick.ro/image/catalog/Delta/Camera-de-supraveghere-Clip-Sonic-X95PC-Wifi.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fcamera-de-supraveghere-clip-sonic-x95pc-wifi
-
-**Caption propus:**
-
-```
-Nu știi ce să-i iei? 🎁
-
-Camera de supraveghere Clip Sonic X95PC, Wifi
-Acum la 130 lei (redus cu 28% de la 180 lei).
+Pistol de masaj Livoo DOS200, 6 viteze, 40 min, 4 capete, 24W
+Acum la 100 lei (redus cu 29% de la 140 lei).
 
 Link în bio 🔗
 
