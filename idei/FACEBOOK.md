@@ -1,31 +1,34 @@
-# Postare Facebook – 2026-12-08
+# Postare Facebook – 2026-12-09
 
-## ⚠️ Linkuri de verificat (2)
+## ⚠️ Linkuri de verificat (5)
 
 - 30355 harta razuibila a lumii rigla cu lupa sickere ace atasare foto 825 x 594 cm 669578 – stoc epuizat (în: listele Systeme)
+- 37564198 – stoc epuizat (în: listele Systeme)
+- Cana pentru soferi – stoc epuizat (în: listele Systeme)
+- 28594300 – stoc epuizat (în: listele Systeme)
 - Set pentru iubitorii pianulu – stoc epuizat (în: listele Systeme)
 
 Detalii: idei/linkuri.md
 
 ---
-**Tema:** Pentru ea · **Postare:** automat, ~06:00
+**Tema:** Pentru el · **Postare:** automat, ~06:00
 
 ## Produsul ales
 
-**Cutie de bijuterii  neagra, My Treasure, Bratara 7 Chakre CADOU** · 60 lei · -50% · Mindblower.ro
+**Lampa de birou LED G-Shape RGB 5W, difuzor Bluetooth 155 mm, incarcare wireless Qi, ceas cu alarma, radio FM, 420 lm** · 57 lei · glowmania.ro
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cutie-de-bijuterii-neagra-my-treasure-bratara-7-chakre-cadou-706206.jpg)
+![poza](https://www.glowmania.ro/194399-large_default/lampa-de-birou-led-g-shape-rgb-5w-difuzor-bluetooth-155-mm-incarcare-wireless-qi-ceas-cu-alarma-radio-fm-420-lm.jpg)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-Nu știi ce să cumperi? Pentru ea 🎁
+Tema zilei: Pentru el 👇
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Cutie de bijuterii  neagra, My Treasure, Bratara 7 Chakre CADOU
-💸 60 lei în loc de ~120 lei (-50%)
+🎁 Lampa de birou LED G-Shape RGB 5W, difuzor Bluetooth 155 mm, incarcare wireless Qi, ceas cu alarma, radio FM, 420 lm
+💸 57 lei
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -38,16 +41,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Cutie de bijuterii  neagra, My Treasure, Bratara 7 Chakre CADOU – 60 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-de-bijuterii-neagra-21x13x5-8cm-my-treasure.html
+• Lampa de birou LED G-Shape RGB 5W, difuzor Bluetooth 155 mm, incarcare wireless Qi, ceas cu alarma, radio FM, 420 lm – 57 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=7kJImtFAdQ0P&aff_code=3dece1a07&campaign_unique=0099d91f4
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
-## Rezervă (dacă primul nu-ți place)
+## Postare de interacțiune (opțional, seara, fără produs)
 
-**Geanta Sport Relax** · 51 lei · -30%
-
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=6acbf345c&aff_code=3dece1a07&campaign_unique=d7287555a
+```
+Care a fost cel mai ciudat cadou pe care l-ai primit vreodată? 😅 Scrie-ne mai jos!
+```
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -61,11 +64,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-Nu știi ce să cumperi? Pentru ea 🎁
+Tema zilei: Pentru el 👇
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Cutie de bijuterii  neagra, My Treasure, Bratara 7 Chakre CADOU
-💸 60 lei în loc de ~120 lei (-50%)
+🎁 Lampa de birou LED G-Shape RGB 5W, difuzor Bluetooth 155 mm, incarcare wireless Qi, ceas cu alarma, radio FM, 420 lm
+💸 57 lei
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -81,12 +84,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Trimite-i asta iubitului 👀💝 (sau ia-ți singură unul)
+Trimite-i asta iubitei 😏🎁 Ca să nu mai primești șosete
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Geanta Sport Relax – 51 lei (în loc de 73 lei)
-2️⃣ Joc de baut Beer Pong Party – 64 lei (în loc de 128 lei)
-3️⃣ Cutie de bijuterii  neagra, My Treasure, Bratara 7 Chakre CADOU – 60 lei (în loc de 120 lei)
+1️⃣ Lampa de birou LED G-Shape RGB 5W, difuzor Bluetooth 155 mm, incarcare wireless Qi, ceas cu alarma, radio FM, 420 lm – 57 lei
+2️⃣ Joc de petrecere cu shoturi – 65 lei (în loc de 130 lei)
+3️⃣ Joc de baut amuzant Hammer Shots – 62 lei (în loc de 124 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -102,22 +105,22 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Fete, salvați asta 📌 8 cadouri pentru el sub 200 de lei (Partea 1)
+Secret Santa? Salvează asta 📌 8 cadouri sub 50 de lei care nu par ieftine (Partea 1)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Husa protectoare de masina pentru animale de companie – 66 lei
-2. Suport 3 sticle de vin din bambus personalizat – 69 lei
-3. Manusi de bucatarie Pisicuta – 69 lei
-4. Ceas LED cu incarcare wireless – 70 lei
-5. Ceas barbatesc Quartz – 90 lei
-6. Pachet Cadou pentru Bucatarul Ordonat – 104 lei
-7. Pachet Cadou Barbati – 106 lei
-8. Set de ingrijire multifunctional 6 in 1 Adler – 110 lei
+1. Rucsac Ghiozdan Chap diverse culori – 20 lei
+2. Incarcator Retea Timebox – 21 lei
+3. Bicicleta Mountain Bike 26 inch – 26 lei
+4. Lampa solara LED 0.06W – 26 lei
+5. Clopotel de masa Ring For S – 27 lei
+6. Incarcator Telefon 30W LED Timebox – 28 lei
+7. Set 3 in 1 Jocuri Gonflabile pentru Piscina – 30 lei
+8. Zoo Magic Painting Book Usborne – 39 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 
-#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget
+#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.

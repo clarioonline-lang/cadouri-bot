@@ -1,109 +1,97 @@
 {
- "data": "2026-12-08",
+ "data": "2026-12-09",
  "tema": {
-  "cheie": "el200",
-  "kicker": "Fete, salvați asta",
-  "titlu": "cadouri pentru el sub 200 de lei",
-  "nu": [
-   "dama",
-   "femei",
-   "bijuter",
-   "cercei",
-   "colier",
-   "ruj",
-   "machiaj",
-   "unghii",
-   "pentru ea",
-   "fete"
-  ],
+  "cheie": "sub50",
+  "kicker": "Secret Santa? Salvează asta",
+  "titlu": "cadouri sub 50 de lei care nu par ieftine",
   "pret": [
-   60,
-   200
+   20,
+   50
   ],
-  "tag": "#cadouripentruel"
+  "tag": "#secretsanta"
  },
  "parte": 1,
  "produse": [
   {
-   "nume": "Husa protectoare de masina pentru animale de companie",
-   "nume_scurt": "Husa protectoare de masina pentru animale de companie",
-   "pret": 66.5,
-   "pret_vechi": 95.0,
+   "nume": "Rucsac    Ghiozdan  Chap diverse culori",
+   "nume_scurt": "Rucsac Ghiozdan Chap diverse culori",
+   "pret": 20.3,
+   "pret_vechi": 29.0,
    "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/husa-protectoare-de-ma-ina-pentru-animale-de-companie-innovagoods-(1).jpg-1511-5596.jpg",
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/rucsac-ghiozdan-negru-chap-612-3426.jpg",
    "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=df56559c1&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=7405cd175&aff_code=3dece1a07&campaign_unique=d7287555a"
   },
   {
-   "nume": "Suport  3 sticle de vin din bambus personalizat",
-   "nume_scurt": "Suport 3 sticle de vin din bambus personalizat",
-   "pret": 69.3,
-   "pret_vechi": 99.0,
+   "nume": "Incarcator Retea Timebox, 3 Porturi, 67W, 2 x Type-C, 1 x USB, LED, Galben - Default Title",
+   "nume_scurt": "Incarcator Retea Timebox",
+   "pret": 21.0,
+   "pret_vechi": 224.9,
+   "discount": 91,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/1711637282-Incarcator-Retea-Timebox-3-Porturi-67W-Fast-Charge-2-x-Type-C-1-x-USB-Compatibil-iPhone-Huawei-Samsung-1.jpg?v=1759837657",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=LTaPaswArHdz&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+  },
+  {
+   "nume": "Bicicleta Mountain Bike 26 inch, cadru aluminiu, 21 viteze, schimbator Shimano, suspensii furca, frane disc, PHOENIX",
+   "nume_scurt": "Bicicleta Mountain Bike 26 inch",
+   "pret": 26.0,
+   "pret_vechi": 1497.76,
+   "discount": 98,
+   "imagine": "https://www.glowmania.ro/66296-large_default/bicicleta-mountain-bike-26-inch-cadru-aluminiu-21-viteze-schimbator-shimano-suspensii-furca-frane-disc-phoenix.jpg",
+   "magazin": "glowmania.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=tDymNqAXXh-F&aff_code=3dece1a07&campaign_unique=0099d91f4"
+  },
+  {
+   "nume": "Lampa solara LED 0.06W, decor gradina, inaltime 41 cm",
+   "nume_scurt": "Lampa solara LED 0.06W",
+   "pret": 26.44,
+   "pret_vechi": 26.44,
+   "discount": 0,
+   "imagine": "https://www.glowmania.ro/75631-large_default/lampa-solara-led-006w-decor-gradina-inaltime-41-cm.jpg",
+   "magazin": "glowmania.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=UyKxHBwfilXC&aff_code=3dece1a07&campaign_unique=0099d91f4"
+  },
+  {
+   "nume": "Clopotel de masa Ring For S",
+   "nume_scurt": "Clopotel de masa Ring For S",
+   "pret": 27.3,
+   "pret_vechi": 39.0,
    "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/suport-3-sticle-de-vin-din-bambus-personalizat-802997.jpg",
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/clopotel-de-masa-ring-for-445682.jpg",
    "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=xkLE-O1KhetY&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=a4a80cce4&aff_code=3dece1a07&campaign_unique=d7287555a"
   },
   {
-   "nume": "Manusi de bucatarie Pisicuta",
-   "nume_scurt": "Manusi de bucatarie Pisicuta",
-   "pret": 69.3,
-   "pret_vechi": 99.0,
-   "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/manusi-de-bucatarie-pisicuta-090750.jpg",
-   "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=ae374dca2&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "nume": "Incarcator Telefon 30W LED Timebox, 2 USB si PD Type-C, Negru - Default Title",
+   "nume_scurt": "Incarcator Telefon 30W LED Timebox",
+   "pret": 27.99,
+   "pret_vechi": 179.99,
+   "discount": 84,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/incarcator-telefon-30w-led-timebox-2-GS-866-NE-1.jpg?v=1792667860",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=uDpXGSkCfmZx&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
   },
   {
-   "nume": "Ceas LED cu incarcare wireless",
-   "nume_scurt": "Ceas LED cu incarcare wireless",
-   "pret": 69.5,
-   "pret_vechi": 139.0,
-   "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/ceas-led-cu-incarcare-wireless-466671.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fceas-led-cu-incarcare-wireless.html"
+   "nume": "Set 3 in 1 Jocuri Gonflabile pentru Piscina, Cos Baschet Plutitor - Default Title",
+   "nume_scurt": "Set 3 in 1 Jocuri Gonflabile pentru Piscina",
+   "pret": 29.99,
+   "pret_vechi": 169.99,
+   "discount": 82,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/1-66.jpg?v=1759847150",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=qp1ssbIes-2h&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
   },
   {
-   "nume": "Ceas barbatesc Quartz, BUSINESS Cronograf, Data, Zi a saptamanii",
-   "nume_scurt": "Ceas barbatesc Quartz",
-   "pret": 90.0,
-   "pret_vechi": 180.0,
-   "discount": 50,
-   "imagine": "https://www.watch24.ro/images/products/img1/4937/full/ceas-barbatesc-oubels-business-cronograf-data-zi-a-saptamanii-70330.png",
-   "magazin": "Watch24.ro",
-   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-barbatesti%2Foubels%2F4937-ceas-barbatesc-quartz-business-cronograf-data-zi-a-saptamanii%2F"
-  },
-  {
-   "nume": "Pachet Cadou pentru Bucatarul Ordonat",
-   "nume_scurt": "Pachet Cadou pentru Bucatarul Ordonat",
-   "pret": 104.1,
-   "pret_vechi": 234.0,
-   "discount": 56,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pachet-cadou-pentru-bucatarul-ordonat-716304.jpg",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-bucatarul-ordonat.html"
-  },
-  {
-   "nume": "Pachet Cadou Barbati, Pentru Soferul cu Personalitate",
-   "nume_scurt": "Pachet Cadou Barbati",
-   "pret": 106.2,
-   "pret_vechi": 327.0,
-   "discount": 68,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pachet-cadou-barbati-pentru-soferul-cu-personalitate-871495.jpg",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-barbati-pentru-soferul-cu-personalitate.html"
-  },
-  {
-   "nume": "Set de ingrijire multifunctional  6 in 1 Adler AD 2944 , Tuns Facial Si Corporal, Cu Diverse Accesorii",
-   "nume_scurt": "Set de ingrijire multifunctional 6 in 1 Adler",
-   "pret": 109.99,
-   "pret_vechi": 129.99,
-   "discount": 15,
-   "imagine": "https://hotpick.ro/image/catalog/Adler/MAI2024/ad_2944.jpg",
+   "nume": "Zoo Magic Painting Book Usborne",
+   "nume_scurt": "Zoo Magic Painting Book Usborne",
+   "pret": 39.01,
+   "pret_vechi": 45.0,
+   "discount": 13,
+   "imagine": "https://hotpick.ro/image/catalog/gomag/Zoo-Magic-Painting-Book-Usborne.jpg",
    "magazin": "Hotpick.ro",
-   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fset-de-ingrijire-multifunctional-6-in-1-adler-ad-2944-tuns-facial-si-corporal-cu-diverse-accesorii"
+   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fzoo-magic-painting-book-usborne"
   }
  ],
- "text": "Fete, salvați asta 📌 8 cadouri pentru el sub 200 de lei (Partea 1)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Husa protectoare de masina pentru animale de companie – 66 lei\n2. Suport 3 sticle de vin din bambus personalizat – 69 lei\n3. Manusi de bucatarie Pisicuta – 69 lei\n4. Ceas LED cu incarcare wireless – 70 lei\n5. Ceas barbatesc Quartz – 90 lei\n6. Pachet Cadou pentru Bucatarul Ordonat – 104 lei\n7. Pachet Cadou Barbati – 106 lei\n8. Set de ingrijire multifunctional 6 in 1 Adler – 110 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Secret Santa? Salvează asta 📌 8 cadouri sub 50 de lei care nu par ieftine (Partea 1)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Rucsac Ghiozdan Chap diverse culori – 20 lei\n2. Incarcator Retea Timebox – 21 lei\n3. Bicicleta Mountain Bike 26 inch – 26 lei\n4. Lampa solara LED 0.06W – 26 lei\n5. Clopotel de masa Ring For S – 27 lei\n6. Incarcator Telefon 30W LED Timebox – 28 lei\n7. Set 3 in 1 Jocuri Gonflabile pentru Piscina – 30 lei\n8. Zoo Magic Painting Book Usborne – 39 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget"
 }

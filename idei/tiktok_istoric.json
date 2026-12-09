@@ -4,7 +4,8 @@
   "tot100": 2,
   "ea100": 2,
   "mos50": 5,
-  "el200": 1
+  "el200": 1,
+  "sub50": 1
  },
  "folosite": {
   "3gifts.ro|GM5903181016790": "2026-11-28",
@@ -94,8 +95,16 @@
   "Watch24.ro|CEAS-1": "2026-12-08",
   "Mindblower.ro|7022": "2026-12-08",
   "Mindblower.ro|7009": "2026-12-08",
-  "Hotpick.ro|AD 2944": "2026-12-08"
+  "Hotpick.ro|AD 2944": "2026-12-08",
+  "3gifts.ro|IN-56-0819562-Z4  E": "2026-12-09",
+  "timebox.ro|Macbook": "2026-12-09",
+  "glowmania.ro|schimbator Shimano": "2026-12-09",
+  "glowmania.ro|14422": "2026-12-09",
+  "3gifts.ro|HL_1901": "2026-12-09",
+  "timebox.ro|57433113952640": "2026-12-09",
+  "timebox.ro|56049109795200": "2026-12-09",
+  "Hotpick.ro|94852": "2026-12-09"
  },
- "ultima_zi": "2026-12-08",
- "ultima_tema": "el200"
+ "ultima_zi": "2026-12-09",
+ "ultima_tema": "sub50"
 }

@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-08",
+ "actualizat": "2026-12-09",
  "destinatii": {
   "https://l.profitshare.ro/l/17309362": "https://www.perfectbijoux.ro/cumpara/inel-tennis-luciana-7750291",
   "https://l.profitshare.ro/l/17309366": "https://www.perfectbijoux.ro/cumpara/cercei-cu-perle-mira-7750304",
@@ -213,60 +213,110 @@
    "motiv": "magazinul nu lasă verificarea automată (511)",
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-luna-fosforescenta-gri-flanel-130-x-150-cm.html": {
-   "nume": "Patura Luna Fosforescenta Gri Flanel 130 x 150 cm",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=yAyXOMq2Am6C&aff_code=3dece1a07&campaign_unique=0099d91f4": {
+   "nume": "Aspersor gradina, functie racire aer, 20 duze, 100 cleme incluse, 2 dopuri incluse, lungime 20 metri",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=yMsH5xy9gVbY&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Cana ceramica Craciun, 400ml, Alb - Default Title",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=q2zT49ebNYRJ&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Incarcator Retea Timebox, 4 Porturi, 100W, 2 x USB , 2 x Type-C, C 3, iPhone - Default Title",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=Paz8HKPu2s9t&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Cutie Pranz Copii Timebox din Inox 304, Timebox, Bol, Cana, Tacamuri, Saculet Inclus, Galben - Default Title",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=8qvPcG03G03L&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Umidificator Aromaterapie, Difuzor de ulei esential, Capacitate 350ml, Gri - Default Title",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-petrecere-cu-shoturi.html": {
+   "nume": "Joc de petrecere cu shoturi",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/patura-luna-fosforescenta-gri-flanel-130-x-150-cm.html",
+   "dest": "https://mindblower.ro/joc-de-petrecere-cu-shoturi.html",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 64.5,
+   "zile_eroare": 0
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fmasuta-de-laptop-ajustabila.html": {
+   "nume": "Masuta pliabila pentru laptop cu inaltime ajustabila",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://mindblower.ro/masuta-de-laptop-ajustabila.html",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 143.36,
+   "zile_eroare": 0
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-amuzant-hammer-shots.html": {
+   "nume": "Joc de baut amuzant Hammer Shots",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://mindblower.ro/joc-de-baut-amuzant-hammer-shots.html",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 61.9,
+   "zile_eroare": 0
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsosete-amuzante-cute-bear.html": {
+   "nume": "Sosete amuzante Cute Bear",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://mindblower.ro/sosete-amuzante-cute-bear.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
    "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-de-bijuterii-neagra-21x13x5-8cm-my-treasure.html": {
-   "nume": "Cutie de bijuterii  neagra, My Treasure, Bratara 7 Chakre CADOU",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://mindblower.ro/cutie-de-bijuterii-neagra-21x13x5-8cm-my-treasure.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": null,
-   "zile_eroare": 0
-  },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-beer-pong-party.html": {
-   "nume": "Joc de baut Beer Pong Party",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://mindblower.ro/joc-de-baut-beer-pong-party.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 63.5,
-   "zile_eroare": 0
-  },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-picnic-fun-cu-buzunar.html": {
-   "nume": "Patura Picnic Fun cu Buzunar",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://mindblower.ro/patura-picnic-fun-cu-buzunar.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": null,
-   "zile_eroare": 0
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=6acbf345c&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Geanta Sport Relax",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=7kJImtFAdQ0P&aff_code=3dece1a07&campaign_unique=0099d91f4": {
+   "nume": "Lampa de birou LED G-Shape RGB 5W, difuzor Bluetooth 155 mm, incarcare wireless Qi, ceas cu alarma, radio FM, 420 lm",
    "unde": [
     "ideile de azi"
    ],
@@ -274,60 +324,6 @@
    "dest": null,
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=c0a854f88&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Geanta sport MARINA",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=sQDCfOR3J25l&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Set Cadou pentru pasionatul de muzica- Agenda +Set scris + Cana",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=QahnVSHKUZqp&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Cadou pentru profesor de geografie- Agenda +Set scris + Cana",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ftigaie-rosie-cu-capac-mep131r-diametru-26-cm": {
-   "nume": "Tigaie rosie cu capac MEP131R, diametru 26 cm",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://hotpick.ro/tigaie-rosie-cu-capac-mep131r-diametru-26-cm",
-   "cod": 451,
-   "stare": "eroare",
-   "motiv": "eroare 451",
-   "zile_eroare": 1
-  },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fpistol-de-masaj-livoo-dos200-6-viteze-40-min-4-capete-24w": {
-   "nume": "Pistol de masaj Livoo DOS200, 6 viteze, 40 min, 4 capete, 24W",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://hotpick.ro/pistol-de-masaj-livoo-dos200-6-viteze-40-min-4-capete-24w",
-   "cod": 451,
-   "stare": "eroare",
-   "motiv": "eroare 451",
-   "zile_eroare": 1
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-de-craciun%2Fpahar-de-gin-spin-for-a-gin.html": {
    "nume": "Pahar de gin spin for a gin",
@@ -453,9 +449,8 @@
    "retea": "Profitshare",
    "dest": "https://www.libris.ro/joc/joc-de-carti-copii-vs-parinti/37564198",
    "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 33.15,
+   "stare": "stoc",
+   "motiv": "stoc epuizat",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fidei-haioase-de-cadou%2Fcarti-de-joc-jumbo-poker-xxl.html": {
@@ -699,9 +694,8 @@
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-pentru-barbati/cana-pentru-soferi.html",
    "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 51.1,
+   "stare": "stoc",
+   "motiv": "stoc epuizat",
    "zile_eroare": 0
   },
   "https://l.profitshare.ro/l/17317708": {
@@ -789,9 +783,8 @@
    "retea": "Profitshare",
    "dest": "https://www.libris.ro/joc/dixit-joc-de-societate/28594300",
    "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 140.16,
+   "stare": "stoc",
+   "motiv": "stoc epuizat",
    "zile_eroare": 0
   },
   "https://l.profitshare.ro/l/17309370": {
@@ -951,10 +944,10 @@
   }
  },
  "feed": {
-  "Mindblower.ro": 574,
+  "Mindblower.ro": 572,
   "Giftspot.ro": 383,
-  "3gifts.ro": 1496,
-  "timebox.ro": 2977,
+  "3gifts.ro": 1497,
+  "timebox.ro": 2976,
   "glowmania.ro": 14233,
   "schimbator Shimano": 3,
   "suspensii pe furca": 2,
@@ -964,7 +957,7 @@
   "98.99": 2,
   "34×22×55cm": 1,
   "Watch24.ro": 25,
-  "Hotpick.ro": 686,
+  "Hotpick.ro": 682,
   "Startdecor.ro": 2923
  }
 }
