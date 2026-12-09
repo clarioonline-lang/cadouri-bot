@@ -25,6 +25,8 @@ DISCOUNT_MIN = 0       # % minim de reducere (0 = accepta si fara reducere)
 FOLDER_IESIRE = Path("idei")
 FISIER_ISTORIC = Path("istoric.txt")  # ca sa nu repete produse
 ZILE_FARA_REPETARE = 30
+MAX_PE_MAGAZIN = 2     # cate produse de la acelasi magazin, pe zi
+ZILE_TIP = 10          # un „tip” de produs (ceas, lampa, cana...) nu revine mai des de atat
 # ------------------------------------------------------------
 
 
@@ -208,6 +210,18 @@ def salveaza_istoric(ist):
                               encoding="utf-8")
 
 
+CUVINTE_GOALE = {"set", "pachet", "cadou", "mini", "kit", "joc", "pentru", "din", "cu", "si",
+                 "de", "la", "nou", "noua", "original", "personalizat", "personalizata"}
+
+
+def tip_produs(p):
+    """primul cuvant cu sens din nume (ceas, lampa, cana...) - ca sa nu apara 3 ceasuri pe zi"""
+    for w in norm(p["nume"]).split():
+        if len(w) > 2 and w.isalpha() and w not in CUVINTE_GOALE:
+            return w
+    return norm(p["nume"])[:12]
+
+
 def caption(p):
     pret = f"{p['pret']:.0f} lei"
     if p["discount"] >= 10:
@@ -247,15 +261,25 @@ def main():
     print(f"Candidati dupa filtre: {len(candidati)}")
     candidati.sort(key=scor, reverse=True)
 
-    # maxim 4 produse de la acelasi magazin, ca sa fie variat
-    alese, pe_magazin = [], {}
-    for p in candidati:
-        if pe_magazin.get(p["magazin"], 0) >= 4:
-            continue
-        alese.append(p)
-        pe_magazin[p["magazin"]] = pe_magazin.get(p["magazin"], 0) + 1
-        if len(alese) >= NR_IDEI:
-            break
+    # variatie: maxim MAX_PE_MAGAZIN produse de la acelasi magazin, un singur produs din acelasi
+    # „tip” pe zi, iar un tip folosit recent (ZILE_TIP) e lasat deoparte; daca nu ajung produse,
+    # a doua trecere ignora tipurile recente
+    zi = date.today()
+    tip_recent = {k[4:] for k, d in istoric.items()
+                  if k.startswith("tip:") and (zi - date.fromisoformat(d)).days <= ZILE_TIP}
+    alese, pe_magazin, tipuri = [], {}, set()
+    for ignora_recente in (False, True):
+        for p in candidati:
+            if len(alese) >= NR_IDEI:
+                break
+            t = tip_produs(p)
+            if p in alese or pe_magazin.get(p["magazin"], 0) >= MAX_PE_MAGAZIN or t in tipuri:
+                continue
+            if t in tip_recent and not ignora_recente:
+                continue
+            alese.append(p)
+            tipuri.add(t)
+            pe_magazin[p["magazin"]] = pe_magazin.get(p["magazin"], 0) + 1
 
     if not alese:
         print("Niciun produs nou azi - pastrez fisierul existent.")
@@ -275,6 +299,7 @@ def main():
             f"\n**Caption propus:**\n\n```\n{caption(p)}\n```\n",
         ]
         istoric[p["cod"] or p["nume"]] = azi
+        istoric["tip:" + tip_produs(p)] = azi
 
     (FOLDER_IESIRE / f"{azi}.md").write_text("".join(linii), encoding="utf-8")
     (FOLDER_IESIRE / "AZI.md").write_text("".join(linii), encoding="utf-8")
