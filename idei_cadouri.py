@@ -152,6 +152,9 @@ def incarca_produse(urls):
                 continue
             pret, pret_final = max(preturi), min(preturi)
             discount = round((1 - pret_final / pret) * 100) if pret_final < pret else 0
+            # date gresite in feed (ex. bicicleta la 26 lei, pret ~0): reducere >90% nu e reala
+            if discount > 90 or pret_final < 5:
+                continue
             produse.append({
                 "magazin": r.get(col.get("magazin", ""), "") if "magazin" in col else "",
                 "categorie": r.get(col.get("categorie", ""), "") if "categorie" in col else "",

@@ -90,7 +90,7 @@ def alege(produse, cuvinte, pret_max):
 
 
 def oferta(p):
-    if p["discount"] >= 10:
+    if 10 <= p["discount"] < 100:
         vechi = round(p["pret"] / (1 - p["discount"] / 100))
         return f"💸 {p['pret']} lei în loc de ~{vechi} lei (-{p['discount']}%)"
     return f"💸 {p['pret']} lei"
