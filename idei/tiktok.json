@@ -1,97 +1,103 @@
 {
- "data": "2026-12-09",
+ "data": "2026-12-10",
  "tema": {
-  "cheie": "sub50",
-  "kicker": "Secret Santa? Salvează asta",
-  "titlu": "cadouri sub 50 de lei care nu par ieftine",
-  "pret": [
-   20,
-   50
+  "cheie": "ea200",
+  "kicker": "Băieți, salvați asta",
+  "titlu": "cadouri pentru ea sub 200 de lei",
+  "nu": [
+   "barbat",
+   "barba",
+   "pentru el",
+   "baieti"
   ],
-  "tag": "#secretsanta"
+  "pret": [
+   60,
+   200
+  ],
+  "tag": "#cadouripentruea"
  },
  "parte": 1,
  "produse": [
   {
-   "nume": "Rucsac    Ghiozdan  Chap diverse culori",
-   "nume_scurt": "Rucsac Ghiozdan Chap diverse culori",
-   "pret": 20.3,
-   "pret_vechi": 29.0,
-   "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/rucsac-ghiozdan-negru-chap-612-3426.jpg",
-   "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=7405cd175&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "nume": "Termos Super Mama",
+   "nume_scurt": "Termos Super Mama",
+   "pret": 63.9,
+   "pret_vechi": 149.0,
+   "discount": 57,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/termos-super-mama-504987.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftermos-super-mama.html"
   },
   {
-   "nume": "Incarcator Retea Timebox, 3 Porturi, 67W, 2 x Type-C, 1 x USB, LED, Galben - Default Title",
-   "nume_scurt": "Incarcator Retea Timebox",
-   "pret": 21.0,
-   "pret_vechi": 224.9,
-   "discount": 91,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/1711637282-Incarcator-Retea-Timebox-3-Porturi-67W-Fast-Charge-2-x-Type-C-1-x-USB-Compatibil-iPhone-Huawei-Samsung-1.jpg?v=1759837657",
+   "nume": "Portfard - Space | Catseye",
+   "nume_scurt": "Portfard",
+   "pret": 66.0,
+   "pret_vechi": 165.0,
+   "discount": 60,
+   "imagine": "https://product-images.dc5.ro/1034032-0.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=Kbi_HatkBIOD&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "Cada pliabila pentru picioare SPA, Pliabila si portabila, Bej - Default Title",
+   "nume_scurt": "Cada pliabila pentru picioare SPA",
+   "pret": 66.99,
+   "pret_vechi": 167.99,
+   "discount": 60,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/jimeng-2026-03-27-5195-IMAGINE-1_THIS_IS_1_THE_ONLY_PRODUCT_....png?v=1774894411",
    "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=LTaPaswArHdz&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=ailXCnvtjIV3&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
   },
   {
-   "nume": "Bicicleta Mountain Bike 26 inch, cadru aluminiu, 21 viteze, schimbator Shimano, suspensii furca, frane disc, PHOENIX",
-   "nume_scurt": "Bicicleta Mountain Bike 26 inch",
-   "pret": 26.0,
-   "pret_vechi": 1497.76,
-   "discount": 98,
-   "imagine": "https://www.glowmania.ro/66296-large_default/bicicleta-mountain-bike-26-inch-cadru-aluminiu-21-viteze-schimbator-shimano-suspensii-furca-frane-disc-phoenix.jpg",
-   "magazin": "glowmania.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=tDymNqAXXh-F&aff_code=3dece1a07&campaign_unique=0099d91f4"
+   "nume": "Geanta sport MARINA",
+   "nume_scurt": "Geanta sport MARINA",
+   "pret": 69.3,
+   "pret_vechi": 99.0,
+   "discount": 30,
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/geanta-sport-marina-195785.jpg",
+   "magazin": "3gifts.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=c0a854f88&aff_code=3dece1a07&campaign_unique=d7287555a"
   },
   {
-   "nume": "Lampa solara LED 0.06W, decor gradina, inaltime 41 cm",
-   "nume_scurt": "Lampa solara LED 0.06W",
-   "pret": 26.44,
-   "pret_vechi": 26.44,
+   "nume": "Trusa ceasornicar pentru reparatii ceasuri, 13 piese, schimbare baterii, ajustare bratari, precizie, husa",
+   "nume_scurt": "Trusa ceasornicar pentru reparatii ceasuri",
+   "pret": 72.0,
+   "pret_vechi": 72.0,
    "discount": 0,
-   "imagine": "https://www.glowmania.ro/75631-large_default/lampa-solara-led-006w-decor-gradina-inaltime-41-cm.jpg",
+   "imagine": "https://www.glowmania.ro/62188-large_default/trusa-ceasornicar-pentru-reparatii-ceasuri-13-piese-schimbare-baterii-ajustare-bratari-precizie-husa.jpg",
    "magazin": "glowmania.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=UyKxHBwfilXC&aff_code=3dece1a07&campaign_unique=0099d91f4"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=iIlIRnFLvpbC&aff_code=3dece1a07&campaign_unique=0099d91f4"
   },
   {
-   "nume": "Clopotel de masa Ring For S",
-   "nume_scurt": "Clopotel de masa Ring For S",
-   "pret": 27.3,
-   "pret_vechi": 39.0,
-   "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/clopotel-de-masa-ring-for-445682.jpg",
-   "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=a4a80cce4&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "nume": "Jucarie de plus - Grace, the sparrow | Orange Toys",
+   "nume_scurt": "Jucarie de plus",
+   "pret": 72.5,
+   "pret_vechi": 145.0,
+   "discount": 50,
+   "imagine": "https://product-images.dc5.ro/2071553624-1.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=xkFhOV1r8O-v&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Incarcator Telefon 30W LED Timebox, 2 USB si PD Type-C, Negru - Default Title",
-   "nume_scurt": "Incarcator Telefon 30W LED Timebox",
-   "pret": 27.99,
-   "pret_vechi": 179.99,
-   "discount": 84,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/incarcator-telefon-30w-led-timebox-2-GS-866-NE-1.jpg?v=1792667860",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=uDpXGSkCfmZx&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+   "nume": "Set educational - Wonders of Learning - Light, Sound & Motion | North Parade Publishing",
+   "nume_scurt": "Set educational",
+   "pret": 79.5,
+   "pret_vechi": 159.0,
+   "discount": 50,
+   "imagine": "https://product-images.dc5.ro/2100388895-1.png",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=7e809e94b&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Set 3 in 1 Jocuri Gonflabile pentru Piscina, Cos Baschet Plutitor - Default Title",
-   "nume_scurt": "Set 3 in 1 Jocuri Gonflabile pentru Piscina",
-   "pret": 29.99,
-   "pret_vechi": 169.99,
-   "discount": 82,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/1-66.jpg?v=1759847150",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=qp1ssbIes-2h&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
-  },
-  {
-   "nume": "Zoo Magic Painting Book Usborne",
-   "nume_scurt": "Zoo Magic Painting Book Usborne",
-   "pret": 39.01,
-   "pret_vechi": 45.0,
-   "discount": 13,
-   "imagine": "https://hotpick.ro/image/catalog/gomag/Zoo-Magic-Painting-Book-Usborne.jpg",
-   "magazin": "Hotpick.ro",
-   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fzoo-magic-painting-book-usborne"
+   "nume": "Set 3 in 1 Rucsac calatorie si laptop cu USB, Geanta si Portofel, Rucsac 41x30x13 cm, Poliester durabil, Ideal pentru scoala, birou si City Break, Gri",
+   "nume_scurt": "Set 3 in 1 Rucsac calatorie si laptop cu USB",
+   "pret": 79.5,
+   "pret_vechi": 159.0,
+   "discount": 50,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-3-in-1-rucsac-calatorie-si-laptop-cu-usb-geanta-si-portofel-brand-rucsac-41x30x13-cm-poliester-durabil-ideal-pentru-scoala-birou-si-city-break-gri-487553.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-trio-rucsac-laptop-cu-usb-gri.html"
   }
  ],
- "text": "Secret Santa? Salvează asta 📌 8 cadouri sub 50 de lei care nu par ieftine (Partea 1)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Rucsac Ghiozdan Chap diverse culori – 20 lei\n2. Incarcator Retea Timebox – 21 lei\n3. Bicicleta Mountain Bike 26 inch – 26 lei\n4. Lampa solara LED 0.06W – 26 lei\n5. Clopotel de masa Ring For S – 27 lei\n6. Incarcator Telefon 30W LED Timebox – 28 lei\n7. Set 3 in 1 Jocuri Gonflabile pentru Piscina – 30 lei\n8. Zoo Magic Painting Book Usborne – 39 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Băieți, salvați asta 📌 8 cadouri pentru ea sub 200 de lei (Partea 1)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Termos Super Mama – 64 lei\n2. Portfard – 66 lei\n3. Cada pliabila pentru picioare SPA – 67 lei\n4. Geanta sport MARINA – 69 lei\n5. Trusa ceasornicar pentru reparatii ceasuri – 72 lei\n6. Jucarie de plus – 72 lei\n7. Set educational – 80 lei\n8. Set 3 in 1 Rucsac calatorie si laptop cu USB – 80 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget"
 }

@@ -1,88 +1,22 @@
-# Idei de cadouri - 2026-12-09
-10 produse alese din 23303 (pret 30-200 lei).
+# Idei de cadouri - 2026-12-10
+10 produse alese din 35054 (pret 30-200 lei).
 
 ---
 
-## 1. Aspersor gradina, functie racire aer, 20 duze, 100 cleme incluse, 2 dopuri incluse, lungime 20 metri
-**67 lei** · **-89%** · glowmania.ro ·  negru"
+## 1. Puzzle Demon Slayer - Kimetsu no Yaiba 1000 Piese | Workman Publishing
+**124 lei** · **-81%** · carturesti.ro  · 6 cm (16"" × 21½"") care prezinta ilustratia puzzle-ului la scara mareCutie rezistenta: Piesele si posterul sunt ambalate intr-o cutie durabila de 24
 
-![poza](https://www.glowmania.ro/160991-large_default/aspersor-gradina-functie-racire-aer-20-duze-100-cleme-incluse-2-dopuri-incluse-lungime-20-metri.jpg)
+![poza](https://product-images.dc5.ro/5520671543-9063510.jpeg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=yAyXOMq2Am6C&aff_code=3dece1a07&campaign_unique=0099d91f4
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Aspersor gradina, functie racire aer, 20 duze, 100 cleme incluse, 2 dopuri incluse, lungime 20 metri
-Acum la 67 lei (redus cu 89% de la 595 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 2. Cana ceramica Craciun, 400ml, Alb - Default Title
-**39 lei** · **-74%** · timebox.ro · Home & Garden > Kitchen & Dining > Tableware > Drinkware > Mugs
-
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/1_e3ab2348-cdfc-45e8-9f4a-a7c1586a1c24.jpg?v=1763796098)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=yMsH5xy9gVbY&aff_code=3dece1a07&campaign_unique=58a5c4d0e
-
-**Caption propus:**
-
-```
-Nu știi ce să-i iei? 🎁
-
-Cana ceramica Craciun, 400ml, Alb - Default Title
-Acum la 39 lei (redus cu 74% de la 150 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 3. Incarcator Retea Timebox, 4 Porturi, 100W, 2 x USB , 2 x Type-C, C 3, iPhone - Default Title
-**170 lei** · **-87%** · timebox.ro ·  inclusiv 2 x USB Q.C 3.0 și 2 x Type-C
-
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/43008400-1.jpg?v=1759837676)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=q2zT49ebNYRJ&aff_code=3dece1a07&campaign_unique=58a5c4d0e
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Incarcator Retea Timebox, 4 Porturi, 100W, 2 x USB , 2 x Type-C, C 3, iPhone - Default Title
-Acum la 170 lei (redus cu 87% de la 1344 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 4. Cutie Pranz Copii Timebox din Inox 304, Timebox, Bol, Cana, Tacamuri, Saculet Inclus, Galben - Default Title
-**80 lei** · **-56%** · timebox.ro · Home & Garden > Kitchen & Dining > Food & Beverage Carriers > Lunch Boxes & Totes > Lunch Box Sets
-
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/cutie-de-pranz-copii-bebelus-timebox-cadou.jpg?v=1787061966)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=Paz8HKPu2s9t&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=l10hYj87jkTj&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Cutie Pranz Copii Timebox din Inox 304, Timebox, Bol, Cana, Tacamuri, Saculet Inclus, Galben - Default Title
-Acum la 80 lei (redus cu 56% de la 180 lei).
+Puzzle Demon Slayer - Kimetsu no Yaiba 1000 Piese | Workman Publishing
+Acum la 124 lei (redus cu 81% de la 654 lei).
 
 Link în bio 🔗
 
@@ -91,20 +25,42 @@ Link în bio 🔗
 
 ---
 
-## 5. Umidificator Aromaterapie, Difuzor de ulei esential, Capacitate 350ml, Gri - Default Title
-**40 lei** · **-75%** · timebox.ro · Home & Garden > Household Appliances > Climate Control Appliances > Humidifiers
+## 2. Cutie - Large Toolbox Organizer | Kikkerland
+**64 lei** · **-65%** · carturesti.ro  · Home & Deco
 
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/umidificator-aromaterapie-ulei-esential-lampa-camera-somn-linistitor-1.jpg?v=1759843319)
+![poza](https://product-images.dc5.ro/1605397029-1.jpeg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=8qvPcG03G03L&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=ge2zJiAalxEt&aff_code=3dece1a07&campaign_unique=07b5f0fed
+
+**Caption propus:**
+
+```
+Pentru cine are deja tot 😄
+
+Cutie - Large Toolbox Organizer | Kikkerland
+Acum la 64 lei (redus cu 65% de la 184 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 3. Geanta Laptop/iPad portabila Timebox, 13'', 14'' inch, Ultrabook, Bej - Default Title
+**45 lei** · **-68%** · timebox.ro · Luggage & Bags > Laptop Bags
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/1717837980-GS-260-BEJ-13_-poza.-1.jpg?v=1759832765)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=A_Db-S4qjzxg&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Umidificator Aromaterapie, Difuzor de ulei esential, Capacitate 350ml, Gri - Default Title
-Acum la 40 lei (redus cu 75% de la 158 lei).
+Geanta Laptop/iPad portabila Timebox, 13'', 14'' inch, Ultrabook, Bej - Default Title
+Acum la 45 lei (redus cu 68% de la 140 lei).
 
 Link în bio 🔗
 
@@ -113,20 +69,20 @@ Link în bio 🔗
 
 ---
 
-## 6. Joc de petrecere cu shoturi
-**65 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
+## 4. Pistol cu Apa Electric Timebox, Vizor Tactic, Usor de Folosit, Waterproof, Alb - Default Title
+**47 lei** · **-71%** · timebox.ro · Toys & Games > Toys > Beach & Sand Toys > Water Guns
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/joc-de-petrecere-cu-shoturi-886985.png)
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/1-90.jpg?v=1759847018)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-petrecere-cu-shoturi.html
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=phQOH4zfwUMd&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 **Caption propus:**
 
 ```
-Idee de cadou care chiar se folosește 👇
+Cadou sub radar, efect garantat ✨
 
-Joc de petrecere cu shoturi
-Acum la 65 lei (redus cu 50% de la 129 lei).
+Pistol cu Apa Electric Timebox, Vizor Tactic, Usor de Folosit, Waterproof, Alb - Default Title
+Acum la 47 lei (redus cu 71% de la 160 lei).
 
 Link în bio 🔗
 
@@ -135,20 +91,20 @@ Link în bio 🔗
 
 ---
 
-## 7. Masuta pliabila pentru laptop cu inaltime ajustabila
-**174 lei** · **-54%** · Mindblower.ro · cadouri secret santa
+## 5. Patura Luna Fosforescenta Roz Flanel  130 x 150 cm
+**69 lei** · **-61%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/masuta-de-laptop-ajustabila-381484.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/patura-luna-fosforescenta-roz-flanel-130-x-150-cm-165407.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fmasuta-de-laptop-ajustabila.html
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-luna-fosforescenta-roz-flanel-130-x-150-cm.html
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Masuta pliabila pentru laptop cu inaltime ajustabila
-Acum la 174 lei (redus cu 54% de la 376 lei).
+Patura Luna Fosforescenta Roz Flanel  130 x 150 cm
+Acum la 69 lei (redus cu 61% de la 179 lei).
 
 Link în bio 🔗
 
@@ -157,20 +113,42 @@ Link în bio 🔗
 
 ---
 
-## 8. Joc de baut amuzant Hammer Shots
-**62 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
+## 6. Organizator de Chei Negru
+**57 lei** · **-59%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/joc-de-baut-amuzant-hammer-shots-425105.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/organizator-de-chei-negru-169506.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjoc-de-baut-amuzant-hammer-shots.html
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Forganizator-de-chei-negru.html
+
+**Caption propus:**
+
+```
+Cadou sub radar, efect garantat ✨
+
+Organizator de Chei Negru
+Acum la 57 lei (redus cu 59% de la 139 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 7. Manusi de bucatarie Pisicuta
+**69 lei** · **-30%** · 3gifts.ro  · Pentru cine
+
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/manusi-de-bucatarie-pisicuta-090750.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=ae374dca2&aff_code=3dece1a07&campaign_unique=d7287555a
 
 **Caption propus:**
 
 ```
 Pentru cine are deja tot 😄
 
-Joc de baut amuzant Hammer Shots
-Acum la 62 lei (redus cu 50% de la 124 lei).
+Manusi de bucatarie Pisicuta
+Acum la 69 lei (redus cu 30% de la 99 lei).
 
 Link în bio 🔗
 
@@ -179,20 +157,42 @@ Link în bio 🔗
 
 ---
 
-## 9. Sosete amuzante Cute Bear
-**48 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
+## 8. Lampa de birou LED RGB 5W, incarcare wireless Qi, difuzor Bluetooth 235 mm, ceas, functie alarma, 420 lm, baterie 3.7V 800mAh
+**80 lei** · glowmania.ro · Iluminat > Lampi LED, Veioze si Lustre
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/sosete-amuzante-cute-bear-066975.png)
+![poza](https://www.glowmania.ro/194450-large_default/lampa-de-birou-led-rgb-5w-incarcare-wireless-qi-difuzor-bluetooth-235-mm-ceas-functie-alarma-420-lm-baterie-37v-800mah.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsosete-amuzante-cute-bear.html
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=I5zz_Pbvda3E&aff_code=3dece1a07&campaign_unique=0099d91f4
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Lampa de birou LED RGB 5W, incarcare wireless Qi, difuzor Bluetooth 235 mm, ceas, functie alarma, 420 lm, baterie 3.7V 800mAh
+Costă 80 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 9. Husa protectoare de masina pentru animale de companie
+**66 lei** · **-30%** · 3gifts.ro  · Reducere
+
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/husa-protectoare-de-ma-ina-pentru-animale-de-companie-innovagoods-(1).jpg-1511-5596.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=df56559c1&aff_code=3dece1a07&campaign_unique=d7287555a
 
 **Caption propus:**
 
 ```
 Idee de cadou care chiar se folosește 👇
 
-Sosete amuzante Cute Bear
-Acum la 48 lei (redus cu 50% de la 97 lei).
+Husa protectoare de masina pentru animale de companie
+Acum la 66 lei (redus cu 30% de la 95 lei).
 
 Link în bio 🔗
 
@@ -201,20 +201,20 @@ Link în bio 🔗
 
 ---
 
-## 10. Lampa de birou LED G-Shape RGB 5W, difuzor Bluetooth 155 mm, incarcare wireless Qi, ceas cu alarma, radio FM, 420 lm
-**57 lei** · glowmania.ro · Iluminat > Lampi LED, Veioze si Lustre
+## 10. Aparat pentru mini gaufre (waffle) cu placi interschimbabile pentru sandwich-uri Livoo DOP231
+**185 lei** · **-20%** · Hotpick.ro · Aparate gofre
 
-![poza](https://www.glowmania.ro/194399-large_default/lampa-de-birou-led-g-shape-rgb-5w-difuzor-bluetooth-155-mm-incarcare-wireless-qi-ceas-cu-alarma-radio-fm-420-lm.jpg)
+![poza](https://hotpick.ro/image/catalog/Delta/LIVOO/Aparat-pentru-mini-gaufre-waffle-cu-placi-interschimbabile-pentru-sandwich-uri-Livoo-DOP231.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=7kJImtFAdQ0P&aff_code=3dece1a07&campaign_unique=0099d91f4
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Faparat-pentru-mini-gaufre-waffle-cu-placi-interschimbabile-pentru-sandwich-uri-livoo-dop231
 
 **Caption propus:**
 
 ```
-Pentru cine are deja tot 😄
+Nu știi ce să-i iei? 🎁
 
-Lampa de birou LED G-Shape RGB 5W, difuzor Bluetooth 155 mm, incarcare wireless Qi, ceas cu alarma, radio FM, 420 lm
-Costă 57 lei.
+Aparat pentru mini gaufre (waffle) cu placi interschimbabile pentru sandwich-uri Livoo DOP231
+Acum la 185 lei (redus cu 20% de la 230 lei).
 
 Link în bio 🔗
 
