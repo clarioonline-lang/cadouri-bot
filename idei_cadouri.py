@@ -122,6 +122,11 @@ def citeste_csv(text):
 # eMAG (cerinta Profitshare, dec. 2026) si Evrik (interzice site-urile de cupoane)
 MAGAZINE_EXCLUSE = ("emag.ro", "evrik.ro")
 
+# Profitshare a respins site-ul (4 si 8 dec. 2026) pana la confirmarea in scris despre eMAG; pana la
+# reaprobare, clickurile Profitshare de pe site nu aduc comision, asa ca folosim doar produsele
+# 2Performant. Cand Profitshare aproba cadouripebuget.online, pune False.
+PROFITSHARE_PAUZA = True
+
 
 def incarca_produse(urls):
     produse = []
@@ -167,6 +172,8 @@ def incarca_produse(urls):
                 "discount": discount,
                 "cod": r.get(col.get("cod", ""), "") if "cod" in col else "",
             })
+    if PROFITSHARE_PAUZA:
+        produse = [p for p in produse if "profitshare" not in p["link"].lower()]
     return [p for p in produse
             if not any(m in p["magazin"].lower() or m in p["link"].lower() for m in MAGAZINE_EXCLUSE)]
 
