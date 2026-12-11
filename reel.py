@@ -16,6 +16,7 @@ Rulare: python reel.py  -> imagini/reel.mp4 + idei/reel.json (textele) + sectiun
 """
 
 import json
+import re
 import random
 import subprocess
 import sys
@@ -48,12 +49,18 @@ INDEMNURI = [
 ]
 SUBTITLURI = ["care par mult mai scumpe", "pe care chiar le folosește", "reduse azi, cât mai sunt"]
 
-CUVINTE_EA = ["ea", "femei", "dama", "bijuter", "bratara", "colier", "cercei", "inel", "manichiura",
-              "parfum", "cosmetic", "fata", "ten", "spa", "lumanare", "cana", "beauty", "ruj",
-              "machiaj", "par", "geanta", "esarfa", "pijama", "halat", "flori", "trandafir"]
-CUVINTE_EL = ["barbat", "el ", "tata", "whisky", "bere", "gadget", "carti de joc", "portofel",
-              "ceas", "brichet", "unelte", "cool", "black", "gentleman", "gamer", "joc", "sofer",
-              "masina", "cafea", "gratar", "bucatar", "barba", "x si o", "sah"]
+# cuvinte care incep un cuvant din nume/categorie (fara cele ambigue: "ea" prinde "cafea", "ten" prinde "tenis")
+CUVINTE_EA = ["femei", "dama", "bijuter", "bratar", "colier", "cercei", "inel", "manichiur",
+              "parfum", "cosmetic", "spa ", "lumanar", "beauty", "ruj", "machiaj", "geanta",
+              "esarf", "pijama", "halat", "flori", "trandafir", "pandantiv", "unghii", "pentru ea",
+              "mama", "iubita", "sotie"]
+CUVINTE_EL = ["barbat", "tata", "whisky", "bere", "gadget", "carti de joc", "portofel", "ceas",
+              "brichet", "unelte", "gentleman", "gamer", "sofer", "masina", "gratar", "bucatar",
+              "barba", "sah", "pentru el", "briceag", "multifunct"]
+# un produs pentru el nu intra intr-un Reel „pentru ea” (si invers), chiar daca are si un cuvant potrivit
+NU_EA = ["barbat", "barba", "pentru el", "baieti", "whisky", "bere", "tata", "aftershave", "brichet"]
+NU_EL = ["dama", "femei", "bijuter", "cercei", "colier", "ruj", "machiaj", "unghii", "manichiur",
+         "pentru ea", "fete", "iubita", "sotie", "mama"]
 
 
 # ---------- desen ----------
@@ -288,24 +295,39 @@ def ordoneaza(trei):
     return sorted(trei, key=lambda p: (p["discount"], -p["pret"]))
 
 
+def nume_scurt(nume):
+    """Numele din feed sunt lungi („Hub USB 6 in 1 Timebox, 2 x Type-C ... - Default Title”):
+    pastram partea de inceput, fara detalii tehnice."""
+    n = re.split(r"\s[-–|]\s|,|\(", nume.replace("Default Title", ""), maxsplit=1)[0]
+    n = re.sub(r"\s+", " ", n).strip(" -–")
+    if len(n) > 55:
+        n = n[:55].rsplit(" ", 1)[0] + "…"
+    return n or nume[:55]
+
+
+def _are(text, cuvinte):
+    """Cuvantul trebuie sa inceapa un cuvant din text (altfel „ea” prinde „cafea”)."""
+    from facebook_post import norm
+    t = " " + text + " "
+    return any(re.search(r"(?<![a-z])" + re.escape(norm(c).strip()), t) for c in cuvinte)
+
+
 def alege_trei(produse, cuvinte=None):
     from facebook_post import norm
     cu_poza = [p for p in produse if p.get("poza")]
+    if not cuvinte:
+        return ordoneaza(sorted(cu_poza, key=lambda p: (p["discount"], -p["pret"]), reverse=True)[:3])
+    nu = NU_EA if cuvinte is CUVINTE_EA else NU_EL
     potrivite = []
-    if cuvinte:
-        def se_potriveste(p):
-            text = norm(p["nume"] + " " + p.get("categorie", ""))
-            cuv = text.split()
-            for c in (norm(x) for x in cuvinte):
-                if (" " in c and c in text) or any(w.startswith(c) for w in cuv):
-                    return True
-            return False
-        potrivite = [p for p in cu_poza if se_potriveste(p)]
-    if cuvinte and len(potrivite) < 2:
-        return []          # prea putine produse pe tema: main() trece la formatul lista
-    top = sorted(potrivite, key=lambda p: p["discount"], reverse=True)[:3]
-    restul = sorted([p for p in cu_poza if p not in top], key=lambda p: (p["discount"], -p["pret"]), reverse=True)
-    return ordoneaza((top + restul)[:3])
+    for p in cu_poza:
+        text = norm(p["nume"] + " " + p.get("categorie", ""))
+        if _are(text, cuvinte) and not _are(text, nu):
+            potrivite.append(p)
+    # toate cele 3 trebuie sa fie pe tema (Eugen, 11 dec.: „cadouri pentru ea” = fara produse pentru el);
+    # daca nu sunt 3, main() trece la formatul lista
+    if len(potrivite) < 3:
+        return []
+    return ordoneaza(sorted(potrivite, key=lambda p: p["discount"], reverse=True)[:3])
 
 
 def lista_text(trei):
@@ -313,7 +335,7 @@ def lista_text(trei):
     randuri = []
     for c, p in zip(cifre, trei):
         v = pret_vechi(p)
-        randuri.append(f"{c} {p['nume']} – {p['pret']} lei" + (f" (în loc de {v} lei)" if v else ""))
+        randuri.append(f"{c} {nume_scurt(p['nume'])} – {p['pret']} lei" + (f" (în loc de {v} lei)" if v else ""))
     return "\n".join(randuri)
 
 
