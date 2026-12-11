@@ -1,103 +1,98 @@
 {
- "data": "2026-12-10",
+ "data": "2026-12-11",
  "tema": {
-  "cheie": "ea200",
-  "kicker": "Băieți, salvați asta",
-  "titlu": "cadouri pentru ea sub 200 de lei",
-  "nu": [
-   "barbat",
-   "barba",
-   "pentru el",
-   "baieti"
-  ],
+  "cheie": "redus",
+  "kicker": "Salvează până nu se termină",
+  "titlu": "cadouri reduse la jumătate de preț",
   "pret": [
-   60,
+   30,
    200
   ],
-  "tag": "#cadouripentruea"
+  "discount": 40,
+  "tag": "#reduceri"
  },
  "parte": 1,
  "produse": [
   {
-   "nume": "Termos Super Mama",
-   "nume_scurt": "Termos Super Mama",
-   "pret": 63.9,
-   "pret_vechi": 149.0,
-   "discount": 57,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/termos-super-mama-504987.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftermos-super-mama.html"
-  },
-  {
-   "nume": "Portfard - Space | Catseye",
-   "nume_scurt": "Portfard",
-   "pret": 66.0,
-   "pret_vechi": 165.0,
-   "discount": 60,
-   "imagine": "https://product-images.dc5.ro/1034032-0.jpeg",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=Kbi_HatkBIOD&aff_code=3dece1a07&campaign_unique=07b5f0fed"
-  },
-  {
-   "nume": "Cada pliabila pentru picioare SPA, Pliabila si portabila, Bej - Default Title",
-   "nume_scurt": "Cada pliabila pentru picioare SPA",
-   "pret": 66.99,
-   "pret_vechi": 167.99,
-   "discount": 60,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/jimeng-2026-03-27-5195-IMAGINE-1_THIS_IS_1_THE_ONLY_PRODUCT_....png?v=1774894411",
+   "nume": "Geanta Laptop/iPad portabila Timebox, 13'', 14'' inch, Ultrabook, Bej - Default Title",
+   "nume_scurt": "Geanta Laptop/iPad portabila Timebox",
+   "pret": 44.99,
+   "pret_vechi": 139.99,
+   "discount": 68,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/1717837980-GS-260-BEJ-13_-poza.-1.jpg?v=1759832765",
    "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=ailXCnvtjIV3&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=A_Db-S4qjzxg&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
   },
   {
-   "nume": "Geanta sport MARINA",
-   "nume_scurt": "Geanta sport MARINA",
-   "pret": 69.3,
-   "pret_vechi": 99.0,
-   "discount": 30,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/geanta-sport-marina-195785.jpg",
-   "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=c0a854f88&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "nume": "Pistol cu Apa Electric Timebox, Vizor Tactic, Usor de Folosit, Waterproof, Alb - Default Title",
+   "nume_scurt": "Pistol cu Apa Electric Timebox",
+   "pret": 46.99,
+   "pret_vechi": 159.9,
+   "discount": 71,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/1-90.jpg?v=1759847018",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=phQOH4zfwUMd&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
   },
   {
-   "nume": "Trusa ceasornicar pentru reparatii ceasuri, 13 piese, schimbare baterii, ajustare bratari, precizie, husa",
-   "nume_scurt": "Trusa ceasornicar pentru reparatii ceasuri",
-   "pret": 72.0,
-   "pret_vechi": 72.0,
-   "discount": 0,
-   "imagine": "https://www.glowmania.ro/62188-large_default/trusa-ceasornicar-pentru-reparatii-ceasuri-13-piese-schimbare-baterii-ajustare-bratari-precizie-husa.jpg",
-   "magazin": "glowmania.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=iIlIRnFLvpbC&aff_code=3dece1a07&campaign_unique=0099d91f4"
-  },
-  {
-   "nume": "Jucarie de plus - Grace, the sparrow | Orange Toys",
-   "nume_scurt": "Jucarie de plus",
-   "pret": 72.5,
-   "pret_vechi": 145.0,
-   "discount": 50,
-   "imagine": "https://product-images.dc5.ro/2071553624-1.jpeg",
+   "nume": "Cutie - Large Toolbox Organizer | Kikkerland",
+   "nume_scurt": "Cutie",
+   "pret": 64.4,
+   "pret_vechi": 184.0,
+   "discount": 65,
+   "imagine": "https://product-images.dc5.ro/1605397029-1.jpeg",
    "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=xkFhOV1r8O-v&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=ge2zJiAalxEt&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Set educational - Wonders of Learning - Light, Sound & Motion | North Parade Publishing",
-   "nume_scurt": "Set educational",
-   "pret": 79.5,
-   "pret_vechi": 159.0,
-   "discount": 50,
-   "imagine": "https://product-images.dc5.ro/2100388895-1.png",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=7e809e94b&aff_code=3dece1a07&campaign_unique=07b5f0fed"
-  },
-  {
-   "nume": "Set 3 in 1 Rucsac calatorie si laptop cu USB, Geanta si Portofel, Rucsac 41x30x13 cm, Poliester durabil, Ideal pentru scoala, birou si City Break, Gri",
-   "nume_scurt": "Set 3 in 1 Rucsac calatorie si laptop cu USB",
-   "pret": 79.5,
-   "pret_vechi": 159.0,
-   "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-3-in-1-rucsac-calatorie-si-laptop-cu-usb-geanta-si-portofel-brand-rucsac-41x30x13-cm-poliester-durabil-ideal-pentru-scoala-birou-si-city-break-gri-487553.png",
+   "nume": "Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android",
+   "nume_scurt": "Casti wireless Bluetooth cu afisaj LED si microfon",
+   "pret": 95.9,
+   "pret_vechi": 256.0,
+   "discount": 63,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/casti-wireless-bluetooth-s42-cu-afisaj-led-si-microfon-compatibile-cu-ios-si-android-411570.png",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-trio-rucsac-laptop-cu-usb-gri.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcasti-wireless-in-ear-cu-afisaj-led-s42.html"
+  },
+  {
+   "nume": "Set 4 lampi solare decorative cu 320 LED-uri, rezistente la apa, IP65",
+   "nume_scurt": "Set 4 lampi solare decorative cu 320 LED-uri",
+   "pret": 97.9,
+   "pret_vechi": 194.0,
+   "discount": 50,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-4-lampi-solare-decorative-cu-320-led-uri-rezistente-la-apa-ip65-208331.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-4-lampi-solare-decorative-cu-320-led-uri-rezistente-la-apa-ip65.html"
+  },
+  {
+   "nume": "Boxa Portabila Vintage model Vinyl Timebox, AUX, Bluetooth, Card TF, Alb - Default Title",
+   "nume_scurt": "Boxa Portabila Vintage model Vinyl Timebox",
+   "pret": 99.99,
+   "pret_vechi": 284.99,
+   "discount": 65,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/Boxa-portabila-GS-431-ALVE-1.jpg?v=1759826098",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=VTPOTS7ipkpE&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+  },
+  {
+   "nume": "Puzzle Demon Slayer - Kimetsu no Yaiba 1000 Piese | Workman Publishing",
+   "nume_scurt": "Puzzle Demon Slayer",
+   "pret": 124.0,
+   "pret_vechi": 654.0,
+   "discount": 81,
+   "imagine": "https://product-images.dc5.ro/5520671543-9063510.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=l10hYj87jkTj&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "Incalzitor electric tip pernuta pentru maini Adler AD 7412, 45 W",
+   "nume_scurt": "Incalzitor electric tip pernuta pentru maini Adler",
+   "pret": 124.99,
+   "pret_vechi": 209.99,
+   "discount": 40,
+   "imagine": "https://hotpick.ro/image/catalog/Adler/Incalzitor-electric-tip-pernuta-pentru-maini-Adler-AD-7412-45-W.jpg",
+   "magazin": "Hotpick.ro",
+   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fincalzitor-electric-tip-pernuta-pentru-maini-adler-ad-7412-45-w"
   }
  ],
- "text": "Băieți, salvați asta 📌 8 cadouri pentru ea sub 200 de lei (Partea 1)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Termos Super Mama – 64 lei\n2. Portfard – 66 lei\n3. Cada pliabila pentru picioare SPA – 67 lei\n4. Geanta sport MARINA – 69 lei\n5. Trusa ceasornicar pentru reparatii ceasuri – 72 lei\n6. Jucarie de plus – 72 lei\n7. Set educational – 80 lei\n8. Set 3 in 1 Rucsac calatorie si laptop cu USB – 80 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Salvează până nu se termină 📌 8 cadouri reduse la jumătate de preț (Partea 1)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Geanta Laptop/iPad portabila Timebox – 45 lei\n2. Pistol cu Apa Electric Timebox – 47 lei\n3. Cutie – 64 lei\n4. Casti wireless Bluetooth cu afisaj LED si microfon – 96 lei\n5. Set 4 lampi solare decorative cu 320 LED-uri – 98 lei\n6. Boxa Portabila Vintage model Vinyl Timebox – 100 lei\n7. Puzzle Demon Slayer – 124 lei\n8. Incalzitor electric tip pernuta pentru maini Adler – 125 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#reduceri #ideidecadouri #cadouricraciun #cadouripebuget"
 }

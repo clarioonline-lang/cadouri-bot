@@ -1,4 +1,4 @@
-# Verificarea linkurilor de afiliere – 2026-12-10
+# Verificarea linkurilor de afiliere – 2026-12-11
 
 Verificate: **71 linkuri** (paginile magazinelor).
 
@@ -26,27 +26,18 @@ Stări: blocat 8, eroare 1, feed 7, ok 49, stoc 6
 
 Produsele puse de mână în ghiduri care au dispărut sau nu mai sunt pe stoc sunt ascunse automat. Pe listele Systeme trebuie înlocuite de mână.
 
-## ⚠️ Feed-uri care par căzute
-
-- glowmania.ro: 14233 → 3270 produse
-- schimbator Shimano: 3 → 0 produse
-- suspensii pe furca: 2 → 0 produse
-- jante aluminiu: 1 → 0 produse
-- sertar: 1 → 0 produse
-- cu suport pentru pix: 2 → 0 produse
-
 ## Produse în feed-uri, pe magazine
 
 - 34×22×55cm: 1
-- 3gifts.ro: 1494
+- 3gifts.ro: 1500
 - 98.99: 1
 - Giftspot.ro: 383
-- Hotpick.ro: 681
+- Hotpick.ro: 680
 - Mindblower.ro: 568
-- Startdecor.ro: 2928
+- Startdecor.ro: 2922
 - Watch24.ro: 25
 - carturesti.ro: 24370
-- glowmania.ro: 3270
-- timebox.ro: 1333
+- glowmania.ro: 3252
+- timebox.ro: 1322
 
 _Nu s-au putut verifica automat 8 linkuri (educlass.ro, emag.ro blochează roboții). Pentru ele, lunea verific doar că linkul de afiliere e încă activ._

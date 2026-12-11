@@ -1,6 +1,6 @@
-# Postare Facebook – 2026-12-10
+# Postare Facebook – 2026-12-11
 
-## ⚠️ Linkuri de verificat (12)
+## ⚠️ Linkuri de verificat (6)
 
 - 30355 harta razuibila a lumii rigla cu lupa sickere ace atasare foto 825 x 594 cm 669578 – stoc epuizat (în: listele Systeme)
 - 37564198 – stoc epuizat (în: listele Systeme)
@@ -8,12 +8,6 @@
 - Joc de petrecere tik tok ring toss include 4 pahare – stoc epuizat (în: listele Systeme)
 - Suport metalic in forma de violoncel pentru 4 sticle și 2 pahare – stoc epuizat (în: listele Systeme)
 - 28594300 – stoc epuizat (în: listele Systeme)
-- Feed: glowmania.ro: 14233 → 3270 produse
-- Feed: schimbator Shimano: 3 → 0 produse
-- Feed: suspensii pe furca: 2 → 0 produse
-- Feed: jante aluminiu: 1 → 0 produse
-- Feed: sertar: 1 → 0 produse
-- Feed: cu suport pentru pix: 2 → 0 produse
 
 Detalii: idei/linkuri.md
 
@@ -22,20 +16,20 @@ Detalii: idei/linkuri.md
 
 ## Produsul ales
 
-**Puzzle Demon Slayer - Kimetsu no Yaiba 1000 Piese | Workman Publishing** · 124 lei · -81% · carturesti.ro
+**Lumanare parfumata - Sonora Wildflowers & Birch, 283g (Purple Concrete) | Paddywax** · 58 lei · -65% · carturesti.ro
 
-![poza](https://product-images.dc5.ro/5520671543-9063510.jpeg)
+![poza](https://product-images.dc5.ro/1691650471-1.png)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-🎄 Mai sunt 15 zile până la Crăciun!
+🎄 Mai sunt 14 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Puzzle Demon Slayer - Kimetsu no Yaiba 1000 Piese | Workman Publishing
-💸 124 lei în loc de ~653 lei (-81%)
+🎁 Lumanare parfumata - Sonora Wildflowers & Birch, 283g (Purple Concrete) | Paddywax
+💸 58 lei în loc de ~166 lei (-65%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -48,16 +42,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Puzzle Demon Slayer - Kimetsu no Yaiba 1000 Piese | Workman Publishing – 124 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=l10hYj87jkTj&aff_code=3dece1a07&campaign_unique=07b5f0fed
+• Lumanare parfumata - Sonora Wildflowers & Birch, 283g (Purple Concrete) | Paddywax – 58 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=_1hb2yzcehqI&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Pistol cu Apa Electric Timebox, Vizor Tactic, Usor de Folosit, Waterproof, Alb - Default Title** · 47 lei · -71%
+**Boxa Portabila Vintage model Vinyl Timebox, AUX, Bluetooth, Card TF, Alb - Default Title** · 100 lei · -65%
 
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=phQOH4zfwUMd&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=VTPOTS7ipkpE&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -71,11 +65,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-🎄 Mai sunt 15 zile până la Crăciun!
+🎄 Mai sunt 14 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Puzzle Demon Slayer - Kimetsu no Yaiba 1000 Piese | Workman Publishing
-💸 124 lei în loc de ~653 lei (-81%)
+🎁 Lumanare parfumata - Sonora Wildflowers & Birch, 283g (Purple Concrete) | Paddywax
+💸 58 lei în loc de ~166 lei (-65%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -91,11 +85,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!
+Pentru cine zice că „nu vrea nimic” de Crăciun 🎄
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Puzzle Demon Slayer - Kimetsu no Yaiba 1000 Piese | Workman Publishing
-💸 Răspunsul: 124 lei în loc de 653 lei (-81%)
+1️⃣ Hub USB 6 in 1 Timebox, 2 x Type-C, 1 x Ethernet, 1 x USB 3, 1 x USB 2, Argintiu - Default Title – 52 lei (în loc de 141 lei)
+2️⃣ Boxa Portabila Vintage model Vinyl Timebox, AUX, Bluetooth, Card TF, Alb - Default Title – 100 lei (în loc de 286 lei)
+3️⃣ Lumanare parfumata - Sonora Wildflowers & Birch, 283g (Purple Concrete) | Paddywax – 58 lei (în loc de 166 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -111,22 +106,22 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Băieți, salvați asta 📌 8 cadouri pentru ea sub 200 de lei (Partea 1)
+Salvează până nu se termină 📌 8 cadouri reduse la jumătate de preț (Partea 1)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Termos Super Mama – 64 lei
-2. Portfard – 66 lei
-3. Cada pliabila pentru picioare SPA – 67 lei
-4. Geanta sport MARINA – 69 lei
-5. Trusa ceasornicar pentru reparatii ceasuri – 72 lei
-6. Jucarie de plus – 72 lei
-7. Set educational – 80 lei
-8. Set 3 in 1 Rucsac calatorie si laptop cu USB – 80 lei
+1. Geanta Laptop/iPad portabila Timebox – 45 lei
+2. Pistol cu Apa Electric Timebox – 47 lei
+3. Cutie – 64 lei
+4. Casti wireless Bluetooth cu afisaj LED si microfon – 96 lei
+5. Set 4 lampi solare decorative cu 320 LED-uri – 98 lei
+6. Boxa Portabila Vintage model Vinyl Timebox – 100 lei
+7. Puzzle Demon Slayer – 124 lei
+8. Incalzitor electric tip pernuta pentru maini Adler – 125 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 
-#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget
+#reduceri #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.
