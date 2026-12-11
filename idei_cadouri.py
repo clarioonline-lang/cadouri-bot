@@ -163,7 +163,7 @@ def incarca_produse(urls):
             produse.append({
                 "magazin": r.get(col.get("magazin", ""), "") if "magazin" in col else "",
                 "categorie": r.get(col.get("categorie", ""), "") if "categorie" in col else "",
-                "nume": (r.get(col["nume"]) or "").strip(),
+                "nume": (r.get(col["nume"]) or "").replace(" - Default Title", "").strip(),
                 "descriere": r.get(col.get("descriere", ""), "") if "descriere" in col else "",
                 "link": repara_link(r.get(col["link"])),
                 "imagine": prima_imagine(r.get(col["imagine"])) if "imagine" in col else "",
