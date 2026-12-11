@@ -125,7 +125,7 @@ MAGAZINE_EXCLUSE = ("emag.ro", "evrik.ro")
 # Profitshare a respins site-ul (4 si 8 dec. 2026) pana la confirmarea in scris despre eMAG; pana la
 # reaprobare, clickurile Profitshare de pe site nu aduc comision, asa ca folosim doar produsele
 # 2Performant. Cand Profitshare aproba cadouripebuget.online, pune False.
-PROFITSHARE_PAUZA = True
+PROFITSHARE_PAUZA = False  # site-urile aprobate de Profitshare pe 11 dec. 2026
 
 
 def incarca_produse(urls):
