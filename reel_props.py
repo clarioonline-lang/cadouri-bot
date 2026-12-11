@@ -37,7 +37,7 @@ def salveaza_poza(img, nume):
 
 def produs(p, poza):
     v = reel.pret_vechi(p)
-    return {"nume": p["nume"], "pret": round(p["pret"]), "pretVechi": v,
+    return {"nume": reel.nume_scurt(p["nume"]), "pret": round(p["pret"]), "pretVechi": v,
             "reducere": p["discount"] if v else 0, "poza": poza}
 
 
