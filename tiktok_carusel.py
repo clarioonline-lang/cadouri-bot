@@ -57,11 +57,12 @@ CUVINTE_EA = ["femei", "dama", "bijuter", "bratar", "colier", "cercei", "inel", 
               "unghii", "par ", "ea ", "pentru ea", "mama", "iubita", "sotie"]
 CUVINTE_EL = ["barbat", "tata", "whisky", "bere", "gadget", "carti de joc", "portofel", "ceas",
               "brichet", "unelte", "gentleman", "gamer", "sofer", "masina", "gratar", "bucatar",
-              "barba", "sah", "pentru el", "iubit", "sot", "briceag", "multifunct", "bar ", "vin"]
+              "barba", "sah", "pentru el", "briceag", "multifunct", "bar "]
 
 # cuvinte care scot produsul din tema (un ceas de dama nu e cadou "pentru el")
-NU_EL = ["dama", "femei", "bijuter", "cercei", "colier", "ruj", "machiaj", "unghii", "pentru ea", "fete"]
-NU_EA = ["barbat", "barba", "pentru el", "baieti"]
+NU_EL = ["dama", "femei", "bijuter", "cercei", "colier", "ruj", "machiaj", "unghii", "manichiur",
+         "pentru ea", "fete", "iubita", "sotie", "mama"]
+NU_EA = ["barbat", "barba", "pentru el", "baieti", "whisky", "bere", "tata", "aftershave", "brichet"]
 # nu arata a cadou intr-un carusel (chiar daca trec de filtrul general)
 NU_CADOU = ["pastile", "depozitare", "lunch box", "sticker", "termoizolant", "organizator", "suport conuri"]
 
@@ -140,7 +141,8 @@ def alege(produse, tema, istoric, norm, scor, exclude, n=NR_PRODUSE):
         return sorted(out, key=scor, reverse=True)
 
     lista = candidati(True)
-    if len(lista) < NR_PRODUSE:                 # prea putine pe tema: completam fara filtrul de cuvinte
+    # pe temele „pentru ea / pentru el” NU completam cu produse din afara temei (Eugen, 11 dec.)
+    if len(lista) < NR_PRODUSE and not tema["cuvinte"]:
         lista += [p for p in candidati(False) if p not in lista]
 
     ales, pe_magazin, nume_vazute, primul_cuvant = [], {}, set(), {}
