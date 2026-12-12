@@ -91,7 +91,6 @@ def main(forteaza_format=None):
         if fmt == "persoana":
             trei = reel.ordoneaza(sorted(potrivite, key=lambda p: p["discount"], reverse=True)[:3])
             banner, titlu, sub = list(pers["banner"]), list(pers["titlu"]), pers["sub"]
-            sub = f"3 cadouri sub {50 if pers['cheie'] == 'santa' else reel.plafon(trei)} lei, {sub}"
             indemn, voce = pers["indemn"], pers["voce"]
         elif fmt == "ea":
             trei = reel.alege_trei(produse, reel.CUVINTE_EA)
@@ -127,7 +126,8 @@ def main(forteaza_format=None):
         if any(x is None for x in poze):
             sys.exit("Nu am putut descarca toate pozele - nu fac Reel.")
         alese = trei
-        props = {"format": fmt, "culori": pers["culori"] if fmt == "persoana" else None, "banner": banner, "titlu": titlu, "subtitlu": sub,
+        props = {"format": fmt, "culori": pers["culori"] if fmt == "persoana" else None,
+                 "chat": pers["chat"] if fmt == "persoana" else None, "banner": banner, "titlu": titlu, "subtitlu": sub,
                  "produse": [produs(p, salveaza_poza(img, f"p{k + 1}.jpg"))
                              for k, (p, img) in enumerate(zip(trei, poze))]}
         corp = reel.lista_text(trei)
