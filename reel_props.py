@@ -25,6 +25,13 @@ PUBLIC = AICI / "video" / "public"
 AZI_DIR = PUBLIC / "azi"
 
 
+def rotunjeste_sus(lei):
+    """131 -> 150, 233 -> 250, 87 -> 90, 612 -> 700 (sume rotunde, mereu în sus)."""
+    import math
+    pas = 10 if lei < 100 else 50 if lei < 500 else 100
+    return int(math.ceil(lei / pas) * pas)
+
+
 def salveaza_poza(img, nume):
     """Poza produsului pe fundal alb, patrata, 900x900 (multe poze au fundal transparent)."""
     from PIL import Image, ImageOps
@@ -93,13 +100,15 @@ def main(forteaza_format=None):
             titlu, sub = ["3 cadouri", f"sub {reel.plafon(trei)} lei"], reel.SUBTITLURI[i % len(reel.SUBTITLURI)]
             indemn = reel.INDEMNURI[i % len(reel.INDEMNURI)][2]
             voce = f"Trei cadouri sub {reel.plafon(trei)} de lei, care par mult mai scumpe."
-            # cârlig preț-contrast pe produsul cu cea mai mare reducere: „Arată a 233 lei. Costă 107.”
+            # cârlig preț-contrast pe produsul cu cea mai mare reducere: „Arată a 250 de lei. Dar costă mult mai puțin.”
+            # Regula lui Eugen (12 dec.): prețul vechi se rotunjește în sus și nu spunem prețul nou în cârlig
+            # (altfel „costă doar 46” se bate cap în cap cu celelalte produse, mai scumpe)
             reduse = [p for p in trei if reel.pret_vechi(p) and p["discount"] >= 40]
             if reduse:
                 top = max(reduse, key=lambda p: p["discount"])
-                vechi, nou = reel.pret_vechi(top), round(top["pret"])
-                titlu, sub = ["Arată a", f"{vechi} lei."], f"Costă {nou} lei 👀 (și încă 2 idei)"
-                voce = f"Arată a {vechi} de lei. Costă doar {nou}. Și mai am două idei."
+                vechi = rotunjeste_sus(reel.pret_vechi(top))
+                titlu, sub = ["Arată a", f"{vechi} lei."], "Dar costă mult mai puțin 👀 (și încă 2 idei)"
+                voce = f"Arată a {vechi} de lei. Dar costă mult mai puțin. Și mai am două idei."
         if len(trei) < 3:
             sys.exit("Sub 3 produse cu poza - nu fac Reel.")
         poze = [descarca_poza(p["poza"]) for p in trei]
