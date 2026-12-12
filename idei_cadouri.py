@@ -270,6 +270,12 @@ def main():
     ]
     print(f"Candidati dupa filtre: {len(candidati)}")
     candidati.sort(key=scor, reverse=True)
+    # persoana zilei (persoane.py): pana la 5 produse potrivite ei trec in fata, ca Reel-ul sa aiba din ce alege
+    import persoane
+    pers = persoane.persoana_zilei()
+    ai_persoanei = [p for p in candidati if persoane.potriveste(p, pers)][:5]
+    candidati = ai_persoanei + [p for p in candidati if p not in ai_persoanei]
+    print(f"Persoana zilei: {pers['cheie']} ({len(ai_persoanei)} produse potrivite)")
 
     # variatie: maxim MAX_PE_MAGAZIN produse de la acelasi magazin, un singur produs din acelasi
     # „tip” pe zi, iar un tip folosit recent (ZILE_TIP) e lasat deoparte; daca nu ajung produse,
