@@ -60,7 +60,7 @@ CUVINTE_EL = ["barbat", "tata", "whisky", "bere", "gadget", "carti de joc", "por
 # un produs pentru el nu intra intr-un Reel „pentru ea” (si invers), chiar daca are si un cuvant potrivit
 NU_EA = ["barbat", "barba", "pentru el", "baieti", "whisky", "bere", "tata", "aftershave", "brichet"]
 NU_EL = ["dama", "femei", "bijuter", "cercei", "colier", "ruj", "machiaj", "unghii", "manichiur",
-         "pentru ea", "fete", "iubita", "sotie", "mama"]
+         "pentru ea", "fete", "iubita", "sotie", "mama", "gnom"]
 
 
 # ---------- desen ----------
@@ -321,7 +321,8 @@ def alege_trei(produse, cuvinte=None):
     potrivite = []
     for p in cu_poza:
         text = norm(p["nume"] + " " + p.get("categorie", ""))
-        if _are(text, cuvinte) and not _are(text, nu):
+        # tema doar pe numele produsului (categoria „Gadgeturi” prindea orice); excluderile pe nume + categorie
+        if _are(norm(p["nume"]), cuvinte) and not _are(text, nu):
             potrivite.append(p)
     # toate cele 3 trebuie sa fie pe tema (Eugen, 11 dec.: „cadouri pentru ea” = fara produse pentru el);
     # daca nu sunt 3, main() trece la formatul lista
