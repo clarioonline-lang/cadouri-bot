@@ -61,6 +61,13 @@ export type ReelProps = {
   produse: Produs[];
   muzica: string | null;
   culori?: string[] | null; // fundalul se schimba dupa persoana zilei (persoane.py)
+  chat?: Chat | null; // carligul ca o conversatie pe telefon (Eugen, 12 dec.)
+};
+
+export type Chat = {
+  nume: string; // cine scrie: „Mama”, „Șefu'”
+  mesaje: { eu: boolean; text: string }[];
+  poanta: string; // randul auriu de la final: „(minte. uite ce vrea)”
 };
 
 // ---------- durate (cadre la 30 fps) ----------
@@ -70,8 +77,14 @@ const GHICESTE = 165;
 const FINAL = 78;
 const TRANZITIE = 12;
 
+// chat: fiecare mesaj primit are 14 cadre de „scrie...” inainte; dupa ultimul mesaj vine poanta
+const PAS_CHAT = 26;
+const SCRIE = 14;
+const durataChat = (c: Chat) => 12 + c.mesaje.length * PAS_CHAT + c.mesaje.filter((m) => !m.eu).length * SCRIE + 56;
+
 export const durataReel = (p: ReelProps) => {
-  const scene = p.format === "ghiceste" ? [CARLIG, GHICESTE, FINAL] : [CARLIG, ...p.produse.map(() => PRODUS), FINAL];
+  const carlig = p.chat ? durataChat(p.chat) : CARLIG;
+  const scene = p.format === "ghiceste" ? [CARLIG, GHICESTE, FINAL] : [carlig, ...p.produse.map(() => PRODUS), FINAL];
   return scene.reduce((a, b) => a + b, 0) - (scene.length - 1) * TRANZITIE;
 };
 
@@ -419,6 +432,140 @@ const Card: React.FC<{ produs: Produs; nr: number | null; reducereDe: number }> 
   );
 };
 
+// ---------- carligul ca o conversatie ----------
+// Zona sigura: sus de la 230 px, jos pana la ~1400 px (dedesubt sunt descrierea si butoanele Instagram/TikTok),
+// in dreapta 120 px liberi (iconitele TikTok). Text mare: 74 px in baloane, 88 px poanta. Fara emoji pe ecran.
+const Puncte: React.FC<{ de: number }> = ({ de }) => {
+  const frame = useCurrentFrame() - de;
+  return (
+    <div style={{ display: "flex", gap: 14, padding: "38px 46px" }}>
+      {[0, 1, 2].map((i) => (
+        <div
+          key={i}
+          style={{
+            width: 22,
+            height: 22,
+            borderRadius: 11,
+            backgroundColor: GRI,
+            opacity: 0.4 + 0.6 * Math.abs(Math.sin((frame - i * 4) / 5)),
+          }}
+        />
+      ))}
+    </div>
+  );
+};
+
+const ScenaChat: React.FC<{ c: Chat }> = ({ c }) => {
+  const frame = useCurrentFrame();
+  // momentul in care apare fiecare mesaj (cele primite au intai „scrie...”)
+  let t = 12;
+  const momente = c.mesaje.map((m) => {
+    const scrie = m.eu ? null : t;
+    if (!m.eu) t += SCRIE;
+    const apare = t;
+    t += PAS_CHAT;
+    return { scrie, apare };
+  });
+  const poanta = t;
+  return (
+    <AbsoluteFill>
+      <div
+        style={{
+          position: "absolute",
+          top: 290,
+          left: 70,
+          right: 120,
+          display: "flex",
+          alignItems: "center",
+          gap: 30,
+          paddingBottom: 26,
+          borderBottom: `2px solid ${GRI}55`,
+          opacity: interpolate(frame, [0, 8], [0, 1], clamp),
+        }}
+      >
+        <div
+          style={{
+            width: 124,
+            height: 124,
+            borderRadius: 62,
+            backgroundColor: AURIU,
+            color: NEGRU,
+            fontFamily: SANS,
+            fontWeight: 800,
+            fontSize: 62,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+          }}
+        >
+          {c.nume.replace(/^[^A-Za-zĂÂÎȘȚăâîșț]+/, "").charAt(0).toUpperCase()}
+        </div>
+        <div>
+          <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 64, color: CREM, lineHeight: 1.1 }}>{c.nume}</div>
+          <div style={{ fontFamily: SANS, fontWeight: 500, fontSize: 40, color: GRI }}>online</div>
+        </div>
+      </div>
+      <div
+        style={{
+          position: "absolute",
+          top: 520,
+          left: 70,
+          right: 120,
+          display: "flex",
+          flexDirection: "column",
+          gap: 32,
+        }}
+      >
+        {c.mesaje.map((m, i) => {
+          const { scrie, apare } = momente[i];
+          if (frame < (scrie ?? apare)) return null;
+          const balon: React.CSSProperties = {
+            alignSelf: m.eu ? "flex-end" : "flex-start",
+            maxWidth: "86%",
+            backgroundColor: m.eu ? AURIU : "#2a2a2a",
+            color: m.eu ? NEGRU : "#ffffff",
+            borderRadius: m.eu ? "40px 40px 10px 40px" : "40px 40px 40px 10px",
+            fontFamily: SANS,
+            fontWeight: 600,
+            fontSize: 74,
+            lineHeight: 1.2,
+            transformOrigin: m.eu ? "bottom right" : "bottom left",
+          };
+          if (frame < apare) return <div key={i} style={balon}><Puncte de={scrie ?? 0} /></div>;
+          return (
+            <div
+              key={i}
+              style={{
+                ...balon,
+                padding: "30px 44px",
+                scale: interpolate(frame, [apare, apare + 10], [0.6, 1], { ...clamp, easing: resort }),
+                opacity: interpolate(frame, [apare, apare + 5], [0, 1], clamp),
+              }}
+            >
+              {m.text}
+            </div>
+          );
+        })}
+        <div
+          style={{
+            marginTop: 40,
+            textAlign: "center",
+            fontFamily: SERIF,
+            fontWeight: 800,
+            fontSize: 88,
+            lineHeight: 1.15,
+            ...textAuriu,
+            opacity: interpolate(frame, [poanta, poanta + 8], [0, 1], clamp),
+            translate: `0 ${interpolate(frame, [poanta, poanta + 14], [40, 0], { ...clamp, easing: arc })}px`,
+          }}
+        >
+          {c.poanta}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const ScenaProdus: React.FC<{ produs: Produs; nr: number }> = ({ produs, nr }) => (
   <AbsoluteFill>
     <Card produs={produs} nr={nr} reducereDe={44} />
@@ -570,8 +717,8 @@ export const Reel: React.FC<ReelProps> = (p) => {
     <AbsoluteFill style={{ backgroundColor: NEGRU }}>
       <Fundal c1={p.culori?.[0]} c2={p.culori?.[1]} />
       <TransitionSeries>
-        <TransitionSeries.Sequence name="Carlig" durationInFrames={CARLIG}>
-          <ScenaCarlig p={p} />
+        <TransitionSeries.Sequence name="Carlig" durationInFrames={p.chat ? durataChat(p.chat) : CARLIG}>
+          {p.chat ? <ScenaChat c={p.chat} /> : <ScenaCarlig p={p} />}
         </TransitionSeries.Sequence>
         {ghiceste ? (
           <>
