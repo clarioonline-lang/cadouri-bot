@@ -60,6 +60,7 @@ export type ReelProps = {
   subtitlu: string;
   produse: Produs[];
   muzica: string | null;
+  culori?: string[] | null; // fundalul se schimba dupa persoana zilei (persoane.py)
 };
 
 // ---------- durate (cadre la 30 fps) ----------
@@ -75,7 +76,7 @@ export const durataReel = (p: ReelProps) => {
 };
 
 // ---------- fundal ----------
-const Fundal: React.FC = () => {
+const Fundal: React.FC<{ c1?: string; c2?: string }> = ({ c1 = VISINIU, c2 = SMARALD }) => {
   const frame = useCurrentFrame();
   return (
     <AbsoluteFill style={{ backgroundColor: NEGRU, overflow: "hidden" }}>
@@ -87,7 +88,7 @@ const Fundal: React.FC = () => {
           left: -700,
           top: -650,
           borderRadius: "50%",
-          background: `radial-gradient(circle, ${VISINIU} 0%, ${VISINIU}00 65%)`,
+          background: `radial-gradient(circle, ${c1} 0%, ${c1}00 65%)`,
           translate: `${interpolate(frame, [0, 450], [0, 120])}px ${interpolate(frame, [0, 450], [0, 80])}px`,
         }}
       />
@@ -99,7 +100,7 @@ const Fundal: React.FC = () => {
           right: -700,
           bottom: -650,
           borderRadius: "50%",
-          background: `radial-gradient(circle, ${SMARALD} 0%, ${SMARALD}00 65%)`,
+          background: `radial-gradient(circle, ${c2} 0%, ${c2}00 65%)`,
           translate: `${interpolate(frame, [0, 450], [0, -120])}px ${interpolate(frame, [0, 450], [0, -60])}px`,
         }}
       />
@@ -567,7 +568,7 @@ export const Reel: React.FC<ReelProps> = (p) => {
   const reluare = Math.round(8.6 * fps);
   return (
     <AbsoluteFill style={{ backgroundColor: NEGRU }}>
-      <Fundal />
+      <Fundal c1={p.culori?.[0]} c2={p.culori?.[1]} />
       <TransitionSeries>
         <TransitionSeries.Sequence name="Carlig" durationInFrames={CARLIG}>
           <ScenaCarlig p={p} />
