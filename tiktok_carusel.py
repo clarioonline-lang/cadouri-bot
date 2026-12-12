@@ -61,7 +61,7 @@ CUVINTE_EL = ["barbat", "tata", "whisky", "bere", "gadget", "carti de joc", "por
 
 # cuvinte care scot produsul din tema (un ceas de dama nu e cadou "pentru el")
 NU_EL = ["dama", "femei", "bijuter", "cercei", "colier", "ruj", "machiaj", "unghii", "manichiur",
-         "pentru ea", "fete", "iubita", "sotie", "mama"]
+         "pentru ea", "fete", "iubita", "sotie", "mama", "gnom"]
 NU_EA = ["barbat", "barba", "pentru el", "baieti", "whisky", "bere", "tata", "aftershave", "brichet"]
 # nu arata a cadou intr-un carusel (chiar daca trec de filtrul general)
 NU_CADOU = ["pastile", "depozitare", "lunch box", "sticker", "termoizolant", "organizator", "suport conuri"]
@@ -133,7 +133,8 @@ def alege(produse, tema, istoric, norm, scor, exclude, n=NR_PRODUSE):
                 continue
             if tema.get("nu") and potriveste(n, tema["nu"]):
                 continue
-            if cu_cuvinte and tema["cuvinte"] and not potriveste(n, [norm(c) for c in tema["cuvinte"]]):
+            # tema se verifica doar pe NUMELE produsului: categoria „Gadgeturi” facea orice lampa sau senzor „pentru el” (12 dec.)
+            if cu_cuvinte and tema["cuvinte"] and not potriveste(norm(p["nume"]), [norm(c) for c in tema["cuvinte"]]):
                 continue
             if f"{p['magazin']}|{p['cod']}" in folosite:
                 continue
