@@ -1,43 +1,29 @@
-# Verificarea linkurilor de afiliere – 2026-12-11
+# Verificarea linkurilor de afiliere – 2026-12-12
 
-Verificate: **71 linkuri** (paginile magazinelor).
+Verificate: **70 linkuri** (paginile magazinelor).
 
 | Rețea | Linkuri | Cu probleme |
 |---|---|---|
-| 2Performant | 41 | 3 |
-| Profitshare | 30 | 3 |
+| 2Performant | 42 | 0 |
+| Profitshare | 28 | 0 |
 
-Stări: blocat 8, eroare 1, feed 7, ok 49, stoc 6
+Stări: blocat 12, eroare 1, feed 6, ok 51
 
-## ⚠️ De rezolvat (6)
+## ✅ Toate linkurile verificate sunt în regulă
 
-- **30355 harta razuibila a lumii rigla cu lupa sickere ace atasare foto 825 x 594 cm 669578** (2Performant, în: listele Systeme) – stoc epuizat  
-  https://www.glowmania.ro/globuri-geografice-iluminate/30355-harta-razuibila-a-lumii-rigla-cu-lupa-sickere-ace-atasare-foto-825-x-594-cm-669578.html
-- **37564198** (Profitshare, în: listele Systeme) – stoc epuizat  
-  https://www.libris.ro/joc/joc-de-carti-copii-vs-parinti/37564198
-- **35459683** (Profitshare, în: listele Systeme) – stoc epuizat  
-  https://www.libris.ro/joc/joc-dobble/35459683
-- **Joc de petrecere tik tok ring toss include 4 pahare** (2Performant, în: listele Systeme) – stoc epuizat  
-  https://www.3gifts.ro/cadouri-de-craciun/joc-de-petrecere-tik-tok-ring-toss-include-4-pahare.html
-- **Suport metalic in forma de violoncel pentru 4 sticle și 2 pahare** (2Performant, în: listele Systeme) – stoc epuizat  
-  https://www.3gifts.ro/cadouri-de-craciun/suport-metalic-in-forma-de-violoncel-pentru-4-sticle-%C8%99i-2-pahare.html
-- **28594300** (Profitshare, în: listele Systeme) – stoc epuizat  
-  https://www.libris.ro/joc/dixit-joc-de-societate/28594300
-
-Produsele puse de mână în ghiduri care au dispărut sau nu mai sunt pe stoc sunt ascunse automat. Pe listele Systeme trebuie înlocuite de mână.
 
 ## Produse în feed-uri, pe magazine
 
 - 34×22×55cm: 1
-- 3gifts.ro: 1500
+- 3gifts.ro: 1494
 - 98.99: 1
 - Giftspot.ro: 383
-- Hotpick.ro: 680
-- Mindblower.ro: 568
+- Hotpick.ro: 681
+- Mindblower.ro: 573
 - Startdecor.ro: 2922
-- Watch24.ro: 25
+- Watch24.ro: 26
 - carturesti.ro: 24370
-- glowmania.ro: 3252
-- timebox.ro: 1322
+- glowmania.ro: 3270
+- timebox.ro: 1333
 
-_Nu s-au putut verifica automat 8 linkuri (educlass.ro, emag.ro blochează roboții). Pentru ele, lunea verific doar că linkul de afiliere e încă activ._
+_Nu s-au putut verifica automat 12 linkuri (3gifts.ro, educlass.ro, emag.ro, watch24.ro blochează roboții). Pentru ele, lunea verific doar că linkul de afiliere e încă activ._

@@ -1,35 +1,22 @@
-# Postare Facebook – 2026-12-11
-
-## ⚠️ Linkuri de verificat (6)
-
-- 30355 harta razuibila a lumii rigla cu lupa sickere ace atasare foto 825 x 594 cm 669578 – stoc epuizat (în: listele Systeme)
-- 37564198 – stoc epuizat (în: listele Systeme)
-- 35459683 – stoc epuizat (în: listele Systeme)
-- Joc de petrecere tik tok ring toss include 4 pahare – stoc epuizat (în: listele Systeme)
-- Suport metalic in forma de violoncel pentru 4 sticle și 2 pahare – stoc epuizat (în: listele Systeme)
-- 28594300 – stoc epuizat (în: listele Systeme)
-
-Detalii: idei/linkuri.md
-
----
+# Postare Facebook – 2026-12-12
 **Tema:** Numărătoare inversă de Crăciun 🎄 · **Postare:** automat, ~06:00
 
 ## Produsul ales
 
-**Lumanare parfumata - Sonora Wildflowers & Birch, 283g (Purple Concrete) | Paddywax** · 58 lei · -65% · carturesti.ro
+**Jucarie pentru bebelusi - Pescuit | Kikkerland** · 46 lei · -65% · carturesti.ro
 
-![poza](https://product-images.dc5.ro/1691650471-1.png)
+![poza](https://product-images.dc5.ro/1732229081-1.jpeg)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-🎄 Mai sunt 14 zile până la Crăciun!
+🎄 Mai sunt 13 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Lumanare parfumata - Sonora Wildflowers & Birch, 283g (Purple Concrete) | Paddywax
-💸 58 lei în loc de ~166 lei (-65%)
+🎁 Jucarie pentru bebelusi - Pescuit | Kikkerland
+💸 46 lei în loc de ~131 lei (-65%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -42,16 +29,22 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Lumanare parfumata - Sonora Wildflowers & Birch, 283g (Purple Concrete) | Paddywax – 58 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=_1hb2yzcehqI&aff_code=3dece1a07&campaign_unique=07b5f0fed
+• Jucarie pentru bebelusi - Pescuit | Kikkerland – 46 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=0ac37c637&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Boxa Portabila Vintage model Vinyl Timebox, AUX, Bluetooth, Card TF, Alb - Default Title** · 100 lei · -65%
+**Hanorac patura cu maneci fete Luna Fosforescenta Roz cu buzunar cangur Flanel  Polar 440g mp 105 cm** · 94 lei · -56%
 
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=VTPOTS7ipkpE&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fhanorac-patura-cu-maneci-fete-luna-roz-cu-buzunar-cangur-flanel-polar-75-cm.html
+
+## Postare de interacțiune (opțional, seara, fără produs)
+
+```
+Buget de cadouri anul ăsta: 50, 100 sau 200 lei de persoană? Votează în comentarii 👇
+```
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -65,11 +58,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-🎄 Mai sunt 14 zile până la Crăciun!
+🎄 Mai sunt 13 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Lumanare parfumata - Sonora Wildflowers & Birch, 283g (Purple Concrete) | Paddywax
-💸 58 lei în loc de ~166 lei (-65%)
+🎁 Jucarie pentru bebelusi - Pescuit | Kikkerland
+💸 46 lei în loc de ~131 lei (-65%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -85,12 +78,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Pentru cine zice că „nu vrea nimic” de Crăciun 🎄
+Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Hub USB 6 in 1 Timebox, 2 x Type-C, 1 x Ethernet, 1 x USB 3, 1 x USB 2, Argintiu - Default Title – 52 lei (în loc de 141 lei)
-2️⃣ Boxa Portabila Vintage model Vinyl Timebox, AUX, Bluetooth, Card TF, Alb - Default Title – 100 lei (în loc de 286 lei)
-3️⃣ Lumanare parfumata - Sonora Wildflowers & Birch, 283g (Purple Concrete) | Paddywax – 58 lei (în loc de 166 lei)
+1️⃣ Set 6 Lingurite si Furculite Inox Craciun – 50 lei (în loc de 111 lei)
+2️⃣ Hanorac patura cu maneci fete Luna Fosforescenta Roz… – 94 lei (în loc de 214 lei)
+3️⃣ Jucarie pentru bebelusi – 46 lei (în loc de 131 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -106,22 +99,22 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Salvează până nu se termină 📌 8 cadouri reduse la jumătate de preț (Partea 1)
+Fete, salvați asta 📌 8 cadouri pentru el sub 100 de lei (Partea 2)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Geanta Laptop/iPad portabila Timebox – 45 lei
-2. Pistol cu Apa Electric Timebox – 47 lei
-3. Cutie – 64 lei
-4. Casti wireless Bluetooth cu afisaj LED si microfon – 96 lei
-5. Set 4 lampi solare decorative cu 320 LED-uri – 98 lei
-6. Boxa Portabila Vintage model Vinyl Timebox – 100 lei
-7. Puzzle Demon Slayer – 124 lei
-8. Incalzitor electric tip pernuta pentru maini Adler – 125 lei
+1. Figurine elfi de jucarie – 30 lei
+2. Senzor extern pentru statie meteo – 45 lei
+3. Umbrela in forma de sticla Bere – 46 lei
+4. Carti de joc – 47 lei
+5. Rucsac multifunctional Instyle negru – 49 lei
+6. Cana pentru soferi – 51 lei
+7. Aparat curatare cu ultrasunete – 57 lei
+8. Lampa de birou LED G-Shape RGB 5W – 57 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 
-#reduceri #ideidecadouri #cadouricraciun #cadouripebuget
+#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.
