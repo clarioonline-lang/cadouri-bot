@@ -16,6 +16,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
+import persoane
 import reel
 from facebook_post import citeste_idei
 from imagine_postare import descarca_poza
@@ -52,6 +53,12 @@ def main(forteaza_format=None):
     produse = citeste_idei(reel.AZI_MD.read_text(encoding="utf-8"))
     azi = date.today()
     fmt = forteaza_format or reel.FORMAT[azi.weekday()]
+    # din 12 dec.: în fiecare zi alt destinatar, cu titlu cu umor (persoane.py); „lista” rămâne rezerva
+    pers, potrivite = None, []
+    if not forteaza_format:
+        pers = persoane.persoana_zilei(azi)
+        potrivite = [p for p in produse if p.get("poza") and persoane.potriveste(p, pers)]
+        fmt = "persoana" if len(potrivite) >= 3 else "lista"
     if AZI_DIR.exists():
         shutil.rmtree(AZI_DIR)
     AZI_DIR.mkdir(parents=True)
@@ -81,7 +88,12 @@ def main(forteaza_format=None):
     if fmt in ("ea", "el") and not reel.alege_trei(produse, reel.CUVINTE_EA if fmt == "ea" else reel.CUVINTE_EL):
         fmt = "lista"
     if fmt != "ghiceste":
-        if fmt == "ea":
+        if fmt == "persoana":
+            trei = reel.ordoneaza(sorted(potrivite, key=lambda p: p["discount"], reverse=True)[:3])
+            banner, titlu, sub = list(pers["banner"]), list(pers["titlu"]), pers["sub"]
+            sub = f"3 cadouri sub {50 if pers['cheie'] == 'santa' else reel.plafon(trei)} lei, {sub}"
+            indemn, voce = pers["indemn"], pers["voce"]
+        elif fmt == "ea":
             trei = reel.alege_trei(produse, reel.CUVINTE_EA)
             banner = ["Trimite-i asta", "iubitului. Acum."]
             titlu, sub = ["3 cadouri", "pentru ea"], f"sub {reel.plafon(trei)} lei, care par scumpe"
@@ -115,12 +127,13 @@ def main(forteaza_format=None):
         if any(x is None for x in poze):
             sys.exit("Nu am putut descarca toate pozele - nu fac Reel.")
         alese = trei
-        props = {"format": fmt, "banner": banner, "titlu": titlu, "subtitlu": sub,
+        props = {"format": fmt, "culori": pers["culori"] if fmt == "persoana" else None, "banner": banner, "titlu": titlu, "subtitlu": sub,
                  "produse": [produs(p, salveaza_poza(img, f"p{k + 1}.jpg"))
                              for k, (p, img) in enumerate(zip(trei, poze))]}
         corp = reel.lista_text(trei)
 
-    # Seria „X zile până la Crăciun” (5–24 decembrie): banner cu numărătoarea + text care cheamă la urmărire
+    # Seria „X zile până la Crăciun” (5–24 decembrie): numărătoarea rămâne doar în text;
+    # din 12 dec. bannerul e cârligul cu umor (numărătoarea nu oprea pe nimeni din scroll)
     zile = (date(azi.year, 12, 25) - azi).days
     if 1 <= zile <= 20:
         if zile == 1:
@@ -128,9 +141,10 @@ def main(forteaza_format=None):
             serie = "🎄 Ultima zi din serie · Mâine e Crăciunul!"
         else:
             nr = f"{zile} de zile" if zile >= 20 else f"{zile} zile"
-            props["banner"] = [f"Mai sunt {nr}", "până la Crăciun"]
-            serie = f"🎄 Ziua {21 - zile}/20 · Mai sunt {nr} până la Crăciun"
-        indemn = f"{serie}\n{indemn}"
+            if fmt != "persoana":
+                props["banner"] = [f"Mai sunt {nr}", "până la Crăciun"]
+            serie = f"🎄 Mai sunt {nr} până la Crăciun"
+        indemn = f"{indemn}\n{serie}"
         corp = f"{corp}\n\n🔔 Urmărește-ne: în fiecare zi, până pe 24, 3 cadouri noi sub buget."
 
     # Urgență de livrare (oamenii se plâng de livrarea lentă): până pe 18 dec. „ajunge sub brad”
