@@ -270,11 +270,12 @@ def main():
     ]
     print(f"Candidati dupa filtre: {len(candidati)}")
     candidati.sort(key=scor, reverse=True)
-    # persoana zilei (persoane.py): pana la 5 produse potrivite ei trec in fata, ca Reel-ul sa aiba din ce alege
+    # persoana zilei (persoane.py): primele idei sunt pentru ea, ca Reel-ul sa aiba din ce alege
     import persoane
     pers = persoane.persoana_zilei()
-    ai_persoanei = [p for p in candidati if persoane.potriveste(p, pers)][:5]
-    candidati = ai_persoanei + [p for p in candidati if p not in ai_persoanei]
+    # (13 dec.: cu doar 5 in fata, regulile de varietate lasau 2 -> Reel-ul cadea pe „lista”;
+    #  acum se aleg pana la 4 din toate potrivirile, cu aceleasi reguli)
+    ai_persoanei = [p for p in candidati if persoane.potriveste(p, pers)]
     print(f"Persoana zilei: {pers['cheie']} ({len(ai_persoanei)} produse potrivite)")
 
     # variatie: maxim MAX_PE_MAGAZIN produse de la acelasi magazin, un singur produs din acelasi
@@ -284,18 +285,24 @@ def main():
     tip_recent = {k[4:] for k, d in istoric.items()
                   if k.startswith("tip:") and (zi - date.fromisoformat(d)).days <= ZILE_TIP}
     alese, pe_magazin, tipuri = [], {}, set()
-    for ignora_recente in (False, True):
-        for p in candidati:
-            if len(alese) >= NR_IDEI:
-                break
-            t = tip_produs(p)
-            if p in alese or pe_magazin.get(p["magazin"], 0) >= MAX_PE_MAGAZIN or t in tipuri:
-                continue
-            if t in tip_recent and not ignora_recente:
-                continue
-            alese.append(p)
-            tipuri.add(t)
-            pe_magazin[p["magazin"]] = pe_magazin.get(p["magazin"], 0) + 1
+
+    def alege(lista, pana_la):
+        for ignora_recente in (False, True):
+            for p in lista:
+                if len(alese) >= pana_la:
+                    return
+                t = tip_produs(p)
+                if p in alese or pe_magazin.get(p["magazin"], 0) >= MAX_PE_MAGAZIN or t in tipuri:
+                    continue
+                if t in tip_recent and not ignora_recente:
+                    continue
+                alese.append(p)
+                tipuri.add(t)
+                pe_magazin[p["magazin"]] = pe_magazin.get(p["magazin"], 0) + 1
+
+    alege(ai_persoanei, 4)   # primele 4 idei sunt pentru persoana zilei (Reel-ul ia 3 dintre ele)
+    print(f"Pentru {pers['cheie']}: {len(alese)} idei")
+    alege(candidati, NR_IDEI)
 
     if not alese:
         print("Niciun produs nou azi - pastrez fisierul existent.")
