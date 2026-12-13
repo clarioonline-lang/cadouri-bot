@@ -1,22 +1,22 @@
-# Postare Facebook – 2026-12-12
+# Postare Facebook – 2026-12-13
 **Tema:** Numărătoare inversă de Crăciun 🎄 · **Postare:** automat, ~06:00
 
 ## Produsul ales
 
-**Jucarie pentru bebelusi - Pescuit | Kikkerland** · 46 lei · -65% · carturesti.ro
+**Taietor - Vaca | Fisura** · 59 lei · -65% · carturesti.ro
 
-![poza](https://product-images.dc5.ro/1732229081-1.jpeg)
+![poza](https://product-images.dc5.ro/1911912917-1.png)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-🎄 Mai sunt 13 zile până la Crăciun!
+🎄 Mai sunt 12 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Jucarie pentru bebelusi - Pescuit | Kikkerland
-💸 46 lei în loc de ~131 lei (-65%)
+🎁 Taietor - Vaca | Fisura
+💸 59 lei în loc de ~169 lei (-65%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -29,22 +29,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Jucarie pentru bebelusi - Pescuit | Kikkerland – 46 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=0ac37c637&aff_code=3dece1a07&campaign_unique=07b5f0fed
+• Taietor - Vaca | Fisura – 59 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=WF4SP79m8s9A&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Hanorac patura cu maneci fete Luna Fosforescenta Roz cu buzunar cangur Flanel  Polar 440g mp 105 cm** · 94 lei · -56%
+**Cada pliabila pentru picioare SPA, Pliabila si portabila, Bej** · 67 lei · -60%
 
-🔗 https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fhanorac-patura-cu-maneci-fete-luna-roz-cu-buzunar-cangur-flanel-polar-75-cm.html
-
-## Postare de interacțiune (opțional, seara, fără produs)
-
-```
-Buget de cadouri anul ăsta: 50, 100 sau 200 lei de persoană? Votează în comentarii 👇
-```
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=ailXCnvtjIV3&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -58,11 +52,11 @@ Buget de cadouri anul ăsta: 50, 100 sau 200 lei de persoană? Votează în come
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-🎄 Mai sunt 13 zile până la Crăciun!
+🎄 Mai sunt 12 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Jucarie pentru bebelusi - Pescuit | Kikkerland
-💸 46 lei în loc de ~131 lei (-65%)
+🎁 Taietor - Vaca | Fisura
+💸 59 lei în loc de ~169 lei (-65%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -78,12 +72,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁
+Etichetează pe cine trebuie să vadă asta 😉🎁
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Set 6 Lingurite si Furculite Inox Craciun – 50 lei (în loc de 111 lei)
-2️⃣ Hanorac patura cu maneci fete Luna Fosforescenta Roz… – 94 lei (în loc de 214 lei)
-3️⃣ Jucarie pentru bebelusi – 46 lei (în loc de 131 lei)
+1️⃣ The Love Fortune Cookie: A Romantic Keepsake – 40 lei (în loc de 87 lei)
+2️⃣ Cada pliabila pentru picioare SPA – 67 lei (în loc de 168 lei)
+3️⃣ Taietor – 59 lei (în loc de 169 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -99,22 +93,22 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Fete, salvați asta 📌 8 cadouri pentru el sub 100 de lei (Partea 2)
+Pentru cine are deja tot 📌 8 cadouri sub 100 de lei care chiar se folosesc (Partea 3)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Figurine elfi de jucarie – 30 lei
-2. Senzor extern pentru statie meteo – 45 lei
-3. Umbrela in forma de sticla Bere – 46 lei
-4. Carti de joc – 47 lei
-5. Rucsac multifunctional Instyle negru – 49 lei
-6. Cana pentru soferi – 51 lei
-7. Aparat curatare cu ultrasunete – 57 lei
-8. Lampa de birou LED G-Shape RGB 5W – 57 lei
+1. Lampa solara LED – 36 lei
+2. Sapun in cutie metalica – 39 lei
+3. Jucarie pentru bebelusi – 46 lei
+4. Set 6 Lingurite si Furculite Inox Craciun – 50 lei
+5. Lampa – 50 lei
+6. Hub USB 6 in 1 Timebox – 52 lei
+7. Mouse gaming Wireless cu Jiggler Timebox – 66 lei
+8. Patura Luna Fosforescenta Roz Flanel 130 x 150 cm – 69 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 
-#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget
+#ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.

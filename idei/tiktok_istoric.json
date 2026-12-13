@@ -1,7 +1,7 @@
 {
  "parti": {
   "el100": 2,
-  "tot100": 2,
+  "tot100": 3,
   "ea100": 2,
   "mos50": 5,
   "el200": 1,
@@ -129,8 +129,16 @@
   "3gifts.ro|IN-56-0805102-684-ZA1 E": "2026-12-12",
   "3gifts.ro|GM-5903181048272 E": "2026-12-12",
   "Mindblower.ro|14942": "2026-12-12",
-  "glowmania.ro|27381": "2026-12-12"
+  "glowmania.ro|27381": "2026-12-12",
+  "glowmania.ro|25398": "2026-12-13",
+  "carturesti.ro|fiind potrivit pentru fata": "2026-12-13",
+  "carturesti.ro|1732229081": "2026-12-13",
+  "timebox.ro|56631953359232": "2026-12-13",
+  "carturesti.ro|1040115": "2026-12-13",
+  "timebox.ro|55855576777088": "2026-12-13",
+  "timebox.ro|55855644606848": "2026-12-13",
+  "Mindblower.ro|4486": "2026-12-13"
  },
- "ultima_zi": "2026-12-12",
- "ultima_tema": "el100"
+ "ultima_zi": "2026-12-13",
+ "ultima_tema": "tot100"
 }
