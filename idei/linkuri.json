@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-13",
+ "actualizat": "2026-12-14",
  "destinatii": {
   "https://l.profitshare.ro/l/17309362": "https://www.perfectbijoux.ro/cumpara/inel-tennis-luciana-7750291",
   "https://l.profitshare.ro/l/17309366": "https://www.perfectbijoux.ro/cumpara/cercei-cu-perle-mira-7750304",
@@ -213,34 +213,74 @@
    "motiv": "magazinul nu lasă verificarea automată (511)",
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcolier-purificator-aer-negru.html": {
-   "nume": "Colier Purificator Aer Negru",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=y6Ec0G4z8Xo4&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
+   "nume": "Desfacator de sticle - Ren | Kikkerland",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=KIw8lwdXWg0U&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
+   "nume": "Set 3 mini comprese cu gel pentru dureri - Prim ajutor | Fisura",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Finstrument-muzical-mini-kalimba-cu-8-note.html": {
+   "nume": "Instrument Muzical Mini Kalimba cu 8 Note",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/colier-purificator-aer-negru.html",
+   "dest": "https://mindblower.ro/instrument-muzical-mini-kalimba-cu-8-note.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
    "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fbratara-purificator-aer-clear-air-alba.html": {
-   "nume": "Bratara Purificator aer Clear Air Alba",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=DQbrdkdDTXwO&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Incarcator Retea Timebox, 3 Porturi, 30W, 1 x Type-C, 2 x USB, LED, Negru",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=qOjivxAVoszZ&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Set Constructie Floarea Soarelui Timebox, 821 Piese ABS, Ornament, Galben",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-tacamuri-si-farfurii-pentru-picnic-10-piese.html": {
+   "nume": "Set tacamuri si farfurii pentru picnic 10 piese",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/bratara-purificator-aer-clear-air-alba.html",
+   "dest": "https://mindblower.ro/set-tacamuri-si-farfurii-pentru-picnic-10-piese.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": null,
+   "pret": 79.5,
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=ailXCnvtjIV3&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
-   "nume": "Cada pliabila pentru picioare SPA, Pliabila si portabila, Bej",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=29369db71&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Set cadou personalizat cu Initiala si nume - Agenda +set de scris + cana",
    "unde": [
     "ideile de azi"
    ],
@@ -249,8 +289,8 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=WF4SP79m8s9A&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
-   "nume": "Taietor - Vaca | Fisura",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=E_5CLY1hU6YK&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Cadou pentru profesor de informatica - Agenda +Set scris + Cana",
    "unde": [
     "ideile de azi"
    ],
@@ -259,65 +299,25 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=nadvt7KQ7JAO&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
-   "nume": "The Love Fortune Cookie: A Romantic Keepsake | Samantha Parks",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=FoEbQ2Mbvms3&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
-   "nume": "Tastatura Mecanica Gaming Timebox, Red Switch, 75%, Lumini LED, 83 taste, Negru",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=_LGqc_xvjJDH&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Set Cadou   Pasiune pentru Fotbal  : Cana, Suport si Breloc Tematic",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=dh0_ct-PT7oz&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Set Cadou pentru Avocat - Agenda +Set scris + Cana",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fcentura-lombara-cu-incalzire-electrica-adler-ad-7437-100-w": {
-   "nume": "Centura lombara cu incalzire electrica Adler AD 7437, 100 W",
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fset-3-tigai-aluminiu-livoo-mep101-acoperire-ilag-diametru-20-24-si-28-cm": {
+   "nume": "Set 3 Tigai aluminiu Livoo MEP101, acoperire ILAG , diametru 20, 24 si 28 cm",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://hotpick.ro/centura-lombara-cu-incalzire-electrica-adler-ad-7437-100-w",
+   "dest": "https://hotpick.ro/set-3-tigai-aluminiu-livoo-mep101-acoperire-ilag-diametru-20-24-si-28-cm",
    "cod": 451,
    "stare": "eroare",
    "motiv": "eroare 451",
    "zile_eroare": 1
   },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fsandwich-maker-multifunctional-5-in-1-camry-cr-3042-1200-w": {
-   "nume": "Sandwich-maker multifunctional 5 in 1 Camry CR 3042, 1200 W",
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ffierbator-apa-ts-1355-1-8-l-gri": {
+   "nume": "Fierbator apa TS-1355, 1,8 L, Gri",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://hotpick.ro/sandwich-maker-multifunctional-5-in-1-camry-cr-3042-1200-w",
+   "dest": "https://hotpick.ro/fierbator-apa-ts-1355-1-8-l-gri",
    "cod": 451,
    "stare": "eroare",
    "motiv": "eroare 451",
@@ -719,9 +719,8 @@
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-pentru-barbati/cana-pentru-soferi.html",
    "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 73.0,
+   "stare": "stoc",
+   "motiv": "stoc epuizat",
    "zile_eroare": 0
   },
   "https://l.profitshare.ro/l/17317708": {
@@ -743,9 +742,10 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-de-craciun/termometru-galileo.html",
-   "cod": 429,
-   "stare": "blocat",
-   "motiv": "magazinul nu lasă verificarea automată (429)",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 87.0,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=0099d91f4&redirect_to=https%3A%2F%2Fwww.glowmania.ro%2Flampi-de-veghe-si-proiectoare%2F27497-proiector-galaxie-cu-led-timer-rotatie-360-grade-12-diapozitive-reglare-viteza-si-focalizare-usb-fsi18002.html": {
@@ -957,16 +957,16 @@
   }
  },
  "feed": {
-  "Mindblower.ro": 573,
+  "Mindblower.ro": 570,
   "Giftspot.ro": 383,
-  "carturesti.ro": 24203,
-  "3gifts.ro": 1498,
-  "timebox.ro": 1301,
-  "glowmania.ro": 3264,
+  "carturesti.ro": 24078,
+  "3gifts.ro": 1495,
+  "timebox.ro": 1279,
+  "glowmania.ro": 3253,
   "98.99": 1,
   "34×22×55cm": 1,
   "Watch24.ro": 25,
   "Hotpick.ro": 675,
-  "Startdecor.ro": 2922
+  "Startdecor.ro": 2926
  }
 }

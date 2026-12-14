@@ -1,97 +1,108 @@
 {
- "data": "2026-12-13",
+ "data": "2026-12-14",
  "tema": {
-  "cheie": "tot100",
-  "kicker": "Pentru cine are deja tot",
-  "titlu": "cadouri sub 100 de lei care chiar se folosesc",
+  "cheie": "ea100",
+  "kicker": "Băieți, salvați asta",
+  "titlu": "cadouri pentru ea sub 100 de lei",
+  "nu": [
+   "barbat",
+   "barba",
+   "pentru el",
+   "baieti",
+   "whisky",
+   "bere",
+   "tata",
+   "aftershave",
+   "brichet"
+  ],
   "pret": [
    30,
    100
   ],
-  "tag": "#ideidecadouri"
+  "tag": "#cadouripentruea"
  },
  "parte": 3,
  "produse": [
   {
-   "nume": "Lampa solara LED, decor gradina, autonomie 6-8h, IP44, 3000K, 25lm, 0.6W, 10 surse lumina",
-   "nume_scurt": "Lampa solara LED",
-   "pret": 36.0,
-   "pret_vechi": 36.0,
+   "nume": "Lumanare decorativa LED, lumina intermitenta efect flacara, baterii",
+   "nume_scurt": "Lumanare decorativa LED",
+   "pret": 33.0,
+   "pret_vechi": 33.0,
    "discount": 0,
-   "imagine": "https://www.glowmania.ro/182325-large_default/lampa-solara-led-decor-gradina-autonomie-6-8h-ip44-3000k-25lm-06w-10-surse-lumina.jpg",
+   "imagine": "https://www.glowmania.ro/78244-large_default/lumanare-decorativa-led-lumina-intermitenta-efect-flacara-baterii.jpg",
    "magazin": "glowmania.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=6q7wvwS0CmYm&aff_code=3dece1a07&campaign_unique=0099d91f4"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=693B7-tZKKc-&aff_code=3dece1a07&campaign_unique=0099d91f4"
   },
   {
-   "nume": "Sapun in cutie metalica, 100 g - Mucha 1 | La Savonnerie de Nyons",
-   "nume_scurt": "Sapun in cutie metalica",
-   "pret": 39.0,
-   "pret_vechi": 100.0,
-   "discount": 61,
-   "imagine": "https://product-images.dc5.ro/277035818-9069739.jpeg",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=ec5e735d3&aff_code=3dece1a07&campaign_unique=07b5f0fed"
-  },
-  {
-   "nume": "Jucarie pentru bebelusi - Pescuit | Kikkerland",
-   "nume_scurt": "Jucarie pentru bebelusi",
-   "pret": 45.85,
-   "pret_vechi": 131.0,
-   "discount": 65,
-   "imagine": "https://product-images.dc5.ro/1732229081-1.jpeg",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=0ac37c637&aff_code=3dece1a07&campaign_unique=07b5f0fed"
-  },
-  {
-   "nume": "Set 6 Lingurite si Furculite Inox Craciun, Modele Festive cu Ren, Brad",
-   "nume_scurt": "Set 6 Lingurite si Furculite Inox Craciun",
-   "pret": 49.99,
-   "pret_vechi": 109.99,
-   "discount": 55,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-6-lingurite-si-furculite-inox-GS-697-1.png?v=1793194483",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=sHeNjgmybKSr&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
-  },
-  {
-   "nume": "Lampa - Delft Blue | Dutch Design",
-   "nume_scurt": "Lampa",
-   "pret": 50.4,
-   "pret_vechi": 126.0,
-   "discount": 60,
-   "imagine": "https://product-images.dc5.ro/1040115-1.jpeg",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=e79e9c542&aff_code=3dece1a07&campaign_unique=07b5f0fed"
-  },
-  {
-   "nume": "Hub USB 6 in 1 Timebox, 2 x Type-C, 1 x Ethernet, 1 x USB 3, 1 x USB 2, Argintiu",
-   "nume_scurt": "Hub USB 6 in 1 Timebox",
-   "pret": 51.99,
-   "pret_vechi": 139.99,
-   "discount": 63,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/1720077787-GS-028-SVR4-poza-1.jpg?v=1759833242",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=3Fug4Rn7YlAB&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
-  },
-  {
-   "nume": "Mouse gaming Wireless cu Jiggler Timebox, 1600DPI, USB Reciver, RGB Led, Negru",
-   "nume_scurt": "Mouse gaming Wireless cu Jiggler Timebox",
-   "pret": 65.99,
-   "pret_vechi": 144.99,
+   "nume": "The Love Fortune Cookie: A Romantic Keepsake | Samantha Parks",
+   "nume_scurt": "The Love Fortune Cookie: A Romantic Keepsake",
+   "pret": 40.5,
+   "pret_vechi": 88.0,
    "discount": 54,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/36-1785765056849-0gjt9u__1.jpg?v=1786010506",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=TSj2nuspVFry&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+   "imagine": "https://product-images.dc5.ro/5105-0.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=mzLqz57614Im&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Patura Luna Fosforescenta Roz Flanel  130 x 150 cm",
-   "nume_scurt": "Patura Luna Fosforescenta Roz Flanel 130 x 150 cm",
-   "pret": 68.99,
-   "pret_vechi": 179.0,
-   "discount": 61,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/patura-luna-fosforescenta-roz-flanel-130-x-150-cm-165407.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpatura-luna-fosforescenta-roz-flanel-130-x-150-cm.html"
+   "nume": "Lampa solara gradina, 3 trandafiri, inaltime 80 cm, 3 LED-uri multicolore, senzor crepuscular",
+   "nume_scurt": "Lampa solara gradina",
+   "pret": 42.0,
+   "pret_vechi": 42.0,
+   "discount": 0,
+   "imagine": "https://www.glowmania.ro/211314-large_default/lampa-solara-gradina-3-trandafiri-inaltime-80-cm-3-led-uri-multicolore-senzor-crepuscular.jpg",
+   "magazin": "glowmania.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=G2S0VDuMULYT&aff_code=3dece1a07&campaign_unique=0099d91f4"
+  },
+  {
+   "nume": "Lampa solara LED, 6 flori decorative, 3000K, 30lm, 600 mAh 1.2V, senzor crepuscular",
+   "nume_scurt": "Lampa solara LED",
+   "pret": 43.0,
+   "pret_vechi": 43.0,
+   "discount": 0,
+   "imagine": "https://www.glowmania.ro/211090-large_default/lampa-solara-led-6-flori-decorative-3000k-30lm-600-mah-12v-senzor-crepuscular.jpg",
+   "magazin": "glowmania.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=_DoTxZPdq1hJ&aff_code=3dece1a07&campaign_unique=0099d91f4"
+  },
+  {
+   "nume": "Cana personalizata pentru ea - Hot",
+   "nume_scurt": "Cana personalizata pentru ea",
+   "pret": 46.0,
+   "pret_vechi": 46.0,
+   "discount": 0,
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cana-personalizata-pentru-ea-1922-6532.jpg",
+   "magazin": "3gifts.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=acb66dca2&aff_code=3dece1a07&campaign_unique=d7287555a"
+  },
+  {
+   "nume": "Cana personalizata - Cea mai buna mama",
+   "nume_scurt": "Cana personalizata",
+   "pret": 46.0,
+   "pret_vechi": 46.0,
+   "discount": 0,
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cana-personalizata-best-teacher-copie-2245-8335.jpg",
+   "magazin": "3gifts.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=de203d784&aff_code=3dece1a07&campaign_unique=d7287555a"
+  },
+  {
+   "nume": "Set puzzle - Dinosaurs | North Parade Publishing",
+   "nume_scurt": "Set puzzle",
+   "pret": 49.95,
+   "pret_vechi": 99.9,
+   "discount": 50,
+   "imagine": "https://product-images.dc5.ro/3064088549-1.png",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=5Rsfv9r41QAo&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "Lumanare parfumata - Sonora Wildflowers & Birch, 283g (Purple Concrete) | Paddywax",
+   "nume_scurt": "Lumanare parfumata",
+   "pret": 57.75,
+   "pret_vechi": 165.0,
+   "discount": 65,
+   "imagine": "https://product-images.dc5.ro/1691650471-1.png",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=_1hb2yzcehqI&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   }
  ],
- "text": "Pentru cine are deja tot 📌 8 cadouri sub 100 de lei care chiar se folosesc (Partea 3)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Lampa solara LED – 36 lei\n2. Sapun in cutie metalica – 39 lei\n3. Jucarie pentru bebelusi – 46 lei\n4. Set 6 Lingurite si Furculite Inox Craciun – 50 lei\n5. Lampa – 50 lei\n6. Hub USB 6 in 1 Timebox – 52 lei\n7. Mouse gaming Wireless cu Jiggler Timebox – 66 lei\n8. Patura Luna Fosforescenta Roz Flanel 130 x 150 cm – 69 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Băieți, salvați asta 📌 8 cadouri pentru ea sub 100 de lei (Partea 3)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Lumanare decorativa LED – 33 lei\n2. The Love Fortune Cookie: A Romantic Keepsake – 40 lei\n3. Lampa solara gradina – 42 lei\n4. Lampa solara LED – 43 lei\n5. Cana personalizata pentru ea – 46 lei\n6. Cana personalizata – 46 lei\n7. Set puzzle – 50 lei\n8. Lumanare parfumata – 58 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget"
 }
