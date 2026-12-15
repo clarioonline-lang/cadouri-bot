@@ -1,8 +1,15 @@
-# Postare Facebook – 2026-12-14
+# Postare Facebook – 2026-12-15
 
-## ⚠️ Linkuri de verificat (1)
+## ⚠️ Linkuri de verificat (8)
 
-- Cana pentru soferi – stoc epuizat (în: listele Systeme)
+- Set golf pentru toaleta – stoc epuizat (în: listele Systeme)
+- Set cadou pentru meșter handyman hero – stoc epuizat (în: listele Systeme)
+- Feed: carturesti.ro: 24078 → 0 produse
+- Feed: 3gifts.ro: 1495 → 0 produse
+- Feed: timebox.ro: 1279 → 0 produse
+- Feed: glowmania.ro: 3253 → 0 produse
+- Feed: 98.99: 1 → 0 produse
+- Feed: 34×22×55cm: 1 → 0 produse
 
 Detalii: idei/linkuri.md
 
@@ -11,20 +18,20 @@ Detalii: idei/linkuri.md
 
 ## Produsul ales
 
-**Desfacator de sticle - Ren | Kikkerland** · 46 lei · -65% · carturesti.ro
+**Ceas dama Quartz, Geneva Crystal RoseGold** · 69 lei · -43% · Watch24.ro
 
-![poza](https://product-images.dc5.ro/1509429097-0.jpeg)
+![poza](https://www.watch24.ro/images/products/img1/2290/full/ceas-dama-geneva-crystal-aramiu-4520.jpeg)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-🎄 Mai sunt 11 zile până la Crăciun!
+🎄 Mai sunt 10 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Desfacator de sticle - Ren | Kikkerland
-💸 46 lei în loc de ~131 lei (-65%)
+🎁 Ceas dama Quartz, Geneva Crystal RoseGold
+💸 69 lei în loc de ~121 lei (-43%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -37,16 +44,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Desfacator de sticle - Ren | Kikkerland – 46 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=y6Ec0G4z8Xo4&aff_code=3dece1a07&campaign_unique=07b5f0fed
+• Ceas dama Quartz, Geneva Crystal RoseGold – 69 lei: https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2290-ceas-dama-quartz-geneva-crystal-rosegold%2F
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Set Constructie Floarea Soarelui Timebox, 821 Piese ABS, Ornament, Galben** · 78 lei · -54%
+**Set cadou Caligrafie Vintage cu Jurnal si Pana Verde** · 107 lei · -40%
 
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=qOjivxAVoszZ&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-caligrafie-vintage-cu-jurnal-si-pana-verde.html
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -60,11 +67,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-🎄 Mai sunt 11 zile până la Crăciun!
+🎄 Mai sunt 10 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Desfacator de sticle - Ren | Kikkerland
-💸 46 lei în loc de ~131 lei (-65%)
+🎁 Ceas dama Quartz, Geneva Crystal RoseGold
+💸 69 lei în loc de ~121 lei (-43%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -80,12 +87,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Pentru cine zice că „nu vrea nimic” de Crăciun 🎄
+Trimite-i asta iubitului 👀💝 (sau ia-ți singură unul)
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Set 3 mini comprese cu gel pentru dureri – 44 lei (în loc de 88 lei)
-2️⃣ Set Constructie Floarea Soarelui Timebox – 78 lei (în loc de 170 lei)
-3️⃣ Desfacator de sticle – 46 lei (în loc de 131 lei)
+1️⃣ Lantisor cu pandantiv care proiecteaza cuvantul ”Te… – 50 lei
+2️⃣ Suport decorativ lumanari Mama si fiica – 69 lei (în loc de 108 lei)
+3️⃣ Ceas dama Quartz – 69 lei (în loc de 121 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -101,22 +108,22 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Băieți, salvați asta 📌 8 cadouri pentru ea sub 100 de lei (Partea 3)
+Fete, salvați asta 📌 8 cadouri pentru el sub 200 de lei (Partea 2)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Lumanare decorativa LED – 33 lei
-2. The Love Fortune Cookie: A Romantic Keepsake – 40 lei
-3. Lampa solara gradina – 42 lei
-4. Lampa solara LED – 43 lei
-5. Cana personalizata pentru ea – 46 lei
-6. Cana personalizata – 46 lei
-7. Set puzzle – 50 lei
-8. Lumanare parfumata – 58 lei
+1. Termos Tata Superhero – 64 lei
+2. Bricheta Gamer Retro cu incarcare USB – 73 lei
+3. Suporturi de Pahare – 74 lei
+4. Ceas barbatesc Quartz XINEW – 99 lei
+5. Kit de Îngrijire a Bărbii – 125 lei
+6. Set Cadou Condimente pentru Grătar Do Your Barbecue – 129 lei
+7. Gratar raclette Livoo – 135 lei
+8. Ceas barbatesc NaviForce – 149 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 
-#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget
+#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.

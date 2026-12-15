@@ -1,22 +1,22 @@
-# Idei de cadouri - 2026-12-14
-10 produse alese din 34686 (pret 30-200 lei).
+# Idei de cadouri - 2026-12-15
+10 produse alese din 4568 (pret 30-200 lei).
 
 ---
 
-## 1. Desfacator de sticle - Ren | Kikkerland
-**46 lei** · **-65%** · carturesti.ro  · Home & Deco
+## 1. Set cadou Caligrafie Vintage cu Jurnal si Pana Verde
+**107 lei** · **-40%** · Mindblower.ro · cadouri secret santa
 
-![poza](https://product-images.dc5.ro/1509429097-0.jpeg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-cadou-caligrafie-vintage-cu-jurnal-si-pana-verde-591316.png)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=y6Ec0G4z8Xo4&aff_code=3dece1a07&campaign_unique=07b5f0fed
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-caligrafie-vintage-cu-jurnal-si-pana-verde.html
 
 **Caption propus:**
 
 ```
 Idee de cadou care chiar se folosește 👇
 
-Desfacator de sticle - Ren | Kikkerland
-Acum la 46 lei (redus cu 65% de la 131 lei).
+Set cadou Caligrafie Vintage cu Jurnal si Pana Verde
+Acum la 107 lei (redus cu 40% de la 178 lei).
 
 Link în bio 🔗
 
@@ -25,20 +25,42 @@ Link în bio 🔗
 
 ---
 
-## 2. Set 3 mini comprese cu gel pentru dureri - Prim ajutor | Fisura
-**44 lei** · **-50%** · carturesti.ro  · Fashion
+## 2. Suport decorativ lumanari Mama si fiica
+**69 lei** · **-36%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://product-images.dc5.ro/4396732382-1.jpeg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/suport-decorativ-lumanari-mama-si-fiica-953863.png)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=KIw8lwdXWg0U&aff_code=3dece1a07&campaign_unique=07b5f0fed
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsuport-decorativ-lumanari-mama-si-fiica.html
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Suport decorativ lumanari Mama si fiica
+Acum la 69 lei (redus cu 36% de la 108 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 3. Infuzor de Ceai din Silicon – Focă
+**64 lei** · Giftspot.ro · Alte Cadouri Mici
+
+![poza](https://www.giftspot.ro/wp-content/uploads/2025/02/infuzor-de-ceai-din-silicon-foca.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Finfuzor-de-ceai-din-silicon-foca%2F
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Set 3 mini comprese cu gel pentru dureri - Prim ajutor | Fisura
-Acum la 44 lei (redus cu 50% de la 88 lei).
+Infuzor de Ceai din Silicon – Focă
+Costă 64 lei.
 
 Link în bio 🔗
 
@@ -47,64 +69,20 @@ Link în bio 🔗
 
 ---
 
-## 3. Instrument Muzical Mini Kalimba cu 8 Note
-**44 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
+## 4. Lantisor cu pandantiv care proiecteaza cuvantul ”Te Iubesc” in 100 de limbi + Cutie Cadou
+**50 lei** · Watch24.ro · BIJUTERII
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/instrument-muzical-mini-kalimba-cu-8-note-878041.png)
+![poza](https://www.watch24.ro/images/products/img1/7381/full/generic-lantisor-cu-pandantiv-care-proiecteaza-cuvantul-te-iubesc-in-100-de-limbi-v2-73477.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Finstrument-muzical-mini-kalimba-cu-8-note.html
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Instrument Muzical Mini Kalimba cu 8 Note
-Acum la 44 lei (redus cu 50% de la 88 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 4. Incarcator Retea Timebox, 3 Porturi, 30W, 1 x Type-C, 2 x USB, LED, Negru
-**47 lei** · **-48%** · timebox.ro · Electronics > Electronics Accessories > Power > Power Adapters & Chargers
-
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/incarcator-retea-3-porturi-negru-adc-GS-086-NE-1.jpg?v=1784731776)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=DQbrdkdDTXwO&aff_code=3dece1a07&campaign_unique=58a5c4d0e
-
-**Caption propus:**
-
-```
-Nu știi ce să-i iei? 🎁
-
-Incarcator Retea Timebox, 3 Porturi, 30W, 1 x Type-C, 2 x USB, LED, Negru
-Acum la 47 lei (redus cu 48% de la 90 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 5. Set Constructie Floarea Soarelui Timebox, 821 Piese ABS, Ornament, Galben
-**78 lei** · **-54%** · timebox.ro · Toys & Games > Toys > Building Toys > Construction Set Toys
-
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/lego-floare-cadou-copii.jpg?v=1787067852)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=qOjivxAVoszZ&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 Link afiliat: https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fbijuterii%2Fgeneric%2F7381-lantisor-cu-pandantiv-care-proiecteaza-cuvantul-te-iubesc-in-100-de-limbi-plus-cutie-cadou%2F
 
 **Caption propus:**
 
 ```
 Idee de cadou care chiar se folosește 👇
 
-Set Constructie Floarea Soarelui Timebox, 821 Piese ABS, Ornament, Galben
-Acum la 78 lei (redus cu 54% de la 170 lei).
+Lantisor cu pandantiv care proiecteaza cuvantul ”Te Iubesc” in 100 de limbi + Cutie Cadou
+Costă 50 lei.
 
 Link în bio 🔗
 
@@ -113,20 +91,20 @@ Link în bio 🔗
 
 ---
 
-## 6. Set tacamuri si farfurii pentru picnic 10 piese
-**80 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
+## 5. Set 3 Cratite MEN125RC, diametru 16, 18 si 20 cm
+**180 lei** · **-18%** · Hotpick.ro · Oale pentru gatit
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-tacamuri-si-farfurii-pentru-picnic-10-piese-698990.png)
+![poza](https://hotpick.ro/image/catalog/gomag/Set-3-Cratite-MEN125RC-diametru-16-18-si-20-cm.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-tacamuri-si-farfurii-pentru-picnic-10-piese.html
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fset-3-cratite-men125rc-diametru-16-18-si-20-cm
 
 **Caption propus:**
 
 ```
 Idee de cadou care chiar se folosește 👇
 
-Set tacamuri si farfurii pentru picnic 10 piese
-Acum la 80 lei (redus cu 50% de la 159 lei).
+Set 3 Cratite MEN125RC, diametru 16, 18 si 20 cm
+Acum la 180 lei (redus cu 18% de la 220 lei).
 
 Link în bio 🔗
 
@@ -135,86 +113,108 @@ Link în bio 🔗
 
 ---
 
-## 7. Set cadou personalizat cu Initiala si nume - Agenda +set de scris + cana
-**180 lei** · 3gifts.ro  · Cadouri personalizate
+## 6. Gratar raclette Livoo DOC218, 2 persoane
+**135 lei** · **-21%** · Hotpick.ro · Fondue si raclette
 
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-cadou-personalizat-cu-initiala-si-nume-agenda-set-de-scris-cana-596824.png)
+![poza](https://hotpick.ro/image/catalog/gomag/Gratar-raclette-Livoo-DOC218-2-persoane.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=29369db71&aff_code=3dece1a07&campaign_unique=d7287555a
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Set cadou personalizat cu Initiala si nume - Agenda +set de scris + cana
-Costă 180 lei.
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 8. Cadou pentru profesor de informatica - Agenda +Set scris + Cana
-**180 lei** · 3gifts.ro  · Cadouri personalizate
-
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cadou-pentru-doctor-agenda-set-scris-cana-copie-824395.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=E_5CLY1hU6YK&aff_code=3dece1a07&campaign_unique=d7287555a
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Cadou pentru profesor de informatica - Agenda +Set scris + Cana
-Costă 180 lei.
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 9. Set 3 Tigai aluminiu Livoo MEP101, acoperire ILAG , diametru 20, 24 si 28 cm
-**170 lei** · **-15%** · Hotpick.ro · Tigai si Tigai electrice
-
-![poza](https://hotpick.ro/image/catalog/Delta/Set-3-Tigai-aluminiu-Livoo-MEP101-acoperire-ILAG-diametru-20-24-si-28-cm.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fset-3-tigai-aluminiu-livoo-mep101-acoperire-ilag-diametru-20-24-si-28-cm
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Set 3 Tigai aluminiu Livoo MEP101, acoperire ILAG , diametru 20, 24 si 28 cm
-Acum la 170 lei (redus cu 15% de la 200 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 10. Fierbator apa TS-1355, 1,8 L, Gri
-**60 lei** · **-25%** · Hotpick.ro · Fierbatoare
-
-![poza](https://hotpick.ro/image/catalog/Tiross/ts1805%20(1).jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ffierbator-apa-ts-1355-1-8-l-gri
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fgratar-raclette-livoo-doc218-2-persoane
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Fierbator apa TS-1355, 1,8 L, Gri
-Acum la 60 lei (redus cu 25% de la 80 lei).
+Gratar raclette Livoo DOC218, 2 persoane
+Acum la 135 lei (redus cu 21% de la 170 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 7. Glitter Mini Lampi decorative
+**88 lei** · Startdecor.ro · Iluminat interior
+
+![poza](http://startdecor.ro/img/p/2/0/3/8/6/20386.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/5uH/hU0/?redirect=https%3A%2F%2Fstartdecor.ro%2F165%2F7682-glitter-mini-lampi-decorative-5948134721864.html
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Glitter Mini Lampi decorative
+Costă 88 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 8. Set Cadou Condimente pentru Grătar Do Your Barbecue
+**129 lei** · Giftspot.ro · Kituri de Bere Artizanală
+
+![poza](https://www.giftspot.ro/wp-content/uploads/2026/09/set-cadou-condimente-pentru-gr-tar-do-your-barbecue.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fset-cadou-condimente-pentru-gratar-do-your-barbecue%2F
+
+**Caption propus:**
+
+```
+Pentru cine are deja tot 😄
+
+Set Cadou Condimente pentru Grătar Do Your Barbecue
+Costă 129 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 9. Action Lampadare
+**145 lei** · Startdecor.ro · Lampadare
+
+![poza](http://startdecor.ro/img/p/2/1/9/2/5/21925.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/5uH/hU0/?redirect=https%3A%2F%2Fstartdecor.ro%2F120%2F8108-action-lampadare-5947704832535.html
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Action Lampadare
+Costă 145 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 10. Ceas dama Quartz, Geneva Crystal RoseGold
+**69 lei** · **-43%** · Watch24.ro · CEASURI DAMA
+
+![poza](https://www.watch24.ro/images/products/img1/2290/full/ceas-dama-geneva-crystal-aramiu-4520.jpeg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2290-ceas-dama-quartz-geneva-crystal-rosegold%2F
+
+**Caption propus:**
+
+```
+Cadou sub radar, efect garantat ✨
+
+Ceas dama Quartz, Geneva Crystal RoseGold
+Acum la 69 lei (redus cu 43% de la 120 lei).
 
 Link în bio 🔗
 
