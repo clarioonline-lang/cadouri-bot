@@ -39,7 +39,8 @@ SITE = "https://cadouripebuget.online"
 VISINIU_BUTON = (122, 36, 27)
 
 # formatul pe zile (0 = luni ... 6 = duminica)
-FORMAT = {0: "lista", 1: "ea", 2: "el", 3: "ghiceste", 4: "lista", 5: "lista", 6: "lista"}
+# 15 dec.: „ghiceste” (un singur produs, pret-contrast) si sambata
+FORMAT = {0: "lista", 1: "ea", 2: "el", 3: "ghiceste", 4: "lista", 5: "ghiceste", 6: "lista"}
 
 # LISTA: (banner rand 1, banner rand 2, inceputul textului postarii) - se rotesc
 INDEMNURI = [
