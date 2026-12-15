@@ -271,8 +271,15 @@ def fundal(seed):
     return Image.alpha_composite(img.convert("RGBA"), strat)
 
 
-def centrat(d, text, f, y, fill):
-    d.text((W / 2, y), text, font=f, fill=fill, anchor="mt")
+def centrat(d, text, f, y, fill, cx=W / 2):
+    d.text((cx, y), text, font=f, fill=fill, anchor="mt")
+
+
+# Zona sigura TikTok (Photo Mode), masurata pe telefon pe 15 dec.: bara de cautare acopera
+# sus pana la ~y=390, descrierea si numele contului acopera de la ~y=1480 in jos, iar butoanele
+# (inima, comentarii, salvare) acopera dreapta (x > ~920) de la ~y=950. Tot ce conteaza sta in
+# y 420..1460 si e centrat pe x=470, cu latimea maxima 780.
+SUS, JOS, CX, LAT = 420, 1460, 470, 780
 
 
 def rupe(text, f, latime, maxim):
@@ -314,105 +321,83 @@ def separator(d, y, lat=300):
     d.polygon([(W / 2, y - 8), (W / 2 + 8, y), (W / 2, y + 8), (W / 2 - 8, y)], fill=AURIU_DESCHIS)
 
 
-def eticheta_sus(d, tema, i, total):
-    t = f"{fara_emoji(tema['kicker']).upper()}  ·  {i}/{total}"
-    centrat(d, t, sans(32, 600), 165, AURIU)
-
-
 def slide_coperta(data, poze):
     tema, parte = data["tema"], data["parte"]
     img = fundal(1)
     d = ImageDraw.Draw(img)
-    centrat(d, f"PARTEA {parte}", sans(40, 700), 300, AURIU)
-    y = 400
-    for r in rupe(fara_emoji(tema["kicker"]), serif(120, 700), 960, 2):
-        centrat(d, r, serif(120, 700), y, CREM)
-        y += 142
-    separator(d, y + 40, 360)
-    y += 110
+    y = SUS
+    centrat(d, f"PARTEA {parte}", sans(38, 700), y, AURIU, CX)
+    y += 70
+    for r in rupe(fara_emoji(tema["kicker"]), serif(104, 700), LAT, 2):
+        centrat(d, r, serif(104, 700), y, CREM, CX)
+        y += 124
+    y += 20
     titlu = f"{len(data['produse'])} {tema['titlu']}"
-    for r in rupe(titlu, serif(80, 600), 940, 3):
-        centrat(d, r, serif(80, 600), y, AURIU_DESCHIS)
-        y += 100
+    for r in rupe(titlu, serif(70, 600), LAT, 3):
+        centrat(d, r, serif(70, 600), y, AURIU_DESCHIS, CX)
+        y += 88
     # 4 poze mici, rotunde, pe un rand (miniatura arata produse reale)
-    y += 60
-    r = 105
-    xs = [W / 2 - 3 * (r + 12) - 6, W / 2 - (r + 12) + 2, W / 2 + (r + 12) - 2, W / 2 + 3 * (r + 12) + 6]
+    y += 40
+    r = 92
+    xs = [CX - 3 * (r + 8), CX - (r + 8), CX + (r + 8), CX + 3 * (r + 8)]
     for cx, poza in zip(xs, [p for p in poze if p][:4]):
         mic = ImageOps.fit(poza, (2 * r, 2 * r))
         m = Image.new("L", (2 * r, 2 * r), 0)
         ImageDraw.Draw(m).ellipse([0, 0, 2 * r, 2 * r], fill=255)
         img.paste(mic, (int(cx - r), int(y)), m)
         ImageDraw.Draw(img).ellipse([cx - r, y, cx + r, y + 2 * r], outline=AURIU, width=4)
-    d = ImageDraw.Draw(img)
-    centrat(d, "prețuri verificate azi  ·  link în bio", sans(36, 500), y + 2 * r + 50, GRI)
     return img
 
 
 def slide_produs(data, p, poza, i, total):
+    """Un singur lucru pe ecran: poza mare, numele, pretul. Totul in zona sigura (vezi SUS/JOS/CX)."""
     img = fundal(10 + i)
     d = ImageDraw.Draw(img)
-    eticheta_sus(d, data["tema"], i + 1, total)
-    # cardul cu poza
-    cx0, cy0, cw, ch = 70, 240, 940, 940
+    cw = ch = 660
+    cx0, cy0 = int(CX - cw / 2), SUS
     card = Image.new("RGB", (cw, ch), (250, 246, 240))
     if poza:
-        poza = ImageOps.contain(poza, (cw - 60, ch - 60))
+        poza = ImageOps.contain(poza, (cw - 50, ch - 50))
         card.paste(poza, ((cw - poza.width) // 2, (ch - poza.height) // 2))
     m = Image.new("L", (cw, ch), 0)
-    ImageDraw.Draw(m).rounded_rectangle([0, 0, cw, ch], 44, fill=255)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, cw, ch], 40, fill=255)
     img.paste(card, (cx0, cy0), m)
     d = ImageDraw.Draw(img)
-    d.rounded_rectangle([cx0 - 4, cy0 - 4, cx0 + cw + 4, cy0 + ch + 4], 48, outline=AURIU, width=4)
-    # numarul
-    nx, ny, r = cx0 + 20, cy0 + 20, 56
+    d.rounded_rectangle([cx0 - 4, cy0 - 4, cx0 + cw + 4, cy0 + ch + 4], 44, outline=AURIU, width=4)
+    # numarul, in coltul cardului
+    nx, ny, r = cx0 + 18, cy0 + 18, 44
     d.ellipse([nx, ny, nx + 2 * r, ny + 2 * r], fill=VISINIU_BUTON, outline=AURIU, width=3)
-    d.text((nx + r, ny + r), str(i), font=serif(64, 700), fill=CREM, anchor="mm")
-    # reducerea
-    if p["discount"] >= 10:
-        t = f"-{p['discount']}%"
-        f = sans(40, 700)
-        lw = f.getlength(t) + 44
-        d.rounded_rectangle([cx0 + cw - lw - 24, cy0 + 28, cx0 + cw - 24, cy0 + 96], 34, fill=VISINIU_BUTON)
-        d.text((cx0 + cw - 24 - lw / 2, cy0 + 62), t, font=f, fill=CREM, anchor="mm")
-    # nume + pret
-    y = cy0 + ch + 60
-    for r_ in rupe(fara_emoji(p["nume_scurt"]), serif(64, 600), 940, 2):
-        centrat(d, r_, serif(64, 600), y, CREM)
-        y += 80
-    y += 18
-    centrat(d, f"{p['pret']:.0f} lei", serif(140, 700), y, AURIU_DESCHIS)
-    y += 175
-    if p["discount"] >= 10:
-        t = f"în loc de {p['pret_vechi']:.0f} lei"
-        f = sans(36, 500)
-        centrat(d, t, f, y, GRI)
-        y += 56
-    mag = re.sub(r"\.ro$", ".ro", p["magazin"]) if p["magazin"] else ""
-    if mag:
-        centrat(d, f"de pe {mag}", sans(32, 500), y, GRI)
+    d.text((nx + r, ny + r), str(i), font=serif(52, 700), fill=CREM, anchor="mm")
+    # nume + pret (+ pretul vechi pe acelasi rand, mic)
+    y = cy0 + ch + 34
+    for r_ in rupe(fara_emoji(p["nume_scurt"]), serif(54, 600), LAT, 2):
+        centrat(d, r_, serif(54, 600), y, CREM, CX)
+        y += 66
+    y += 10
+    centrat(d, f"{p['pret']:.0f} lei", serif(118, 700), y, AURIU_DESCHIS, CX)
+    y += 150
+    if p["discount"] >= 10 and y + 40 <= JOS:
+        centrat(d, f"în loc de {p['pret_vechi']:.0f} lei  ·  -{p['discount']}%", sans(36, 600), y, GRI, CX)
     return img
 
 
 def slide_final(data):
     img = fundal(99)
     d = ImageDraw.Draw(img)
-    y = 520
+    y = SUS + 20
     for r in ["Salvează", "ca să nu le pierzi"]:
-        centrat(d, r, serif(96, 700), y, CREM)
-        y += 120
-    separator(d, y + 40)
-    y += 110
-    centrat(d, "Toate linkurile, cu prețul de azi:", sans(40, 500), y, CREM)
-    y += 90
-    bw = 520
-    d.rounded_rectangle([W / 2 - bw / 2, y, W / 2 + bw / 2, y + 110], 55, fill=VISINIU_BUTON, outline=AURIU, width=3)
-    d.text((W / 2, y + 55), "Link în bio", font=sans(50, 700), fill=CREM, anchor="mm")
-    y += 200
-    centrat(d, "Trimite-i asta cuiva care n-a luat", sans(38, 500), y, AURIU_DESCHIS)
-    centrat(d, "încă niciun cadou", sans(38, 500), y + 54, AURIU_DESCHIS)
-    centrat(d, "@cadouripebuget.online", sans(34, 600), y + 170, GRI)
-    centrat(d, "#publicitate · conține linkuri de afiliere", sans(28, 500), y + 222, GRI)
+        centrat(d, r, serif(92, 700), y, CREM, CX)
+        y += 112
+    y += 50
+    centrat(d, "Toate linkurile, cu prețul de azi:", sans(40, 500), y, CREM, CX)
+    y += 80
+    bw = 500
+    d.rounded_rectangle([CX - bw / 2, y, CX + bw / 2, y + 110], 55, fill=VISINIU_BUTON, outline=AURIU, width=3)
+    d.text((CX, y + 55), "Link în bio", font=sans(50, 700), fill=CREM, anchor="mm")
+    y += 170
+    centrat(d, "Trimite-i asta cuiva care n-a luat", sans(38, 500), y, AURIU_DESCHIS, CX)
+    centrat(d, "încă niciun cadou", sans(38, 500), y + 54, AURIU_DESCHIS, CX)
+    centrat(d, "#publicitate · conține linkuri de afiliere", sans(28, 500), y + 130, GRI, CX)
     return img
 
 
