@@ -55,7 +55,9 @@ def main(forteaza_format=None):
     fmt = forteaza_format or reel.FORMAT[azi.weekday()]
     # din 12 dec.: în fiecare zi alt destinatar, cu titlu cu umor (persoane.py); „lista” rămâne rezerva
     pers, potrivite = None, []
-    if not forteaza_format:
+    # 15 dec.: formatul „persoana” (12–14 dec.) a dus Reel-urile IG la 4–22 vizualizări (față de 61–103 cu lista/ghicește) -> oprit
+    PERSOANA_IN_REEL = False
+    if not forteaza_format and PERSOANA_IN_REEL:
         pers = persoane.persoana_zilei(azi)
         potrivite = [p for p in produse if p.get("poza") and persoane.potriveste(p, pers)]
         fmt = "persoana" if len(potrivite) >= 3 else "lista"
