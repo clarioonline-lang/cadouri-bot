@@ -1,11 +1,15 @@
 name: Idei de cadouri zilnic
 
 on:
-  schedule:
-    # Rularea principala o porneste cron-job.org la 05:05 (ora Romaniei), prin "workflow_dispatch".
-    # Asta e doar rezerva (06:40 iarna): daca azi s-a rulat deja, nu face nimic.
-    - cron: "40 4 * * *"
+  # Rularea zilnica o porneste cron-job.org la 05:05 (ora Romaniei), prin "workflow_dispatch".
+  # Rularea de rezerva "schedule" a fost scoasa (16 dec. 2026): GitHub o intarzia 15-20 ore,
+  # iar pe 16 dec. a trecut de miezul noptii si a produs o a doua rulare in aceeasi zi.
   workflow_dispatch:        # buton "Run workflow" + cron-job.org
+    inputs:
+      forteaza:
+        description: "Refa ziua chiar daca s-a postat deja azi"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,8 +29,8 @@ jobs:
         name: A rulat deja azi?
         run: |
           azi=$(date -u +%F)
-          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "^$azi|" idei/postat.txt 2>/dev/null; then
-            echo "Azi s-a postat deja. Rularea de rezerva nu mai face nimic."
+          if [ "${{ inputs.forteaza }}" != "true" ] && grep -q "^$azi|" idei/postat.txt 2>/dev/null; then
+            echo "Azi s-a postat deja. Nu refac ziua (bifeaza 'forteaza' ca s-o refaci)."
             echo "ruleaza=false" >> "$GITHUB_OUTPUT"
           else
             echo "ruleaza=true" >> "$GITHUB_OUTPUT"
