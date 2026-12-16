@@ -13,85 +13,85 @@
  "parte": 2,
  "produse": [
   {
-   "nume": "Perie de Par Rotativa Timebox, Curatare Retractabila, Dinti Elastici, Violet",
-   "nume_scurt": "Perie de Par Rotativa Timebox",
-   "pret": 21.99,
-   "pret_vechi": 109.99,
-   "discount": 80,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/perie-par-femei-rotativa.jpg?v=1784904307",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=rJzE_UPJjrda&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
-  },
-  {
-   "nume": "Dispenser Detergent cu Perie si Suport de Scurgere, Dozare Automata, Gri",
-   "nume_scurt": "Dispenser Detergent cu Perie si Suport de Scurgere",
-   "pret": 21.99,
-   "pret_vechi": 89.9,
-   "discount": 76,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/dispenser-detergent-cu-perie-si-suport-GS-676-GRI-1.jpg?v=1792574289",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=zz-Yimk8UUZD&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
-  },
-  {
-   "nume": "Jucarie - Shrinkles - Cute Kitten | Keycraft",
-   "nume_scurt": "Jucarie",
-   "pret": 23.6,
-   "pret_vechi": 59.0,
-   "discount": 60,
-   "imagine": "https://product-images.dc5.ro/153711648-0.png",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=6448db2c0&aff_code=3dece1a07&campaign_unique=07b5f0fed"
-  },
-  {
-   "nume": "Lampa solara decorativa LED, autonomie 6-8h, IP44, 3000K, 20lm, 0.36W, senzor crepuscular",
-   "nume_scurt": "Lampa solara decorativa LED",
-   "pret": 24.0,
-   "pret_vechi": 24.0,
-   "discount": 0,
-   "imagine": "https://www.glowmania.ro/182327-large_default/lampa-solara-decorativa-led-autonomie-6-8h-ip44-3000k-20lm-036w-senzor-crepuscular.jpg",
-   "magazin": "glowmania.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=gRW-4mn0eXP0&aff_code=3dece1a07&campaign_unique=0099d91f4"
-  },
-  {
-   "nume": "Cutie metal - Happy Jackson | Elite Gift Boxes",
-   "nume_scurt": "Cutie metal",
-   "pret": 26.4,
-   "pret_vechi": 66.0,
-   "discount": 60,
-   "imagine": "https://product-images.dc5.ro/49181229-0.png",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=5f948bd67&aff_code=3dece1a07&campaign_unique=07b5f0fed"
-  },
-  {
-   "nume": "Felicitare de Craciun 3D Magia Sarbatorilor",
-   "nume_scurt": "Felicitare de Craciun 3D Magia Sarbatorilor",
+   "nume": "Felicitare de Craciun 3D cu Design Dantelat",
+   "nume_scurt": "Felicitare de Craciun 3D cu Design Dantelat",
    "pret": 29.9,
    "pret_vechi": 72.0,
    "discount": 58,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/felicitare-de-craciun-3d-magia-sarbatorilor-091648.jpg",
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/felicitare-de-craciun-3d-cu-design-dantelat-617379.png",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ffelicitare-de-craciun-3d-magia-sarbatorilor.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ffelicitare-de-craciun-3d-cu-design-dantelat.html"
   },
   {
-   "nume": "Mini lampa de veghe pentru copii, LED RGB, schimbare culoare, alimentare baterii",
-   "nume_scurt": "Mini lampa de veghe pentru copii",
-   "pret": 30.5,
-   "pret_vechi": 30.5,
+   "nume": "Hârtie Igienică Puzzle",
+   "nume_scurt": "Hârtie Igienică Puzzle",
+   "pret": 39.0,
+   "pret_vechi": 39.0,
    "discount": 0,
-   "imagine": "https://www.glowmania.ro/181611-large_default/mini-lampa-de-veghe-pentru-copii-led-rgb-schimbare-culoare-alimentare-baterii.jpg",
-   "magazin": "glowmania.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=qv_-vpwEO8gi&aff_code=3dece1a07&campaign_unique=0099d91f4"
+   "imagine": "https://www.giftspot.ro/wp-content/uploads/2024/06/hartie-igienica-puzzle.jpg",
+   "magazin": "Giftspot.ro",
+   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fhartie-igienica-puzzle%2F"
   },
   {
-   "nume": "Lampa solara decorativa, LED alb cald, 20lm, autonomie 6 ore, IP44, panou 2V 80mA",
-   "nume_scurt": "Lampa solara decorativa",
-   "pret": 35.0,
-   "pret_vechi": 35.0,
+   "nume": "Poppy and Sam's Magic Painting Book Usborne",
+   "nume_scurt": "Poppy and Sam's Magic Painting Book Usborne",
+   "pret": 41.99,
+   "pret_vechi": 50.0,
+   "discount": 16,
+   "imagine": "https://hotpick.ro/image/catalog/gomag/Poppy-and-Sam-s-Magic-Painting-Book-Usborne.jpg",
+   "magazin": "Hotpick.ro",
+   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fpoppy-and-sam-s-magic-painting-book-usborne"
+  },
+  {
+   "nume": "Twelve Magic Princesses Magic Painting Book Usborne",
+   "nume_scurt": "Twelve Magic Princesses Magic Painting Book Usborne",
+   "pret": 42.0,
+   "pret_vechi": 50.0,
+   "discount": 16,
+   "imagine": "https://hotpick.ro/image/catalog/gomag/Twelve-Magic-Princesses-Magic-Painting-Book-Usborne.jpg",
+   "magazin": "Hotpick.ro",
+   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ftwelve-magic-princesses-magic-painting-book-usborne"
+  },
+  {
+   "nume": "Suport universal de telefon cu incarcare wireless, prindere ventuza Livoo TEA213",
+   "nume_scurt": "Suport universal de telefon cu incarcare wireless",
+   "pret": 44.99,
+   "pret_vechi": 49.99,
+   "discount": 10,
+   "imagine": "https://hotpick.ro/image/catalog/gomag/Suport-universal-de-telefon-cu-incarcare-wireless-prindere-ventuza-Livoo-TEA213.jpg",
+   "magazin": "Hotpick.ro",
+   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fsuport-universal-de-telefon-cu-incarcare-wireless-prindere-ventuza-livoo-tea213"
+  },
+  {
+   "nume": "Sosete amuzante Cute Bear",
+   "nume_scurt": "Sosete amuzante Cute Bear",
+   "pret": 48.5,
+   "pret_vechi": 97.0,
+   "discount": 50,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/sosete-amuzante-cute-bear-066975.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsosete-amuzante-cute-bear.html"
+  },
+  {
+   "nume": "Set Creativ Origami",
+   "nume_scurt": "Set Creativ Origami",
+   "pret": 49.0,
+   "pret_vechi": 49.0,
    "discount": 0,
-   "imagine": "https://www.glowmania.ro/211105-large_default/lampa-solara-decorativa-led-alb-cald-20lm-autonomie-6-ore-ip44-panou-2v-80ma.jpg",
-   "magazin": "glowmania.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=z5ugmDshOGpX&aff_code=3dece1a07&campaign_unique=0099d91f4"
+   "imagine": "https://www.giftspot.ro/wp-content/uploads/2024/03/set-creativ-origami.jpg",
+   "magazin": "Giftspot.ro",
+   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fset-creativ-origami%2F"
+  },
+  {
+   "nume": "Costum de Baie Borat Mankini",
+   "nume_scurt": "Costum de Baie Borat Mankini",
+   "pret": 49.0,
+   "pret_vechi": 49.0,
+   "discount": 0,
+   "imagine": "https://www.giftspot.ro/wp-content/uploads/2023/05/costum-de-baie-borat-mankini-3.jpg",
+   "magazin": "Giftspot.ro",
+   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fcostum-de-baie-borat-mankini%2F"
   }
  ],
- "text": "Secret Santa? Salvează asta 📌 8 cadouri sub 50 de lei care nu par ieftine (Partea 2)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Perie de Par Rotativa Timebox – 22 lei\n2. Dispenser Detergent cu Perie si Suport de Scurgere – 22 lei\n3. Jucarie – 24 lei\n4. Lampa solara decorativa LED – 24 lei\n5. Cutie metal – 26 lei\n6. Felicitare de Craciun 3D Magia Sarbatorilor – 30 lei\n7. Mini lampa de veghe pentru copii – 30 lei\n8. Lampa solara decorativa – 35 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Secret Santa? Salvează asta 📌 8 cadouri sub 50 de lei care nu par ieftine (Partea 2)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Felicitare de Craciun 3D cu Design Dantelat – 30 lei\n2. Hârtie Igienică Puzzle – 39 lei\n3. Poppy and Sam's Magic Painting Book Usborne – 42 lei\n4. Twelve Magic Princesses Magic Painting Book Usborne – 42 lei\n5. Suport universal de telefon cu incarcare wireless – 45 lei\n6. Sosete amuzante Cute Bear – 48 lei\n7. Set Creativ Origami – 49 lei\n8. Costum de Baie Borat Mankini – 49 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget"
 }
