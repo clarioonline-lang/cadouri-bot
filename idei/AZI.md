@@ -1,132 +1,22 @@
-# Idei de cadouri - 2026-12-15
-10 produse alese din 4568 (pret 30-200 lei).
+# Idei de cadouri - 2026-12-16
+10 produse alese din 52831 (pret 30-200 lei).
 
 ---
 
-## 1. Set cadou Caligrafie Vintage cu Jurnal si Pana Verde
-**107 lei** · **-40%** · Mindblower.ro · cadouri secret santa
+## 1. Set 4 ustensile gratar cu husa Oxford
+**89 lei** · **-50%** · Mindblower.ro · gadget
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-cadou-caligrafie-vintage-cu-jurnal-si-pana-verde-591316.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-4-ustensile-gratar-cu-husa-oxford-176496.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-caligrafie-vintage-cu-jurnal-si-pana-verde.html
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Set cadou Caligrafie Vintage cu Jurnal si Pana Verde
-Acum la 107 lei (redus cu 40% de la 178 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 2. Suport decorativ lumanari Mama si fiica
-**69 lei** · **-36%** · Mindblower.ro · Top 100 Cadouri
-
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/suport-decorativ-lumanari-mama-si-fiica-953863.png)
-
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsuport-decorativ-lumanari-mama-si-fiica.html
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Suport decorativ lumanari Mama si fiica
-Acum la 69 lei (redus cu 36% de la 108 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 3. Infuzor de Ceai din Silicon – Focă
-**64 lei** · Giftspot.ro · Alte Cadouri Mici
-
-![poza](https://www.giftspot.ro/wp-content/uploads/2025/02/infuzor-de-ceai-din-silicon-foca.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Finfuzor-de-ceai-din-silicon-foca%2F
-
-**Caption propus:**
-
-```
-Nu știi ce să-i iei? 🎁
-
-Infuzor de Ceai din Silicon – Focă
-Costă 64 lei.
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 4. Lantisor cu pandantiv care proiecteaza cuvantul ”Te Iubesc” in 100 de limbi + Cutie Cadou
-**50 lei** · Watch24.ro · BIJUTERII
-
-![poza](https://www.watch24.ro/images/products/img1/7381/full/generic-lantisor-cu-pandantiv-care-proiecteaza-cuvantul-te-iubesc-in-100-de-limbi-v2-73477.png)
-
-🔗 Link afiliat: https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fbijuterii%2Fgeneric%2F7381-lantisor-cu-pandantiv-care-proiecteaza-cuvantul-te-iubesc-in-100-de-limbi-plus-cutie-cadou%2F
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Lantisor cu pandantiv care proiecteaza cuvantul ”Te Iubesc” in 100 de limbi + Cutie Cadou
-Costă 50 lei.
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 5. Set 3 Cratite MEN125RC, diametru 16, 18 si 20 cm
-**180 lei** · **-18%** · Hotpick.ro · Oale pentru gatit
-
-![poza](https://hotpick.ro/image/catalog/gomag/Set-3-Cratite-MEN125RC-diametru-16-18-si-20-cm.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fset-3-cratite-men125rc-diametru-16-18-si-20-cm
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Set 3 Cratite MEN125RC, diametru 16, 18 si 20 cm
-Acum la 180 lei (redus cu 18% de la 220 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 6. Gratar raclette Livoo DOC218, 2 persoane
-**135 lei** · **-21%** · Hotpick.ro · Fondue si raclette
-
-![poza](https://hotpick.ro/image/catalog/gomag/Gratar-raclette-Livoo-DOC218-2-persoane.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fgratar-raclette-livoo-doc218-2-persoane
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-4-ustensile-gratar-cu-husa-oxford.html
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Gratar raclette Livoo DOC218, 2 persoane
-Acum la 135 lei (redus cu 21% de la 170 lei).
+Set 4 ustensile gratar cu husa Oxford
+Acum la 89 lei (redus cu 50% de la 178 lei).
 
 Link în bio 🔗
 
@@ -135,20 +25,64 @@ Link în bio 🔗
 
 ---
 
-## 7. Glitter Mini Lampi decorative
-**88 lei** · Startdecor.ro · Iluminat interior
+## 2. Costum barbatesc bavarian - mai multe marimi | Out of the blue
+**104 lei** · **-60%** · carturesti.ro  · Fashion
 
-![poza](http://startdecor.ro/img/p/2/0/3/8/6/20386.jpg)
+![poza](https://product-images.dc5.ro/4029811321971-2775916.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/5uH/hU0/?redirect=https%3A%2F%2Fstartdecor.ro%2F165%2F7682-glitter-mini-lampi-decorative-5948134721864.html
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=JCsjPLwPzhZ0&aff_code=3dece1a07&campaign_unique=07b5f0fed
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Costum barbatesc bavarian - mai multe marimi | Out of the blue
+Acum la 104 lei (redus cu 60% de la 260 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 3. Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata
+**74 lei** · **-53%** · Mindblower.ro · Top 100 Cadouri
+
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/unealta-multifunctionala-ciocan-12-in-1-cel-mai-bun-tata-264615.png)
+
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Funealta-multifunctionala-ciocan-12-in-1-cel-mai-bun-tata.html
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata
+Acum la 74 lei (redus cu 53% de la 158 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 4. Masina RC Van Off-Road 4WD pentru drift si viteza, Telecomanda 2.4GHz, Verde
+**120 lei** · **-52%** · timebox.ro · Toys & Games > Toys > Remote Control Toys > Remote Control Cars & Trucks
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/masina-rc-van-off-road-4wd-GS-745-VE-1.jpg?v=1792749275)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=_xJhSKMstLpa&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Glitter Mini Lampi decorative
-Costă 88 lei.
+Masina RC Van Off-Road 4WD pentru drift si viteza, Telecomanda 2.4GHz, Verde
+Acum la 120 lei (redus cu 52% de la 250 lei).
 
 Link în bio 🔗
 
@@ -157,20 +91,42 @@ Link în bio 🔗
 
 ---
 
-## 8. Set Cadou Condimente pentru Grătar Do Your Barbecue
-**129 lei** · Giftspot.ro · Kituri de Bere Artizanală
+## 5. Rucsac - Monstarz | Puckator
+**35 lei** · **-65%** · carturesti.ro  · Fashion
 
-![poza](https://www.giftspot.ro/wp-content/uploads/2026/09/set-cadou-condimente-pentru-gr-tar-do-your-barbecue.jpg)
+![poza](https://product-images.dc5.ro/379184714-1.jpeg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fset-cadou-condimente-pentru-gratar-do-your-barbecue%2F
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=luGkpkHJWAVG&aff_code=3dece1a07&campaign_unique=07b5f0fed
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Rucsac - Monstarz | Puckator
+Acum la 35 lei (redus cu 65% de la 99 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 6. Mini Fier de Calcat si Steamer 2 in 1 pentru Calatorii, Incalzire Rapida 5s, Alb
+**99 lei** · **-53%** · timebox.ro · Home & Garden > Household Appliances > Laundry Appliances > Irons & Ironing Systems > Irons
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/mini-fier-de-calcat-si-steamer-GS-672-AL-1.jpg?v=1792653313)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=gNB_ZNvJdWAj&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 **Caption propus:**
 
 ```
 Pentru cine are deja tot 😄
 
-Set Cadou Condimente pentru Grătar Do Your Barbecue
-Costă 129 lei.
+Mini Fier de Calcat si Steamer 2 in 1 pentru Calatorii, Incalzire Rapida 5s, Alb
+Acum la 99 lei (redus cu 53% de la 210 lei).
 
 Link în bio 🔗
 
@@ -179,20 +135,20 @@ Link în bio 🔗
 
 ---
 
-## 9. Action Lampadare
-**145 lei** · Startdecor.ro · Lampadare
+## 7. Cadou pentru Doctor - Agenda +Set scris + Cana
+**180 lei** · 3gifts.ro  · Cadouri personalizate
 
-![poza](http://startdecor.ro/img/p/2/1/9/2/5/21925.jpg)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cadou-pentru-doctor-agenda-set-scris-cana-490421.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/5uH/hU0/?redirect=https%3A%2F%2Fstartdecor.ro%2F120%2F8108-action-lampadare-5947704832535.html
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=ZV5-9cgcj_Mz&aff_code=3dece1a07&campaign_unique=d7287555a
 
 **Caption propus:**
 
 ```
-Idee de cadou care chiar se folosește 👇
+Nu știi ce să-i iei? 🎁
 
-Action Lampadare
-Costă 145 lei.
+Cadou pentru Doctor - Agenda +Set scris + Cana
+Costă 180 lei.
 
 Link în bio 🔗
 
@@ -201,20 +157,64 @@ Link în bio 🔗
 
 ---
 
-## 10. Ceas dama Quartz, Geneva Crystal RoseGold
-**69 lei** · **-43%** · Watch24.ro · CEASURI DAMA
+## 8. Set Cadou Indragostiti ,Lots of Love     Cana Rosie cu Maner Inima si Breloc Asortat
+**65 lei** · 3gifts.ro  · Pentru cine
 
-![poza](https://www.watch24.ro/images/products/img1/2290/full/ceas-dama-geneva-crystal-aramiu-4520.jpeg)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-cadou-indragostiti-cana-si-breloc-012240.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2290-ceas-dama-quartz-geneva-crystal-rosegold%2F
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=PzMWdzs1rRAq&aff_code=3dece1a07&campaign_unique=d7287555a
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Ceas dama Quartz, Geneva Crystal RoseGold
-Acum la 69 lei (redus cu 43% de la 120 lei).
+Set Cadou Indragostiti ,Lots of Love     Cana Rosie cu Maner Inima si Breloc Asortat
+Costă 65 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 9. Proiector LED, 1 faza, clasa protectie IP20, aluminiu negru mat
+**55 lei** · glowmania.ro · Iluminat > Iluminat interior
+
+![poza](https://www.glowmania.ro/102182-large_default/proiector-led-1-faza-clasa-protectie-ip20-aluminiu-negru-mat.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=ThxZKAun2mdA&aff_code=3dece1a07&campaign_unique=0099d91f4
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Proiector LED, 1 faza, clasa protectie IP20, aluminiu negru mat
+Costă 55 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 10. Incalzitor electric tip centura pentru spate Domo DO639K,100 W
+**165 lei** · **-21%** · Hotpick.ro · Paturi si perne electrice
+
+![poza](https://hotpick.ro/image/catalog/Domo/nov2022/DO639K-main_0.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fincalzitor-electric-tip-centura-pentru-spate-domo-do639k-100-w
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Incalzitor electric tip centura pentru spate Domo DO639K,100 W
+Acum la 165 lei (redus cu 21% de la 210 lei).
 
 Link în bio 🔗
 

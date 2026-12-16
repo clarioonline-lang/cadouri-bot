@@ -1,114 +1,97 @@
 {
- "data": "2026-12-15",
+ "data": "2026-12-16",
  "tema": {
-  "cheie": "el200",
-  "kicker": "Fete, salvați asta",
-  "titlu": "cadouri pentru el sub 200 de lei",
-  "nu": [
-   "dama",
-   "femei",
-   "bijuter",
-   "cercei",
-   "colier",
-   "ruj",
-   "machiaj",
-   "unghii",
-   "manichiur",
-   "pentru ea",
-   "fete",
-   "iubita",
-   "sotie",
-   "mama",
-   "gnom"
-  ],
+  "cheie": "sub50",
+  "kicker": "Secret Santa? Salvează asta",
+  "titlu": "cadouri sub 50 de lei care nu par ieftine",
   "pret": [
-   60,
-   200
+   20,
+   50
   ],
-  "tag": "#cadouripentruel"
+  "tag": "#secretsanta"
  },
  "parte": 2,
  "produse": [
   {
-   "nume": "Termos Tata Superhero",
-   "nume_scurt": "Termos Tata Superhero",
-   "pret": 63.9,
-   "pret_vechi": 149.0,
-   "discount": 57,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/termos-tata-superhero-212750.png",
+   "nume": "Perie de Par Rotativa Timebox, Curatare Retractabila, Dinti Elastici, Violet",
+   "nume_scurt": "Perie de Par Rotativa Timebox",
+   "pret": 21.99,
+   "pret_vechi": 109.99,
+   "discount": 80,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/perie-par-femei-rotativa.jpg?v=1784904307",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=rJzE_UPJjrda&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+  },
+  {
+   "nume": "Dispenser Detergent cu Perie si Suport de Scurgere, Dozare Automata, Gri",
+   "nume_scurt": "Dispenser Detergent cu Perie si Suport de Scurgere",
+   "pret": 21.99,
+   "pret_vechi": 89.9,
+   "discount": 76,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/dispenser-detergent-cu-perie-si-suport-GS-676-GRI-1.jpg?v=1792574289",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=zz-Yimk8UUZD&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+  },
+  {
+   "nume": "Jucarie - Shrinkles - Cute Kitten | Keycraft",
+   "nume_scurt": "Jucarie",
+   "pret": 23.6,
+   "pret_vechi": 59.0,
+   "discount": 60,
+   "imagine": "https://product-images.dc5.ro/153711648-0.png",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=6448db2c0&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "Lampa solara decorativa LED, autonomie 6-8h, IP44, 3000K, 20lm, 0.36W, senzor crepuscular",
+   "nume_scurt": "Lampa solara decorativa LED",
+   "pret": 24.0,
+   "pret_vechi": 24.0,
+   "discount": 0,
+   "imagine": "https://www.glowmania.ro/182327-large_default/lampa-solara-decorativa-led-autonomie-6-8h-ip44-3000k-20lm-036w-senzor-crepuscular.jpg",
+   "magazin": "glowmania.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=gRW-4mn0eXP0&aff_code=3dece1a07&campaign_unique=0099d91f4"
+  },
+  {
+   "nume": "Cutie metal - Happy Jackson | Elite Gift Boxes",
+   "nume_scurt": "Cutie metal",
+   "pret": 26.4,
+   "pret_vechi": 66.0,
+   "discount": 60,
+   "imagine": "https://product-images.dc5.ro/49181229-0.png",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=5f948bd67&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "Felicitare de Craciun 3D Magia Sarbatorilor",
+   "nume_scurt": "Felicitare de Craciun 3D Magia Sarbatorilor",
+   "pret": 29.9,
+   "pret_vechi": 72.0,
+   "discount": 58,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/felicitare-de-craciun-3d-magia-sarbatorilor-091648.jpg",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftermos-tata-superhero.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ffelicitare-de-craciun-3d-magia-sarbatorilor.html"
   },
   {
-   "nume": "Bricheta Gamer Retro cu incarcare USB",
-   "nume_scurt": "Bricheta Gamer Retro cu incarcare USB",
-   "pret": 72.9,
-   "pret_vechi": 177.0,
-   "discount": 59,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/bricheta-gamer-retro-cu-incarcare-usb-444967.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fbricheta-gamer-retro-cu-incarcare-usb.html"
-  },
-  {
-   "nume": "Suporturi de Pahare - Cărți de Joc",
-   "nume_scurt": "Suporturi de Pahare",
-   "pret": 74.0,
-   "pret_vechi": 74.0,
+   "nume": "Mini lampa de veghe pentru copii, LED RGB, schimbare culoare, alimentare baterii",
+   "nume_scurt": "Mini lampa de veghe pentru copii",
+   "pret": 30.5,
+   "pret_vechi": 30.5,
    "discount": 0,
-   "imagine": "https://www.giftspot.ro/wp-content/uploads/2022/11/suporturi-de-pahare-carti-de-joc-1.jpg",
-   "magazin": "Giftspot.ro",
-   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fsuporturi-de-pahare-carti-de-joc%2F"
+   "imagine": "https://www.glowmania.ro/181611-large_default/mini-lampa-de-veghe-pentru-copii-led-rgb-schimbare-culoare-alimentare-baterii.jpg",
+   "magazin": "glowmania.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=qv_-vpwEO8gi&aff_code=3dece1a07&campaign_unique=0099d91f4"
   },
   {
-   "nume": "Ceas barbatesc Quartz XINEW, Analog Si Digital, Alarma, Data, Ziua Saptamanii, Cronometru",
-   "nume_scurt": "Ceas barbatesc Quartz XINEW",
-   "pret": 99.0,
-   "pret_vechi": 160.0,
-   "discount": 38,
-   "imagine": "https://www.watch24.ro/images/products/img1/16792/full/xinew-ceas-barbatesc-quartz-xinew-analog-si-digital-alarma-data-ziua-saptamanii-cronometru-73480.jpg",
-   "magazin": "Watch24.ro",
-   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-barbatesti%2Fxinew%2F16792-ceas-barbatesc-quartz-xinew-analog-si-digital-alarma-data-ziua-saptamanii-cronometru%2F"
-  },
-  {
-   "nume": "Kit de Îngrijire a Bărbii",
-   "nume_scurt": "Kit de Îngrijire a Bărbii",
-   "pret": 125.0,
-   "pret_vechi": 125.0,
+   "nume": "Lampa solara decorativa, LED alb cald, 20lm, autonomie 6 ore, IP44, panou 2V 80mA",
+   "nume_scurt": "Lampa solara decorativa",
+   "pret": 35.0,
+   "pret_vechi": 35.0,
    "discount": 0,
-   "imagine": "https://www.giftspot.ro/wp-content/uploads/2023/03/kit-de-ingrijire-a-barbii-3.jpg",
-   "magazin": "Giftspot.ro",
-   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fkit-de-ingrijire-a-barbii%2F"
-  },
-  {
-   "nume": "Set Cadou Condimente pentru Grătar Do Your Barbecue",
-   "nume_scurt": "Set Cadou Condimente pentru Grătar Do Your Barbecue",
-   "pret": 129.0,
-   "pret_vechi": 129.0,
-   "discount": 0,
-   "imagine": "https://www.giftspot.ro/wp-content/uploads/2026/09/set-cadou-condimente-pentru-gr-tar-do-your-barbecue.jpg",
-   "magazin": "Giftspot.ro",
-   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fset-cadou-condimente-pentru-gratar-do-your-barbecue%2F"
-  },
-  {
-   "nume": "Gratar raclette Livoo DOC218, 2 persoane",
-   "nume_scurt": "Gratar raclette Livoo",
-   "pret": 134.99,
-   "pret_vechi": 169.99,
-   "discount": 21,
-   "imagine": "https://hotpick.ro/image/catalog/gomag/Gratar-raclette-Livoo-DOC218-2-persoane.jpg",
-   "magazin": "Hotpick.ro",
-   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fgratar-raclette-livoo-doc218-2-persoane"
-  },
-  {
-   "nume": "Ceas barbatesc NaviForce, Analog Si Digital, Cronometru, Alarma, Data, Luna, Ziua Saptamanii, Afisaj Iluminat",
-   "nume_scurt": "Ceas barbatesc NaviForce",
-   "pret": 149.0,
-   "pret_vechi": 200.0,
-   "discount": 26,
-   "imagine": "https://www.watch24.ro/images/products/img1/5798/full/ceas-barbatesc-naviforce-nf9088-e-6103.jpeg",
-   "magazin": "Watch24.ro",
-   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-barbatesti%2Fnaviforce%2F5798-ceas-barbatesc-naviforce-analog-si-digital-cronometru-alarma-data-luna-ziua-saptamanii-afisaj-iluminat%2F"
+   "imagine": "https://www.glowmania.ro/211105-large_default/lampa-solara-decorativa-led-alb-cald-20lm-autonomie-6-ore-ip44-panou-2v-80ma.jpg",
+   "magazin": "glowmania.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=z5ugmDshOGpX&aff_code=3dece1a07&campaign_unique=0099d91f4"
   }
  ],
- "text": "Fete, salvați asta 📌 8 cadouri pentru el sub 200 de lei (Partea 2)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Termos Tata Superhero – 64 lei\n2. Bricheta Gamer Retro cu incarcare USB – 73 lei\n3. Suporturi de Pahare – 74 lei\n4. Ceas barbatesc Quartz XINEW – 99 lei\n5. Kit de Îngrijire a Bărbii – 125 lei\n6. Set Cadou Condimente pentru Grătar Do Your Barbecue – 129 lei\n7. Gratar raclette Livoo – 135 lei\n8. Ceas barbatesc NaviForce – 149 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Secret Santa? Salvează asta 📌 8 cadouri sub 50 de lei care nu par ieftine (Partea 2)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Perie de Par Rotativa Timebox – 22 lei\n2. Dispenser Detergent cu Perie si Suport de Scurgere – 22 lei\n3. Jucarie – 24 lei\n4. Lampa solara decorativa LED – 24 lei\n5. Cutie metal – 26 lei\n6. Felicitare de Craciun 3D Magia Sarbatorilor – 30 lei\n7. Mini lampa de veghe pentru copii – 30 lei\n8. Lampa solara decorativa – 35 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget"
 }

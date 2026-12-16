@@ -1,15 +1,9 @@
-# Postare Facebook – 2026-12-15
+# Postare Facebook – 2026-12-16
 
-## ⚠️ Linkuri de verificat (8)
+## ⚠️ Linkuri de verificat (2)
 
 - Set golf pentru toaleta – stoc epuizat (în: listele Systeme)
 - Set cadou pentru meșter handyman hero – stoc epuizat (în: listele Systeme)
-- Feed: carturesti.ro: 24078 → 0 produse
-- Feed: 3gifts.ro: 1495 → 0 produse
-- Feed: timebox.ro: 1279 → 0 produse
-- Feed: glowmania.ro: 3253 → 0 produse
-- Feed: 98.99: 1 → 0 produse
-- Feed: 34×22×55cm: 1 → 0 produse
 
 Detalii: idei/linkuri.md
 
@@ -18,20 +12,20 @@ Detalii: idei/linkuri.md
 
 ## Produsul ales
 
-**Ceas dama Quartz, Geneva Crystal RoseGold** · 69 lei · -43% · Watch24.ro
+**Rucsac - Monstarz | Puckator** · 35 lei · -65% · carturesti.ro
 
-![poza](https://www.watch24.ro/images/products/img1/2290/full/ceas-dama-geneva-crystal-aramiu-4520.jpeg)
+![poza](https://product-images.dc5.ro/379184714-1.jpeg)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-🎄 Mai sunt 10 zile până la Crăciun!
+🎄 Mai sunt 9 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Ceas dama Quartz, Geneva Crystal RoseGold
-💸 69 lei în loc de ~121 lei (-43%)
+🎁 Rucsac - Monstarz | Puckator
+💸 35 lei în loc de ~100 lei (-65%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -44,16 +38,22 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Ceas dama Quartz, Geneva Crystal RoseGold – 69 lei: https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2290-ceas-dama-quartz-geneva-crystal-rosegold%2F
+• Rucsac - Monstarz | Puckator – 35 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=luGkpkHJWAVG&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Set cadou Caligrafie Vintage cu Jurnal si Pana Verde** · 107 lei · -40%
+**Costum barbatesc bavarian - mai multe marimi | Out of the blue** · 104 lei · -60%
 
-🔗 https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-caligrafie-vintage-cu-jurnal-si-pana-verde.html
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=JCsjPLwPzhZ0&aff_code=3dece1a07&campaign_unique=07b5f0fed
+
+## Postare de interacțiune (opțional, seara, fără produs)
+
+```
+Care a fost cel mai ciudat cadou pe care l-ai primit vreodată? 😅 Scrie-ne mai jos!
+```
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -67,11 +67,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-🎄 Mai sunt 10 zile până la Crăciun!
+🎄 Mai sunt 9 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Ceas dama Quartz, Geneva Crystal RoseGold
-💸 69 lei în loc de ~121 lei (-43%)
+🎁 Rucsac - Monstarz | Puckator
+💸 35 lei în loc de ~100 lei (-65%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -87,12 +87,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Trimite-i asta iubitului 👀💝 (sau ia-ți singură unul)
+Trimite-i asta iubitei 😏🎁 Ca să nu mai primești șosete
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Lantisor cu pandantiv care proiecteaza cuvantul ”Te… – 50 lei
-2️⃣ Suport decorativ lumanari Mama si fiica – 69 lei (în loc de 108 lei)
-3️⃣ Ceas dama Quartz – 69 lei (în loc de 121 lei)
+1️⃣ Masina RC Van Off-Road 4WD pentru drift si viteza – 120 lei (în loc de 250 lei)
+2️⃣ Unealta multifunctionala Ciocan 12 in 1 Cel mai bun… – 74 lei (în loc de 157 lei)
+3️⃣ Costum barbatesc bavarian – 104 lei (în loc de 260 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -108,22 +108,22 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Fete, salvați asta 📌 8 cadouri pentru el sub 200 de lei (Partea 2)
+Secret Santa? Salvează asta 📌 8 cadouri sub 50 de lei care nu par ieftine (Partea 2)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Termos Tata Superhero – 64 lei
-2. Bricheta Gamer Retro cu incarcare USB – 73 lei
-3. Suporturi de Pahare – 74 lei
-4. Ceas barbatesc Quartz XINEW – 99 lei
-5. Kit de Îngrijire a Bărbii – 125 lei
-6. Set Cadou Condimente pentru Grătar Do Your Barbecue – 129 lei
-7. Gratar raclette Livoo – 135 lei
-8. Ceas barbatesc NaviForce – 149 lei
+1. Perie de Par Rotativa Timebox – 22 lei
+2. Dispenser Detergent cu Perie si Suport de Scurgere – 22 lei
+3. Jucarie – 24 lei
+4. Lampa solara decorativa LED – 24 lei
+5. Cutie metal – 26 lei
+6. Felicitare de Craciun 3D Magia Sarbatorilor – 30 lei
+7. Mini lampa de veghe pentru copii – 30 lei
+8. Lampa solara decorativa – 35 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 
-#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget
+#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.
