@@ -1,97 +1,108 @@
 {
- "data": "2026-12-16",
+ "data": "2026-12-17",
  "tema": {
-  "cheie": "sub50",
-  "kicker": "Secret Santa? Salvează asta",
-  "titlu": "cadouri sub 50 de lei care nu par ieftine",
-  "pret": [
-   20,
-   50
+  "cheie": "ea200",
+  "kicker": "Băieți, salvați asta",
+  "titlu": "cadouri pentru ea sub 200 de lei",
+  "nu": [
+   "barbat",
+   "barba",
+   "pentru el",
+   "baieti",
+   "whisky",
+   "bere",
+   "tata",
+   "aftershave",
+   "brichet"
   ],
-  "tag": "#secretsanta"
+  "pret": [
+   60,
+   200
+  ],
+  "tag": "#cadouripentruea"
  },
  "parte": 2,
  "produse": [
   {
-   "nume": "Felicitare de Craciun 3D cu Design Dantelat",
-   "nume_scurt": "Felicitare de Craciun 3D cu Design Dantelat",
-   "pret": 29.9,
-   "pret_vechi": 72.0,
-   "discount": 58,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/felicitare-de-craciun-3d-cu-design-dantelat-617379.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ffelicitare-de-craciun-3d-cu-design-dantelat.html"
+   "nume": "Ceas dama Geneva Contessa, Quartz, Afisaj Data, Auriu",
+   "nume_scurt": "Ceas dama Geneva Contessa",
+   "pret": 68.99,
+   "pret_vechi": 120.0,
+   "discount": 43,
+   "imagine": "https://www.watch24.ro/images/products/img1/2201/full/ceas-dama-geneva-geneva-contessa-auriu-331.jpeg",
+   "magazin": "Watch24.ro",
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2201-ceas-dama-geneva-contessa-quartz-afisaj-data-auriu%2F"
   },
   {
-   "nume": "Hârtie Igienică Puzzle",
-   "nume_scurt": "Hârtie Igienică Puzzle",
-   "pret": 39.0,
-   "pret_vechi": 39.0,
-   "discount": 0,
-   "imagine": "https://www.giftspot.ro/wp-content/uploads/2024/06/hartie-igienica-puzzle.jpg",
-   "magazin": "Giftspot.ro",
-   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fhartie-igienica-puzzle%2F"
-  },
-  {
-   "nume": "Poppy and Sam's Magic Painting Book Usborne",
-   "nume_scurt": "Poppy and Sam's Magic Painting Book Usborne",
-   "pret": 41.99,
-   "pret_vechi": 50.0,
-   "discount": 16,
-   "imagine": "https://hotpick.ro/image/catalog/gomag/Poppy-and-Sam-s-Magic-Painting-Book-Usborne.jpg",
-   "magazin": "Hotpick.ro",
-   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fpoppy-and-sam-s-magic-painting-book-usborne"
-  },
-  {
-   "nume": "Twelve Magic Princesses Magic Painting Book Usborne",
-   "nume_scurt": "Twelve Magic Princesses Magic Painting Book Usborne",
-   "pret": 42.0,
-   "pret_vechi": 50.0,
-   "discount": 16,
-   "imagine": "https://hotpick.ro/image/catalog/gomag/Twelve-Magic-Princesses-Magic-Painting-Book-Usborne.jpg",
-   "magazin": "Hotpick.ro",
-   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ftwelve-magic-princesses-magic-painting-book-usborne"
-  },
-  {
-   "nume": "Suport universal de telefon cu incarcare wireless, prindere ventuza Livoo TEA213",
-   "nume_scurt": "Suport universal de telefon cu incarcare wireless",
-   "pret": 44.99,
-   "pret_vechi": 49.99,
-   "discount": 10,
-   "imagine": "https://hotpick.ro/image/catalog/gomag/Suport-universal-de-telefon-cu-incarcare-wireless-prindere-ventuza-Livoo-TEA213.jpg",
-   "magazin": "Hotpick.ro",
-   "link": "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fsuport-universal-de-telefon-cu-incarcare-wireless-prindere-ventuza-livoo-tea213"
-  },
-  {
-   "nume": "Sosete amuzante Cute Bear",
-   "nume_scurt": "Sosete amuzante Cute Bear",
-   "pret": 48.5,
-   "pret_vechi": 97.0,
+   "nume": "Lumanare parfumata - Santorini Candle - Cliff & Hinoki Wood | Paddywax",
+   "nume_scurt": "Lumanare parfumata",
+   "pret": 69.5,
+   "pret_vechi": 139.0,
    "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/sosete-amuzante-cute-bear-066975.png",
+   "imagine": "https://product-images.dc5.ro/1691650051-0.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=qLe4JuLAs9Gf&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "Set 4 lumanari - Red & Terracotta | Paddywax",
+   "nume_scurt": "Set 4 lumanari",
+   "pret": 70.0,
+   "pret_vechi": 140.0,
+   "discount": 50,
+   "imagine": "https://product-images.dc5.ro/2318576295-0.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=H2tEincBDobl&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "Sfesnic decorativ de Advent cu 7 lumanari LED, lumina calda si conuri decorative, alb",
+   "nume_scurt": "Sfesnic decorativ de Advent cu 7 lumanari LED",
+   "pret": 74.99,
+   "pret_vechi": 87.99,
+   "discount": 15,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/sfesnic-decorativ-de-advent-cu-7-CL-0859-1_1e49cc12-eb8e-4e2f-afb9-4c8b2956ef11.png?v=1796720117",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=5pFlDqTYAMiM&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+  },
+  {
+   "nume": "Set educational - World of Discovery - Saving Planet Earth | North Parade Publishing",
+   "nume_scurt": "Set educational",
+   "pret": 79.5,
+   "pret_vechi": 159.0,
+   "discount": 50,
+   "imagine": "https://product-images.dc5.ro/3064088548-0.png",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=PcXWnZWqQjY3&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "Colier Purificator Aer Negru",
+   "nume_scurt": "Colier Purificator Aer Negru",
+   "pret": 84.91,
+   "pret_vechi": 179.0,
+   "discount": 53,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/colier-purificator-aer-negru-246278.png",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsosete-amuzante-cute-bear.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcolier-purificator-aer-negru.html"
   },
   {
-   "nume": "Set Creativ Origami",
-   "nume_scurt": "Set Creativ Origami",
-   "pret": 49.0,
-   "pret_vechi": 49.0,
-   "discount": 0,
-   "imagine": "https://www.giftspot.ro/wp-content/uploads/2024/03/set-creativ-origami.jpg",
-   "magazin": "Giftspot.ro",
-   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fset-creativ-origami%2F"
+   "nume": "Ceas dama Quartz Q&Q FASHION F531J003Y",
+   "nume_scurt": "Ceas dama Quartz Q&Q FASHION F531J003Y",
+   "pret": 99.0,
+   "pret_vechi": 220.0,
+   "discount": 55,
+   "imagine": "https://www.watch24.ro/images/products/img1/5458/full/ceas-dama-q-q-f531j003y-5588.jpeg",
+   "magazin": "Watch24.ro",
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fq-q%2F5458-ceas-dama-quartz-q-q-fashion-f531j003y%2F"
   },
   {
-   "nume": "Costum de Baie Borat Mankini",
-   "nume_scurt": "Costum de Baie Borat Mankini",
-   "pret": 49.0,
-   "pret_vechi": 49.0,
-   "discount": 0,
-   "imagine": "https://www.giftspot.ro/wp-content/uploads/2023/05/costum-de-baie-borat-mankini-3.jpg",
-   "magazin": "Giftspot.ro",
-   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fcostum-de-baie-borat-mankini%2F"
+   "nume": "Bratara Purificator aer Clear Air Alba",
+   "nume_scurt": "Bratara Purificator aer Clear Air Alba",
+   "pret": 100.9,
+   "pret_vechi": 219.0,
+   "discount": 54,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/bratara-purificator-aer-clear-air-alba-325222.jpg",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fbratara-purificator-aer-clear-air-alba.html"
   }
  ],
- "text": "Secret Santa? Salvează asta 📌 8 cadouri sub 50 de lei care nu par ieftine (Partea 2)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Felicitare de Craciun 3D cu Design Dantelat – 30 lei\n2. Hârtie Igienică Puzzle – 39 lei\n3. Poppy and Sam's Magic Painting Book Usborne – 42 lei\n4. Twelve Magic Princesses Magic Painting Book Usborne – 42 lei\n5. Suport universal de telefon cu incarcare wireless – 45 lei\n6. Sosete amuzante Cute Bear – 48 lei\n7. Set Creativ Origami – 49 lei\n8. Costum de Baie Borat Mankini – 49 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Băieți, salvați asta 📌 8 cadouri pentru ea sub 200 de lei (Partea 2)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Ceas dama Geneva Contessa – 69 lei\n2. Lumanare parfumata – 70 lei\n3. Set 4 lumanari – 70 lei\n4. Sfesnic decorativ de Advent cu 7 lumanari LED – 75 lei\n5. Set educational – 80 lei\n6. Colier Purificator Aer Negru – 85 lei\n7. Ceas dama Quartz Q&Q FASHION F531J003Y – 99 lei\n8. Bratara Purificator aer Clear Air Alba – 101 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget"
 }
