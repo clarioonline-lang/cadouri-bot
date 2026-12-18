@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-17",
+ "actualizat": "2026-12-18",
  "destinatii": {
   "https://l.profitshare.ro/l/17309362": "https://www.perfectbijoux.ro/cumpara/inel-tennis-luciana-7750291",
   "https://l.profitshare.ro/l/17309366": "https://www.perfectbijoux.ro/cumpara/cercei-cu-perle-mira-7750304",
@@ -213,8 +213,8 @@
    "motiv": "magazinul nu lasă verificarea automată (511)",
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=EiGFgh2kl-vQ&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
-   "nume": "Ghiveci si suport de instrumente de scris din beton | Kikkerland",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=N7WiOH4jSEOj&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
+   "nume": "Ceasca - Visage Arty - Modele diferite | Sema Design",
    "unde": [
     "ideile de azi"
    ],
@@ -223,8 +223,8 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=a5d1c42ca&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
-   "nume": "Set creativ cu pixeli - Dinozauri | Auzou",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=85d93b95d&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Cadou pentru Pompier - Agenda personalizata + cana",
    "unde": [
     "ideile de azi"
    ],
@@ -233,34 +233,54 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fportofel-de-calatorie-pentru-documente.html": {
-   "nume": "Portofel de Calatorie pentru Documente",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=ac3eef12a&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Cadou pentru Pescar - Agenda personalizata + cana",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=03cf8905d&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
+   "nume": "Set carti de joc - Bridge & Canasta | D-Toys",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-femei-christmas-joy.html": {
+   "nume": "Set cadou femei, Christmas Joy",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/portofel-de-calatorie-pentru-documente.html",
+   "dest": "https://mindblower.ro/set-cadou-femei-christmas-joy.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 56.9,
+   "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fscurgator-vase-pe-doua-nivele-cu-suport-tacamuri.html": {
-   "nume": "Scurgator vase pe doua nivele cu suport tacamuri",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fmoara-de-vant-metalica.html": {
+   "nume": "Moara de vant metalica",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/scurgator-vase-pe-doua-nivele-cu-suport-tacamuri.html",
+   "dest": "https://mindblower.ro/moara-de-vant-metalica.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 121.0,
+   "pret": 88.0,
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=RBkAATNib4Ss&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
-   "nume": "Masa interactiva de desen pentru copii cu model dinozaur, Alb",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=ZqSWnqkz405R&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Mousepad ergonomic, Nor Verde inchis",
    "unde": [
     "ideile de azi"
    ],
@@ -269,8 +289,8 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=p0AAP291UAy8&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
-   "nume": "Set Dino Blasters, 100% Activare prin Saritura, Rachete din Spuma pentru Copii 3",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=LbZsDG015K-R&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Perie Ionica pentru Indreptat si Ondulat Parul, Wireless, Placute Ceramice, Roz",
    "unde": [
     "ideile de azi"
    ],
@@ -279,8 +299,8 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=7be65157f&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Set pentru jucatori - Cana ,suport cana si brelocuri",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=XiyC6CTa8Z2X&aff_code=3dece1a07&campaign_unique=0099d91f4": {
+   "nume": "Set 3 lumanari LED, alb cald intermitent, efect flacara, aranjament decorativ, sticla",
    "unde": [
     "ideile de azi"
    ],
@@ -289,28 +309,8 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=k1YQpuvtS-Cu&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Set Cadou pentru pasionatul de muzica- Agenda +Set scris + Cana",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=NSaCtkBigkfz&aff_code=3dece1a07&campaign_unique=0099d91f4": {
-   "nume": "Bec LED E27 pentru ghirlande, alb cald, 2W, 140lm, IP20, set 10 bucati",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=C3ehlf9ZsqDW&aff_code=3dece1a07&campaign_unique=0099d91f4": {
-   "nume": "Set far si stop pentru bicicleta, lumina LED, 4 moduri iluminare, microUSB, IPX7,1500mAh",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=wlzoL_z_eaXv&aff_code=3dece1a07&campaign_unique=0099d91f4": {
+   "nume": "Difuzor aromaterapie cu ultrasunete si lumina LED, 7 culori, 10W, 25 ml/h, 200 ml, 3 uleiuri incluse",
    "unde": [
     "ideile de azi"
    ],
@@ -326,10 +326,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/idei-haioase-de-cadou/clopo%C8%9Bel-de-mas%C4%83-ring-for-success-cheam%C4%83-succesul-la-tine-pe-birou.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 39.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-copii%2Fpusculita-travel-fund-15-cm.html": {
@@ -365,10 +364,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/idei-haioase-de-cadou/pahar-shot-uri-eprubet%C4%83.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 32.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fidei-haioase-de-cadou%2Fposter-razbuibil-100-filme-de-neratat.html": {
@@ -378,10 +376,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/idei-haioase-de-cadou/poster-razbuibil-100-filme-de-neratat.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 38.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fidei-haioase-de-cadou%2Fposter-razuibil-100-de-zile-de-fitness.html": {
@@ -420,7 +417,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 35.0,
+   "pret": 29.75,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fidei-haioase-de-cadou%2Fcarti-de-joc-jumbo-poker-xxl.html": {
@@ -469,10 +466,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-haioase-pentru-barbati/halba-de-bere-ring-for-a-beer.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 44.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-haioase-pentru-barbati%2Fhalba-de-bere-skull.html": {
@@ -482,10 +478,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-haioase-pentru-barbati/halba-de-bere-skull.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 37.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://l.profitshare.ro/l/17309374": {
@@ -585,10 +580,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-haioase/perna-cu-3-buzunare-offline.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 65.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-de-craciun%2Fpahar-de-gin-spin-for-a-gin.html": {
@@ -624,9 +618,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/idei-haioase-de-cadou/set-golf-pentru-toaleta.html",
-   "cod": 200,
-   "stare": "stoc",
-   "motiv": "stoc epuizat",
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://l.profitshare.ro/l/17309357": {
@@ -639,7 +633,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 58.0,
+   "pret": 49.3,
    "zile_eroare": 0
   },
   "https://l.profitshare.ro/l/17309364": {
@@ -652,7 +646,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 69.99,
+   "pret": 59.49,
    "zile_eroare": 0
   },
   "https://l.profitshare.ro/l/17820881": {
@@ -665,7 +659,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 91.0,
+   "pret": 72.8,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-copii%2Fjoc-x-si-o-din-metal.html": {
@@ -688,10 +682,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-pentru-copii/joc-de-petrecere-tik-tok-ring-toss-include-2-pahare.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 99.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=07b5f0fed&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fboardgame%2Fjoc-dobble-2274224524": {
@@ -713,10 +706,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/jocuri-de-baut/joc-de-baut-shoturi-pong.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 54.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://l.profitshare.ro/l/17309367": {
@@ -803,10 +795,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-de-craciun/set-2-pahare-%C8%99ampanie-elegante-love.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 69.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=0099d91f4&redirect_to=https%3A%2F%2Fwww.glowmania.ro%2Flampi-de-veghe-si-proiectoare%2F27497-proiector-galaxie-cu-led-timer-rotatie-360-grade-12-diapozitive-reglare-viteza-si-focalizare-usb-fsi18002.html": {
@@ -858,7 +849,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 124.9,
+   "pret": 106.17,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=07b5f0fed&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fboardgame%2Fjoc-dixit-1423666865": {
@@ -880,9 +871,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-de-craciun/set-cadou-gentleman-cu-tav%C4%83-pentru-whisky-%C8%99i-trabuc.html",
-   "cod": 200,
-   "stare": "stoc",
-   "motiv": "stoc epuizat",
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-barbati%2Fset-pix-stilou-din-lemn.html": {
@@ -918,9 +909,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-de-craciun/set-cadou-pentru-me%C8%99ter-handyman-hero.html",
-   "cod": 200,
-   "stare": "stoc",
-   "motiv": "stoc epuizat",
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-de-craciun%2Fwhisky-lovers.html": {
@@ -970,9 +961,8 @@
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-de-craciun/set-pentru-gamer-can%C4%83-suport-pentru-can%C4%83-%C8%99i-breloc-%C3%AEn-form%C4%83-de-controller-%C3%AEntr-o-hus%C4%83-neagr%C4%83-elegant%C4%83.html",
    "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 150.0,
+   "stare": "stoc",
+   "motiv": "stoc epuizat",
    "zile_eroare": 0
   },
   "https://l.profitshare.ro/l/17309373": {
@@ -1008,23 +998,22 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-de-craciun/calendar-magnetic.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 193.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   }
  },
  "feed": {
-  "Mindblower.ro": 565,
+  "Mindblower.ro": 537,
   "Giftspot.ro": 383,
-  "carturesti.ro": 28900,
-  "3gifts.ro": 1499,
+  "carturesti.ro": 28797,
+  "3gifts.ro": 1494,
   "sabon.ro": 378,
-  "teilor.ro": 12370,
-  "timebox.ro": 1291,
-  "glowmania.ro": 3242,
-  "Watch24.ro": 23,
+  "teilor.ro": 12365,
+  "timebox.ro": 1314,
+  "glowmania.ro": 3276,
+  "Watch24.ro": 30,
   "Hotpick.ro": 669,
   "Startdecor.ro": 2922
  }

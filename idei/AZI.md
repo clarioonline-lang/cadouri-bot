@@ -1,22 +1,22 @@
-# Idei de cadouri - 2026-12-17
-10 produse alese din 52253 (pret 30-200 lei).
+# Idei de cadouri - 2026-12-18
+10 produse alese din 52165 (pret 30-200 lei).
 
 ---
 
-## 1. Ghiveci si suport de instrumente de scris din beton | Kikkerland
-**64 lei** · **-65%** · carturesti.ro  · Papetarie, birotica
+## 1. Ceasca - Visage Arty - Modele diferite | Sema Design
+**58 lei** · **-35%** · carturesti.ro  · Ceai & accesorii
 
-![poza](https://product-images.dc5.ro/0612615075559-2950854.jpg)
+![poza](https://product-images.dc5.ro/1329476146-1.jpeg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=EiGFgh2kl-vQ&aff_code=3dece1a07&campaign_unique=07b5f0fed
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=N7WiOH4jSEOj&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
-Pentru cine are deja tot 😄
+Idee de cadou care chiar se folosește 👇
 
-Ghiveci si suport de instrumente de scris din beton | Kikkerland
-Acum la 64 lei (redus cu 65% de la 184 lei).
+Ceasca - Visage Arty - Modele diferite | Sema Design
+Acum la 58 lei (redus cu 35% de la 89 lei).
 
 Link în bio 🔗
 
@@ -25,20 +25,20 @@ Link în bio 🔗
 
 ---
 
-## 2. Set creativ cu pixeli - Dinozauri | Auzou
-**54 lei** · **-50%** · carturesti.ro  · Jocuri si Jucarii
+## 2. Cadou pentru Pompier - Agenda personalizata + cana
+**90 lei** · 3gifts.ro  · Cadouri evenimente
 
-![poza](https://cdn.dc5.ro/img-prod/3294199016-0.jpeg)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cadou-pentru-asistenta-medicala-agenda-personalizata-set-scris-copie-030981.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=a5d1c42ca&aff_code=3dece1a07&campaign_unique=07b5f0fed
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=85d93b95d&aff_code=3dece1a07&campaign_unique=d7287555a
 
 **Caption propus:**
 
 ```
-Cadou sub radar, efect garantat ✨
+Idee de cadou care chiar se folosește 👇
 
-Set creativ cu pixeli - Dinozauri | Auzou
-Acum la 54 lei (redus cu 50% de la 109 lei).
+Cadou pentru Pompier - Agenda personalizata + cana
+Costă 90 lei.
 
 Link în bio 🔗
 
@@ -47,130 +47,20 @@ Link în bio 🔗
 
 ---
 
-## 3. Portofel de Calatorie pentru Documente
-**57 lei** · **-50%** · Mindblower.ro · cadouri secret santa
+## 3. Cadou pentru Pescar - Agenda personalizata + cana
+**90 lei** · 3gifts.ro  · Cadouri evenimente
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/portofel-de-calatorie-pentru-documente-899249.png)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cadou-pentru-pompier-agenda-personalizata-cana-copie-254392.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fportofel-de-calatorie-pentru-documente.html
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Portofel de Calatorie pentru Documente
-Acum la 57 lei (redus cu 50% de la 114 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 4. Scurgator vase pe doua nivele cu suport tacamuri
-**121 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
-
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/scurgator-vase-pe-doua-nivele-cu-suport-tacamuri-109113.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fscurgator-vase-pe-doua-nivele-cu-suport-tacamuri.html
-
-**Caption propus:**
-
-```
-Cadou sub radar, efect garantat ✨
-
-Scurgator vase pe doua nivele cu suport tacamuri
-Acum la 121 lei (redus cu 50% de la 242 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 5. Masa interactiva de desen pentru copii cu model dinozaur, Alb
-**90 lei** · **-57%** · timebox.ro · Toys & Games > Toys > Art & Drawing Toys > Toy Drawing Tablets
-
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/masa-interactiva-de-desen-pentru-copii-GS-742-M1-1_76e86ed7-63ba-41f1-8aa7-ac89946d6282.jpg?v=1792674542)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=RBkAATNib4Ss&aff_code=3dece1a07&campaign_unique=58a5c4d0e
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Masa interactiva de desen pentru copii cu model dinozaur, Alb
-Acum la 90 lei (redus cu 57% de la 210 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 6. Set Dino Blasters, 100% Activare prin Saritura, Rachete din Spuma pentru Copii 3
-**62 lei** · **-44%** · timebox.ro · Toys & Games > Toys > Toy Weapons & Gadgets
-
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/jucarie-GS-473-M1-1.webp?v=1785765242)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=p0AAP291UAy8&aff_code=3dece1a07&campaign_unique=58a5c4d0e
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Set Dino Blasters, 100% Activare prin Saritura, Rachete din Spuma pentru Copii 3
-Acum la 62 lei (redus cu 44% de la 110 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 7. Set pentru jucatori - Cana ,suport cana si brelocuri
-**110 lei** · 3gifts.ro  · Cadouri evenimente
-
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-pentru-jucatori-cana-suport-cana-si-brelocuri-906843.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=7be65157f&aff_code=3dece1a07&campaign_unique=d7287555a
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Set pentru jucatori - Cana ,suport cana si brelocuri
-Costă 110 lei.
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 8. Set Cadou pentru pasionatul de muzica- Agenda +Set scris + Cana
-**180 lei** · 3gifts.ro  · Cadouri personalizate
-
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-cadou-pentru-avocat-agenda-set-scris-cana-copie-276323.png)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=k1YQpuvtS-Cu&aff_code=3dece1a07&campaign_unique=d7287555a
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=ac3eef12a&aff_code=3dece1a07&campaign_unique=d7287555a
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Set Cadou pentru pasionatul de muzica- Agenda +Set scris + Cana
-Costă 180 lei.
+Cadou pentru Pescar - Agenda personalizata + cana
+Costă 90 lei.
 
 Link în bio 🔗
 
@@ -179,20 +69,64 @@ Link în bio 🔗
 
 ---
 
-## 9. Bec LED E27 pentru ghirlande, alb cald, 2W, 140lm, IP20, set 10 bucati
-**99 lei** · glowmania.ro · Iluminat > Becuri decorative cu LED
+## 4. Set carti de joc - Bridge & Canasta | D-Toys
+**35 lei** · carturesti.ro  · Board games
 
-![poza](https://www.glowmania.ro/100002-large_default/bec-led-e27-pentru-ghirlande-alb-cald-2w-140lm-ip20-set-10-bucati.jpg)
+![poza](https://product-images.dc5.ro/3181699943-1.jpeg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=NSaCtkBigkfz&aff_code=3dece1a07&campaign_unique=0099d91f4
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=03cf8905d&aff_code=3dece1a07&campaign_unique=07b5f0fed
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Set carti de joc - Bridge & Canasta | D-Toys
+Costă 35 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 5. Set cadou femei, Christmas Joy
+**174 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
+
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-cadou-femei-christmas-joy-587242.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-femei-christmas-joy.html
+
+**Caption propus:**
+
+```
+Cadou sub radar, efect garantat ✨
+
+Set cadou femei, Christmas Joy
+Acum la 174 lei (redus cu 50% de la 347 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 6. Moara de vant metalica
+**88 lei** · **-56%** · Mindblower.ro · Top 100 Cadouri
+
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/moara-de-vant-metalica-266241.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fmoara-de-vant-metalica.html
 
 **Caption propus:**
 
 ```
 Pentru cine are deja tot 😄
 
-Bec LED E27 pentru ghirlande, alb cald, 2W, 140lm, IP20, set 10 bucati
-Costă 99 lei.
+Moara de vant metalica
+Acum la 88 lei (redus cu 56% de la 199 lei).
 
 Link în bio 🔗
 
@@ -201,20 +135,86 @@ Link în bio 🔗
 
 ---
 
-## 10. Set far si stop pentru bicicleta, lumina LED, 4 moduri iluminare, microUSB, IPX7,1500mAh
-**125 lei** · glowmania.ro · Biciclete si Accesorii Biciclete > Accesorii Bicicleta > Lumini bicicleta: faruri si stopuri led, lumini de siguranta si pentru spite
+## 7. Mousepad ergonomic, Nor Verde inchis
+**70 lei** · **-52%** · timebox.ro · Electronics > Electronics Accessories > Computer Accessories > Mouse Pads
 
-![poza](https://www.glowmania.ro/101928-large_default/set-far-si-stop-pentru-bicicleta-lumina-led-4-moduri-iluminare-microusb-ipx71500mah.jpg)
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/1705679864-Mousepad-ergonomic-cu-spuma-cu-memorie-pentru-sustinere-incheietura-mana-baza-anti-derapanta-18.jpg?v=1759839030)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=C3ehlf9ZsqDW&aff_code=3dece1a07&campaign_unique=0099d91f4
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=ZqSWnqkz405R&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Mousepad ergonomic, Nor Verde inchis
+Acum la 70 lei (redus cu 52% de la 145 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 8. Perie Ionica pentru Indreptat si Ondulat Parul, Wireless, Placute Ceramice, Roz
+**95 lei** · **-55%** · timebox.ro · Home & Garden > Household Appliances > Laundry Appliances > Irons & Ironing Systems > Irons
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/GS-768-ROZ_-perie_de_par_3_in_1_cadou_femei.jpg?v=1770561859)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=LbZsDG015K-R&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+
+**Caption propus:**
+
+```
+Cadou sub radar, efect garantat ✨
+
+Perie Ionica pentru Indreptat si Ondulat Parul, Wireless, Placute Ceramice, Roz
+Acum la 95 lei (redus cu 55% de la 210 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 9. Set 3 lumanari LED, alb cald intermitent, efect flacara, aranjament decorativ, sticla
+**68 lei** · glowmania.ro · Iluminat > Lumanari LED - Lumanari Electrice
+
+![poza](https://www.glowmania.ro/78391-large_default/set-3-lumanari-led-alb-cald-intermitent-efect-flacara-aranjament-decorativ-sticla.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=XiyC6CTa8Z2X&aff_code=3dece1a07&campaign_unique=0099d91f4
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Set 3 lumanari LED, alb cald intermitent, efect flacara, aranjament decorativ, sticla
+Costă 68 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 10. Difuzor aromaterapie cu ultrasunete si lumina LED, 7 culori, 10W, 25 ml/h, 200 ml, 3 uleiuri incluse
+**102 lei** · glowmania.ro · Casa si Gradina > Aromaterapie si Wellness
+
+![poza](https://www.glowmania.ro/187255-large_default/difuzor-aromaterapie-cu-ultrasunete-si-lumina-led-7-culori-10w-25-mlh-200-ml-3-uleiuri-incluse.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=wlzoL_z_eaXv&aff_code=3dece1a07&campaign_unique=0099d91f4
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Set far si stop pentru bicicleta, lumina LED, 4 moduri iluminare, microUSB, IPX7,1500mAh
-Costă 125 lei.
+Difuzor aromaterapie cu ultrasunete si lumina LED, 7 culori, 10W, 25 ml/h, 200 ml, 3 uleiuri incluse
+Costă 102 lei.
 
 Link în bio 🔗
 

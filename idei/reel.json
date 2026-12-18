@@ -1,19 +1,31 @@
 {
-  "data": "2026-12-17",
-  "format": "ghiceste",
+  "data": "2026-12-18",
+  "format": "lista",
   "fisier": "imagini/reel.mp4",
-  "muzica": "tinsel_town.m4a",
-  "voce": "Ghicește cât costă. Scrie în comentarii, apoi uită-te până la final.",
-  "text_facebook": "Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!\n🎄 Mai sunt 8 zile până la Crăciun\n📢 #publicitate · conține linkuri de afiliere\n\n🎁 Ghiveci si suport de instrumente de scris din beton | Kikkerland\n💸 Răspunsul: 64 lei în loc de 183 lei (-65%)\n\n🔔 Urmărește-ne: în fiecare zi, până pe 24, 3 cadouri noi sub buget.\n🚚 Comandă până pe 18 decembrie, ca să ajungă sigur sub brad.\n\n🔗 Linkurile directe sunt în primul comentariu 👇 (sau scrie CADOU și ți le trimitem pe Messenger 📩)\nToate cele 10 idei de azi sunt și pe site-ul din profilul paginii.\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #afiliere",
-  "text_instagram": "Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!\n🎄 Mai sunt 8 zile până la Crăciun\n📢 #publicitate · conține linkuri de afiliere\n\n🎁 Ghiveci si suport de instrumente de scris din beton | Kikkerland\n💸 Răspunsul: 64 lei în loc de 183 lei (-65%)\n\n🔔 Urmărește-ne: în fiecare zi, până pe 24, 3 cadouri noi sub buget.\n🚚 Comandă până pe 18 decembrie, ca să ajungă sigur sub brad.\n\n🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.\nSalvează Reel-ul ca să-l ai la îndemână 📌\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #cadou #romania #afiliere",
+  "muzica": "christmas_medley.m4a",
+  "voce": "Arată a 200 de lei. Dar costă mult mai puțin. Și mai am două idei.",
+  "text_facebook": "Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁\n🎄 Mai sunt 7 zile până la Crăciun\n📢 #publicitate · conține linkuri de afiliere\n\n1️⃣ Mousepad ergonomic – 70 lei (în loc de 146 lei)\n2️⃣ Perie Ionica pentru Indreptat si Ondulat Parul – 95 lei (în loc de 211 lei)\n3️⃣ Moara de vant metalica – 88 lei (în loc de 200 lei)\n\n🔔 Urmărește-ne: în fiecare zi, până pe 24, 3 cadouri noi sub buget.\n🚚 Comandă până pe 18 decembrie, ca să ajungă sigur sub brad.\n\n🔗 Linkurile directe sunt în primul comentariu 👇 (sau scrie CADOU și ți le trimitem pe Messenger 📩)\nToate cele 10 idei de azi sunt și pe site-ul din profilul paginii.\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #afiliere",
+  "text_instagram": "Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁\n🎄 Mai sunt 7 zile până la Crăciun\n📢 #publicitate · conține linkuri de afiliere\n\n1️⃣ Mousepad ergonomic – 70 lei (în loc de 146 lei)\n2️⃣ Perie Ionica pentru Indreptat si Ondulat Parul – 95 lei (în loc de 211 lei)\n3️⃣ Moara de vant metalica – 88 lei (în loc de 200 lei)\n\n🔔 Urmărește-ne: în fiecare zi, până pe 24, 3 cadouri noi sub buget.\n🚚 Comandă până pe 18 decembrie, ca să ajungă sigur sub brad.\n\n🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.\nSalvează Reel-ul ca să-l ai la îndemână 📌\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #cadou #romania #afiliere",
   "produse": [
-    "Ghiveci si suport de instrumente de scris din beton | Kikkerland"
+    "Mousepad ergonomic, Nor Verde inchis",
+    "Perie Ionica pentru Indreptat si Ondulat Parul, Wireless, Placute Ceramice, Roz",
+    "Moara de vant metalica"
   ],
   "linkuri": [
     {
-      "nume": "Ghiveci si suport de instrumente de scris din beton | Kikkerland",
-      "pret": 64,
-      "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=EiGFgh2kl-vQ&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+      "nume": "Mousepad ergonomic, Nor Verde inchis",
+      "pret": 70,
+      "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=ZqSWnqkz405R&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+    },
+    {
+      "nume": "Perie Ionica pentru Indreptat si Ondulat Parul, Wireless, Placute Ceramice, Roz",
+      "pret": 95,
+      "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=LbZsDG015K-R&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+    },
+    {
+      "nume": "Moara de vant metalica",
+      "pret": 88,
+      "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fmoara-de-vant-metalica.html"
     }
   ]
 }

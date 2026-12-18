@@ -1,108 +1,98 @@
 {
- "data": "2026-12-17",
+ "data": "2026-12-18",
  "tema": {
-  "cheie": "ea200",
-  "kicker": "Băieți, salvați asta",
-  "titlu": "cadouri pentru ea sub 200 de lei",
-  "nu": [
-   "barbat",
-   "barba",
-   "pentru el",
-   "baieti",
-   "whisky",
-   "bere",
-   "tata",
-   "aftershave",
-   "brichet"
-  ],
+  "cheie": "redus",
+  "kicker": "Salvează până nu se termină",
+  "titlu": "cadouri reduse la jumătate de preț",
   "pret": [
-   60,
+   30,
    200
   ],
-  "tag": "#cadouripentruea"
+  "discount": 40,
+  "tag": "#reduceri"
  },
  "parte": 2,
  "produse": [
   {
-   "nume": "Ceas dama Geneva Contessa, Quartz, Afisaj Data, Auriu",
-   "nume_scurt": "Ceas dama Geneva Contessa",
+   "nume": "Decoratiune din lemn cu LED pentru Craciun",
+   "nume_scurt": "Decoratiune din lemn cu LED pentru Craciun",
+   "pret": 44.9,
+   "pret_vechi": 121.0,
+   "discount": 63,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/decoratiune-din-lemn-cu-led-pentru-craciun-344216.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fdecoratiune-din-lemn-cu-led-pentru-craciun.html"
+  },
+  {
+   "nume": "Incarcator Retea Timebox, 3 Porturi, 30W, 1 x Type-C, 1 x USB, Alb",
+   "nume_scurt": "Incarcator Retea Timebox",
+   "pret": 48.99,
+   "pret_vechi": 104.99,
+   "discount": 53,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/img_08.jpg?v=1782989796",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=rmpCQw4M9WLe&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+  },
+  {
+   "nume": "Set cadou pentru vin cu 4 accesorii, in cutie din lemn",
+   "nume_scurt": "Set cadou pentru vin cu 4 accesorii",
+   "pret": 64.51,
+   "pret_vechi": 129.0,
+   "discount": 50,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cutie-cadou-4-accesorii-vin-286928.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-cadou-4-accesorii-vin.html"
+  },
+  {
+   "nume": "Ceas dama Quartz, Geneva Crystal RoseGold",
+   "nume_scurt": "Ceas dama Quartz",
    "pret": 68.99,
    "pret_vechi": 120.0,
    "discount": 43,
-   "imagine": "https://www.watch24.ro/images/products/img1/2201/full/ceas-dama-geneva-geneva-contessa-auriu-331.jpeg",
+   "imagine": "https://www.watch24.ro/images/products/img1/2290/full/ceas-dama-geneva-crystal-aramiu-4520.jpeg",
    "magazin": "Watch24.ro",
-   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2201-ceas-dama-geneva-contessa-quartz-afisaj-data-auriu%2F"
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2290-ceas-dama-quartz-geneva-crystal-rosegold%2F"
   },
   {
-   "nume": "Lumanare parfumata - Santorini Candle - Cliff & Hinoki Wood | Paddywax",
-   "nume_scurt": "Lumanare parfumata",
-   "pret": 69.5,
-   "pret_vechi": 139.0,
-   "discount": 50,
-   "imagine": "https://product-images.dc5.ro/1691650051-0.jpeg",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=qLe4JuLAs9Gf&aff_code=3dece1a07&campaign_unique=07b5f0fed"
-  },
-  {
-   "nume": "Set 4 lumanari - Red & Terracotta | Paddywax",
-   "nume_scurt": "Set 4 lumanari",
-   "pret": 70.0,
-   "pret_vechi": 140.0,
-   "discount": 50,
-   "imagine": "https://product-images.dc5.ro/2318576295-0.jpeg",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=H2tEincBDobl&aff_code=3dece1a07&campaign_unique=07b5f0fed"
-  },
-  {
-   "nume": "Sfesnic decorativ de Advent cu 7 lumanari LED, lumina calda si conuri decorative, alb",
-   "nume_scurt": "Sfesnic decorativ de Advent cu 7 lumanari LED",
-   "pret": 74.99,
-   "pret_vechi": 87.99,
-   "discount": 15,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/sfesnic-decorativ-de-advent-cu-7-CL-0859-1_1e49cc12-eb8e-4e2f-afb9-4c8b2956ef11.png?v=1796720117",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=5pFlDqTYAMiM&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
-  },
-  {
-   "nume": "Set educational - World of Discovery - Saving Planet Earth | North Parade Publishing",
-   "nume_scurt": "Set educational",
-   "pret": 79.5,
-   "pret_vechi": 159.0,
-   "discount": 50,
-   "imagine": "https://product-images.dc5.ro/3064088548-0.png",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=PcXWnZWqQjY3&aff_code=3dece1a07&campaign_unique=07b5f0fed"
-  },
-  {
-   "nume": "Colier Purificator Aer Negru",
-   "nume_scurt": "Colier Purificator Aer Negru",
-   "pret": 84.91,
-   "pret_vechi": 179.0,
-   "discount": 53,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/colier-purificator-aer-negru-246278.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcolier-purificator-aer-negru.html"
-  },
-  {
-   "nume": "Ceas dama Quartz Q&Q FASHION F531J003Y",
-   "nume_scurt": "Ceas dama Quartz Q&Q FASHION F531J003Y",
+   "nume": "Ceas dama Quartz EXCELLANC Bicolor, Bratara Elastica",
+   "nume_scurt": "Ceas dama Quartz EXCELLANC Bicolor",
    "pret": 99.0,
-   "pret_vechi": 220.0,
-   "discount": 55,
-   "imagine": "https://www.watch24.ro/images/products/img1/5458/full/ceas-dama-q-q-f531j003y-5588.jpeg",
+   "pret_vechi": 180.0,
+   "discount": 45,
+   "imagine": "https://www.watch24.ro/images/products/img1/6391/full/ceas-dama-excellanc-1700036-002-8098.jpg",
    "magazin": "Watch24.ro",
-   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fq-q%2F5458-ceas-dama-quartz-q-q-fashion-f531j003y%2F"
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fexcellanc%2F6391-ceas-dama-quartz-excellanc-bicolor-bratara-elastica%2F"
   },
   {
-   "nume": "Bratara Purificator aer Clear Air Alba",
-   "nume_scurt": "Bratara Purificator aer Clear Air Alba",
-   "pret": 100.9,
-   "pret_vechi": 219.0,
-   "discount": 54,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/bratara-purificator-aer-clear-air-alba-325222.jpg",
+   "nume": "Set 3 sertare glisante soft close, extragere totala",
+   "nume_scurt": "Set 3 sertare glisante soft close",
+   "pret": 114.9,
+   "pret_vechi": 299.0,
+   "discount": 62,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-3-sertare-glisante-soft-close-extragere-totala-074682.png",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fbratara-purificator-aer-clear-air-alba.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-3-sertare-glisante-soft-close-extragere-totala.html"
+  },
+  {
+   "nume": "Lampa decorativa - Super Mini Alice Mushroom - White Ash | Gingko",
+   "nume_scurt": "Lampa decorativa",
+   "pret": 119.5,
+   "pret_vechi": 239.0,
+   "discount": 50,
+   "imagine": "https://product-images.dc5.ro/3196216230-1.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=Gj8Q0X_oJS-S&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "Lampa pliabila - Velvet Accordion - Blue Geometric  | Gingko",
+   "nume_scurt": "Lampa pliabila",
+   "pret": 134.0,
+   "pret_vechi": 335.0,
+   "discount": 60,
+   "imagine": "https://product-images.dc5.ro/1781474488-1.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=0Xbr84dBfxtu&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   }
  ],
- "text": "Băieți, salvați asta 📌 8 cadouri pentru ea sub 200 de lei (Partea 2)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Ceas dama Geneva Contessa – 69 lei\n2. Lumanare parfumata – 70 lei\n3. Set 4 lumanari – 70 lei\n4. Sfesnic decorativ de Advent cu 7 lumanari LED – 75 lei\n5. Set educational – 80 lei\n6. Colier Purificator Aer Negru – 85 lei\n7. Ceas dama Quartz Q&Q FASHION F531J003Y – 99 lei\n8. Bratara Purificator aer Clear Air Alba – 101 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Salvează până nu se termină 📌 8 cadouri reduse la jumătate de preț (Partea 2)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Decoratiune din lemn cu LED pentru Craciun – 45 lei\n2. Incarcator Retea Timebox – 49 lei\n3. Set cadou pentru vin cu 4 accesorii – 65 lei\n4. Ceas dama Quartz – 69 lei\n5. Ceas dama Quartz EXCELLANC Bicolor – 99 lei\n6. Set 3 sertare glisante soft close – 115 lei\n7. Lampa decorativa – 120 lei\n8. Lampa pliabila – 134 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#reduceri #ideidecadouri #cadouricraciun #cadouripebuget"
 }

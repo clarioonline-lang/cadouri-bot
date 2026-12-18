@@ -1,10 +1,8 @@
-# Postare Facebook – 2026-12-17
+# Postare Facebook – 2026-12-18
 
-## ⚠️ Linkuri de verificat (3)
+## ⚠️ Linkuri de verificat (1)
 
-- Set golf pentru toaleta – stoc epuizat (în: listele Systeme)
-- Set cadou gentleman cu tavă pentru whisky și trabuc – stoc epuizat (în: listele Systeme)
-- Set cadou pentru meșter handyman hero – stoc epuizat (în: listele Systeme)
+- Set pentru gamer cană suport pentru cană și breloc în formă de controller într o husă neagră elegantă – stoc epuizat (în: listele Systeme)
 
 Detalii: idei/linkuri.md
 
@@ -13,20 +11,20 @@ Detalii: idei/linkuri.md
 
 ## Produsul ales
 
-**Ghiveci si suport de instrumente de scris din beton | Kikkerland** · 64 lei · -65% · carturesti.ro
+**Moara de vant metalica** · 88 lei · -56% · Mindblower.ro
 
-![poza](https://product-images.dc5.ro/0612615075559-2950854.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/moara-de-vant-metalica-266241.jpg)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-🎄 Mai sunt 8 zile până la Crăciun!
+🎄 Mai sunt 7 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Ghiveci si suport de instrumente de scris din beton | Kikkerland
-💸 64 lei în loc de ~183 lei (-65%)
+🎁 Moara de vant metalica
+💸 88 lei în loc de ~200 lei (-56%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -39,16 +37,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Ghiveci si suport de instrumente de scris din beton | Kikkerland – 64 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=EiGFgh2kl-vQ&aff_code=3dece1a07&campaign_unique=07b5f0fed
+• Moara de vant metalica – 88 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fmoara-de-vant-metalica.html
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Masa interactiva de desen pentru copii cu model dinozaur, Alb** · 90 lei · -57%
+**Perie Ionica pentru Indreptat si Ondulat Parul, Wireless, Placute Ceramice, Roz** · 95 lei · -55%
 
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=RBkAATNib4Ss&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=LbZsDG015K-R&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -62,11 +60,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-🎄 Mai sunt 8 zile până la Crăciun!
+🎄 Mai sunt 7 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Ghiveci si suport de instrumente de scris din beton | Kikkerland
-💸 64 lei în loc de ~183 lei (-65%)
+🎁 Moara de vant metalica
+💸 88 lei în loc de ~200 lei (-56%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -82,11 +80,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!
+Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Ghiveci si suport de instrumente de scris din beton | Kikkerland
-💸 Răspunsul: 64 lei în loc de 183 lei (-65%)
+1️⃣ Mousepad ergonomic – 70 lei (în loc de 146 lei)
+2️⃣ Perie Ionica pentru Indreptat si Ondulat Parul – 95 lei (în loc de 211 lei)
+3️⃣ Moara de vant metalica – 88 lei (în loc de 200 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -102,22 +101,22 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Băieți, salvați asta 📌 8 cadouri pentru ea sub 200 de lei (Partea 2)
+Salvează până nu se termină 📌 8 cadouri reduse la jumătate de preț (Partea 2)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Ceas dama Geneva Contessa – 69 lei
-2. Lumanare parfumata – 70 lei
-3. Set 4 lumanari – 70 lei
-4. Sfesnic decorativ de Advent cu 7 lumanari LED – 75 lei
-5. Set educational – 80 lei
-6. Colier Purificator Aer Negru – 85 lei
-7. Ceas dama Quartz Q&Q FASHION F531J003Y – 99 lei
-8. Bratara Purificator aer Clear Air Alba – 101 lei
+1. Decoratiune din lemn cu LED pentru Craciun – 45 lei
+2. Incarcator Retea Timebox – 49 lei
+3. Set cadou pentru vin cu 4 accesorii – 65 lei
+4. Ceas dama Quartz – 69 lei
+5. Ceas dama Quartz EXCELLANC Bicolor – 99 lei
+6. Set 3 sertare glisante soft close – 115 lei
+7. Lampa decorativa – 120 lei
+8. Lampa pliabila – 134 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 
-#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget
+#reduceri #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.
