@@ -1,8 +1,8 @@
-# Postare Facebook – 2026-12-18
+# Postare Facebook – 2026-12-19
 
 ## ⚠️ Linkuri de verificat (1)
 
-- Set pentru gamer cană suport pentru cană și breloc în formă de controller într o husă neagră elegantă – stoc epuizat (în: listele Systeme)
+- Casca de baut bere – stoc epuizat (în: listele Systeme)
 
 Detalii: idei/linkuri.md
 
@@ -11,20 +11,20 @@ Detalii: idei/linkuri.md
 
 ## Produsul ales
 
-**Moara de vant metalica** · 88 lei · -56% · Mindblower.ro
+**Triggere gaming pentru telefon, tableta, Fortnite, Call of duty - Negru inchis** · 37 lei · -54% · timebox.ro
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/moara-de-vant-metalica-266241.jpg)
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/triggere-gaming-pentru-telefon-tableta-fortnite-GS-190-M2-1.webp?v=1792569984)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-🎄 Mai sunt 7 zile până la Crăciun!
+🎄 Mai sunt 6 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Moara de vant metalica
-💸 88 lei în loc de ~200 lei (-56%)
+🎁 Triggere gaming pentru telefon, tableta, Fortnite, Call of duty - Negru inchis
+💸 37 lei în loc de ~80 lei (-54%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -37,16 +37,22 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Moara de vant metalica – 88 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fmoara-de-vant-metalica.html
+• Triggere gaming pentru telefon, tableta, Fortnite, Call of duty - Negru inchis – 37 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=d7ZyiKJSjTK_&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Perie Ionica pentru Indreptat si Ondulat Parul, Wireless, Placute Ceramice, Roz** · 95 lei · -55%
+**Recipient pentru ceai, cafea sau ciocolata | Mount Everest** · 49 lei · -50%
 
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=LbZsDG015K-R&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=32002bfcf&aff_code=3dece1a07&campaign_unique=07b5f0fed
+
+## Postare de interacțiune (opțional, seara, fără produs)
+
+```
+Buget de cadouri anul ăsta: 50, 100 sau 200 lei de persoană? Votează în comentarii 👇
+```
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -60,11 +66,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-🎄 Mai sunt 7 zile până la Crăciun!
+🎄 Mai sunt 6 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Moara de vant metalica
-💸 88 lei în loc de ~200 lei (-56%)
+🎁 Triggere gaming pentru telefon, tableta, Fortnite, Call of duty - Negru inchis
+💸 37 lei în loc de ~80 lei (-54%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -80,12 +86,11 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁
+Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Mousepad ergonomic – 70 lei (în loc de 146 lei)
-2️⃣ Perie Ionica pentru Indreptat si Ondulat Parul – 95 lei (în loc de 211 lei)
-3️⃣ Moara de vant metalica – 88 lei (în loc de 200 lei)
+🎁 Triggere gaming pentru telefon, tableta, Fortnite, Call of duty - Negru inchis
+💸 Răspunsul: 37 lei în loc de 80 lei (-54%)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -101,22 +106,22 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Salvează până nu se termină 📌 8 cadouri reduse la jumătate de preț (Partea 2)
+Fete, salvați asta 📌 8 cadouri pentru el sub 100 de lei (Partea 3)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Decoratiune din lemn cu LED pentru Craciun – 45 lei
-2. Incarcator Retea Timebox – 49 lei
-3. Set cadou pentru vin cu 4 accesorii – 65 lei
-4. Ceas dama Quartz – 69 lei
-5. Ceas dama Quartz EXCELLANC Bicolor – 99 lei
-6. Set 3 sertare glisante soft close – 115 lei
-7. Lampa decorativa – 120 lei
-8. Lampa pliabila – 134 lei
+1. Cana personalizata – 37 lei
+2. Set 2 Chei Multifunctionale Fulg de Nea – 39 lei
+3. Cana personalizata cu text pentru el – 46 lei
+4. Mini lanterna portabila multifunctionala – 50 lei
+5. Recipient pentru cafea din sticla Coffee Time cadoul ideal… – 60 lei
+6. Pahar de bere – 60 lei
+7. Ceas – 66 lei
+8. Ceas – 74 lei
 
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 
-#reduceri #ideidecadouri #cadouricraciun #cadouripebuget
+#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.

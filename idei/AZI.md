@@ -1,66 +1,22 @@
-# Idei de cadouri - 2026-12-18
-10 produse alese din 52165 (pret 30-200 lei).
+# Idei de cadouri - 2026-12-19
+10 produse alese din 51874 (pret 30-200 lei).
 
 ---
 
-## 1. Ceasca - Visage Arty - Modele diferite | Sema Design
-**58 lei** · **-35%** · carturesti.ro  · Ceai & accesorii
+## 1. Recipient pentru ceai, cafea sau ciocolata | Mount Everest
+**49 lei** · **-50%** · carturesti.ro  · Home & Deco
 
-![poza](https://product-images.dc5.ro/1329476146-1.jpeg)
+![poza](https://product-images.dc5.ro/185546-0.jpeg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=N7WiOH4jSEOj&aff_code=3dece1a07&campaign_unique=07b5f0fed
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Ceasca - Visage Arty - Modele diferite | Sema Design
-Acum la 58 lei (redus cu 35% de la 89 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 2. Cadou pentru Pompier - Agenda personalizata + cana
-**90 lei** · 3gifts.ro  · Cadouri evenimente
-
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cadou-pentru-asistenta-medicala-agenda-personalizata-set-scris-copie-030981.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=85d93b95d&aff_code=3dece1a07&campaign_unique=d7287555a
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Cadou pentru Pompier - Agenda personalizata + cana
-Costă 90 lei.
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 3. Cadou pentru Pescar - Agenda personalizata + cana
-**90 lei** · 3gifts.ro  · Cadouri evenimente
-
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cadou-pentru-pompier-agenda-personalizata-cana-copie-254392.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=ac3eef12a&aff_code=3dece1a07&campaign_unique=d7287555a
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=32002bfcf&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Cadou pentru Pescar - Agenda personalizata + cana
-Costă 90 lei.
+Recipient pentru ceai, cafea sau ciocolata | Mount Everest
+Acum la 49 lei (redus cu 50% de la 98 lei).
 
 Link în bio 🔗
 
@@ -69,20 +25,20 @@ Link în bio 🔗
 
 ---
 
-## 4. Set carti de joc - Bridge & Canasta | D-Toys
-**35 lei** · carturesti.ro  · Board games
+## 2. Kit de plantat - Pin, editie de Craciun | Radis et Capucine
+**35 lei** · **-40%** · carturesti.ro  · Home & Deco
 
-![poza](https://product-images.dc5.ro/3181699943-1.jpeg)
+![poza](https://product-images.dc5.ro/2650184298-1.jpeg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=03cf8905d&aff_code=3dece1a07&campaign_unique=07b5f0fed
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=W_hbcmo3uBHn&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
-Idee de cadou care chiar se folosește 👇
+Nu știi ce să-i iei? 🎁
 
-Set carti de joc - Bridge & Canasta | D-Toys
-Costă 35 lei.
+Kit de plantat - Pin, editie de Craciun | Radis et Capucine
+Acum la 35 lei (redus cu 40% de la 58 lei).
 
 Link în bio 🔗
 
@@ -91,20 +47,20 @@ Link în bio 🔗
 
 ---
 
-## 5. Set cadou femei, Christmas Joy
-**174 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
+## 3. Set Cadou Secret Santa pentru Ea
+**99 lei** · **-33%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-cadou-femei-christmas-joy-587242.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-cadou-secret-santa-pentru-ea-183902.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-femei-christmas-joy.html
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-secret-santa-pentru-ea.html
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Set cadou femei, Christmas Joy
-Acum la 174 lei (redus cu 50% de la 347 lei).
+Set Cadou Secret Santa pentru Ea
+Acum la 99 lei (redus cu 33% de la 147 lei).
 
 Link în bio 🔗
 
@@ -113,20 +69,42 @@ Link în bio 🔗
 
 ---
 
-## 6. Moara de vant metalica
-**88 lei** · **-56%** · Mindblower.ro · Top 100 Cadouri
+## 4. Rasnita manuala pentru ierburi aromatice
+**56 lei** · **-35%** · Mindblower.ro · bucatarie
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/moara-de-vant-metalica-266241.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/rasnita-manuala-pentru-ierburi-aromatice-049882.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fmoara-de-vant-metalica.html
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Frasnita-manuala-pentru-ierburi-aromatice.html
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Rasnita manuala pentru ierburi aromatice
+Acum la 56 lei (redus cu 35% de la 86 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 5. Triggere gaming pentru telefon, tableta, Fortnite, Call of duty - Negru inchis
+**37 lei** · **-54%** · timebox.ro · Electronics > Video Game Console Accessories > Portable Game Console Accessories
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/triggere-gaming-pentru-telefon-tableta-fortnite-GS-190-M2-1.webp?v=1792569984)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=d7ZyiKJSjTK_&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 **Caption propus:**
 
 ```
 Pentru cine are deja tot 😄
 
-Moara de vant metalica
-Acum la 88 lei (redus cu 56% de la 199 lei).
+Triggere gaming pentru telefon, tableta, Fortnite, Call of duty - Negru inchis
+Acum la 37 lei (redus cu 54% de la 80 lei).
 
 Link în bio 🔗
 
@@ -135,42 +113,20 @@ Link în bio 🔗
 
 ---
 
-## 7. Mousepad ergonomic, Nor Verde inchis
-**70 lei** · **-52%** · timebox.ro · Electronics > Electronics Accessories > Computer Accessories > Mouse Pads
+## 6. Cooler Laptop Timebox, Ventilator Vacuum pentru Racire Laptop, 3000rpm
+**52 lei** · **-45%** · timebox.ro · Electronics > Video Game Console Accessories > Portable Game Console Accessories
 
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/1705679864-Mousepad-ergonomic-cu-spuma-cu-memorie-pentru-sustinere-incheietura-mana-baza-anti-derapanta-18.jpg?v=1759839030)
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/cooler-laptop-timebox-ventilator-vacuum-pentru-GS-031-NE-1.jpg?v=1792668744)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=ZqSWnqkz405R&aff_code=3dece1a07&campaign_unique=58a5c4d0e
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Mousepad ergonomic, Nor Verde inchis
-Acum la 70 lei (redus cu 52% de la 145 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 8. Perie Ionica pentru Indreptat si Ondulat Parul, Wireless, Placute Ceramice, Roz
-**95 lei** · **-55%** · timebox.ro · Home & Garden > Household Appliances > Laundry Appliances > Irons & Ironing Systems > Irons
-
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/GS-768-ROZ_-perie_de_par_3_in_1_cadou_femei.jpg?v=1770561859)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=LbZsDG015K-R&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=x-ibd8zN9frq&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Perie Ionica pentru Indreptat si Ondulat Parul, Wireless, Placute Ceramice, Roz
-Acum la 95 lei (redus cu 55% de la 210 lei).
+Cooler Laptop Timebox, Ventilator Vacuum pentru Racire Laptop, 3000rpm
+Acum la 52 lei (redus cu 45% de la 95 lei).
 
 Link în bio 🔗
 
@@ -179,20 +135,20 @@ Link în bio 🔗
 
 ---
 
-## 9. Set 3 lumanari LED, alb cald intermitent, efect flacara, aranjament decorativ, sticla
-**68 lei** · glowmania.ro · Iluminat > Lumanari LED - Lumanari Electrice
+## 7. Set 3 Cutii Surpriza   Secret Gift Box     Farsa Perfecta in Miniatura
+**60 lei** · 3gifts.ro  · Cadouri evenimente
 
-![poza](https://www.glowmania.ro/78391-large_default/set-3-lumanari-led-alb-cald-intermitent-efect-flacara-aranjament-decorativ-sticla.jpg)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-3-cutii-surpriza-secret-gift-box-farsa-perfecta-in-miniatura-111350.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=XiyC6CTa8Z2X&aff_code=3dece1a07&campaign_unique=0099d91f4
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=yFdK8MjsHLcR&aff_code=3dece1a07&campaign_unique=d7287555a
 
 **Caption propus:**
 
 ```
-Idee de cadou care chiar se folosește 👇
+Pentru cine are deja tot 😄
 
-Set 3 lumanari LED, alb cald intermitent, efect flacara, aranjament decorativ, sticla
-Costă 68 lei.
+Set 3 Cutii Surpriza   Secret Gift Box     Farsa Perfecta in Miniatura
+Costă 60 lei.
 
 Link în bio 🔗
 
@@ -201,20 +157,64 @@ Link în bio 🔗
 
 ---
 
-## 10. Difuzor aromaterapie cu ultrasunete si lumina LED, 7 culori, 10W, 25 ml/h, 200 ml, 3 uleiuri incluse
-**102 lei** · glowmania.ro · Casa si Gradina > Aromaterapie si Wellness
+## 8. Set pix  in cutie din lemn personalizata - Farmacist
+**99 lei** · 3gifts.ro  · Cadouri evenimente
 
-![poza](https://www.glowmania.ro/187255-large_default/difuzor-aromaterapie-cu-ultrasunete-si-lumina-led-7-culori-10w-25-mlh-200-ml-3-uleiuri-incluse.jpg)
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-pix-in-cutie-din-lemn-personalizata-farmacist-214689.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=wlzoL_z_eaXv&aff_code=3dece1a07&campaign_unique=0099d91f4
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=c5c13599b&aff_code=3dece1a07&campaign_unique=d7287555a
+
+**Caption propus:**
+
+```
+Pentru cine are deja tot 😄
+
+Set pix  in cutie din lemn personalizata - Farmacist
+Costă 99 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 9. Animals Magic Painting Book Usborne
+**36 lei** · **-20%** · Hotpick.ro · Carti
+
+![poza](https://hotpick.ro/image/catalog/gomag/Animals-Magic-Painting-Book-Usborne.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fanimals-magic-painting-book-usborne
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Difuzor aromaterapie cu ultrasunete si lumina LED, 7 culori, 10W, 25 ml/h, 200 ml, 3 uleiuri incluse
-Costă 102 lei.
+Animals Magic Painting Book Usborne
+Acum la 36 lei (redus cu 20% de la 45 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 10. Dinosaur Sounds
+**80 lei** · **-20%** · Hotpick.ro · Carti
+
+![poza](https://hotpick.ro/image/catalog/gomag/Dinosaur-Sounds.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fdinosaur-sounds
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Dinosaur Sounds
+Acum la 80 lei (redus cu 20% de la 100 lei).
 
 Link în bio 🔗
 

@@ -1,98 +1,114 @@
 {
- "data": "2026-12-18",
+ "data": "2026-12-19",
  "tema": {
-  "cheie": "redus",
-  "kicker": "Salvează până nu se termină",
-  "titlu": "cadouri reduse la jumătate de preț",
+  "cheie": "el100",
+  "kicker": "Fete, salvați asta",
+  "titlu": "cadouri pentru el sub 100 de lei",
+  "nu": [
+   "dama",
+   "femei",
+   "bijuter",
+   "cercei",
+   "colier",
+   "ruj",
+   "machiaj",
+   "unghii",
+   "manichiur",
+   "pentru ea",
+   "fete",
+   "iubita",
+   "sotie",
+   "mama",
+   "gnom"
+  ],
   "pret": [
    30,
-   200
+   100
   ],
-  "discount": 40,
-  "tag": "#reduceri"
+  "tag": "#cadouripentruel"
  },
- "parte": 2,
+ "parte": 3,
  "produse": [
   {
-   "nume": "Decoratiune din lemn cu LED pentru Craciun",
-   "nume_scurt": "Decoratiune din lemn cu LED pentru Craciun",
-   "pret": 44.9,
-   "pret_vechi": 121.0,
-   "discount": 63,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/decoratiune-din-lemn-cu-led-pentru-craciun-344216.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fdecoratiune-din-lemn-cu-led-pentru-craciun.html"
+   "nume": "Cana personalizata - Cel mai bun tata",
+   "nume_scurt": "Cana personalizata",
+   "pret": 37.0,
+   "pret_vechi": 37.0,
+   "discount": 0,
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cana-personalizata-cea-mai-buna-mama-copie-2287-1074.jpg",
+   "magazin": "3gifts.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=5dd585b77&aff_code=3dece1a07&campaign_unique=d7287555a"
   },
   {
-   "nume": "Incarcator Retea Timebox, 3 Porturi, 30W, 1 x Type-C, 1 x USB, Alb",
-   "nume_scurt": "Incarcator Retea Timebox",
-   "pret": 48.99,
-   "pret_vechi": 104.99,
-   "discount": 53,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/img_08.jpg?v=1782989796",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=rmpCQw4M9WLe&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
-  },
-  {
-   "nume": "Set cadou pentru vin cu 4 accesorii, in cutie din lemn",
-   "nume_scurt": "Set cadou pentru vin cu 4 accesorii",
-   "pret": 64.51,
-   "pret_vechi": 129.0,
+   "nume": "Set 2 Chei Multifunctionale Fulg de Nea",
+   "nume_scurt": "Set 2 Chei Multifunctionale Fulg de Nea",
+   "pret": 38.9,
+   "pret_vechi": 78.0,
    "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cutie-cadou-4-accesorii-vin-286928.png",
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-2-chei-multifunctionale-fulg-de-nea-223217.png",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-cadou-4-accesorii-vin.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-2-chei-multifunctionale-fulg-de-nea.html"
   },
   {
-   "nume": "Ceas dama Quartz, Geneva Crystal RoseGold",
-   "nume_scurt": "Ceas dama Quartz",
-   "pret": 68.99,
-   "pret_vechi": 120.0,
-   "discount": 43,
-   "imagine": "https://www.watch24.ro/images/products/img1/2290/full/ceas-dama-geneva-crystal-aramiu-4520.jpeg",
-   "magazin": "Watch24.ro",
-   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2290-ceas-dama-quartz-geneva-crystal-rosegold%2F"
+   "nume": "Cana personalizata cu text pentru el - Hot",
+   "nume_scurt": "Cana personalizata cu text pentru el",
+   "pret": 46.0,
+   "pret_vechi": 46.0,
+   "discount": 0,
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cana-personalizata-pentru-el-1920-5000.jpg",
+   "magazin": "3gifts.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=e0dcdca1a&aff_code=3dece1a07&campaign_unique=d7287555a"
   },
   {
-   "nume": "Ceas dama Quartz EXCELLANC Bicolor, Bratara Elastica",
-   "nume_scurt": "Ceas dama Quartz EXCELLANC Bicolor",
-   "pret": 99.0,
-   "pret_vechi": 180.0,
-   "discount": 45,
-   "imagine": "https://www.watch24.ro/images/products/img1/6391/full/ceas-dama-excellanc-1700036-002-8098.jpg",
-   "magazin": "Watch24.ro",
-   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fexcellanc%2F6391-ceas-dama-quartz-excellanc-bicolor-bratara-elastica%2F"
-  },
-  {
-   "nume": "Set 3 sertare glisante soft close, extragere totala",
-   "nume_scurt": "Set 3 sertare glisante soft close",
-   "pret": 114.9,
-   "pret_vechi": 299.0,
-   "discount": 62,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-3-sertare-glisante-soft-close-extragere-totala-074682.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-3-sertare-glisante-soft-close-extragere-totala.html"
-  },
-  {
-   "nume": "Lampa decorativa - Super Mini Alice Mushroom - White Ash | Gingko",
-   "nume_scurt": "Lampa decorativa",
-   "pret": 119.5,
-   "pret_vechi": 239.0,
+   "nume": "Mini lanterna portabila multifunctionala",
+   "nume_scurt": "Mini lanterna portabila multifunctionala",
+   "pret": 49.5,
+   "pret_vechi": 99.0,
    "discount": 50,
-   "imagine": "https://product-images.dc5.ro/3196216230-1.jpeg",
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/mini-lanterna-portabila-multifunctionala-089439.jpg",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fmini-lanterna-portabila-multifunctionala.html"
+  },
+  {
+   "nume": "Recipient pentru cafea din sticla Coffee Time V60  cadoul ideal pentru barista",
+   "nume_scurt": "Recipient pentru cafea din sticla Coffee Time cadoul ideal…",
+   "pret": 59.5,
+   "pret_vechi": 119.0,
+   "discount": 50,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/recipient-pentru-cafea-din-sticla-coffee-time-v60-cadoul-ideal-pentru-barista-804481.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Frecipient-pentru-cafea-din-sticla-coffee-time.html"
+  },
+  {
+   "nume": "Pahar de bere - Happy 21st | Boxer Gifts",
+   "nume_scurt": "Pahar de bere",
+   "pret": 60.45,
+   "pret_vechi": 93.0,
+   "discount": 35,
+   "imagine": "https://product-images.dc5.ro/3829217784-2.jpeg",
    "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=Gj8Q0X_oJS-S&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=m6uk4btbxEjT&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Lampa pliabila - Velvet Accordion - Blue Geometric  | Gingko",
-   "nume_scurt": "Lampa pliabila",
-   "pret": 134.0,
-   "pret_vechi": 335.0,
+   "nume": "Ceas - Lucky Cat | Mustard",
+   "nume_scurt": "Ceas",
+   "pret": 66.0,
+   "pret_vechi": 165.0,
    "discount": 60,
-   "imagine": "https://product-images.dc5.ro/1781474488-1.jpeg",
+   "imagine": "https://product-images.dc5.ro/2327406-0.jpeg",
    "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=0Xbr84dBfxtu&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=0707d1692&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "Ceas - T-Rex | Mustard",
+   "nume_scurt": "Ceas",
+   "pret": 74.25,
+   "pret_vechi": 165.0,
+   "discount": 55,
+   "imagine": "https://product-images.dc5.ro/2327405-0.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=2c9ac0783&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   }
  ],
- "text": "Salvează până nu se termină 📌 8 cadouri reduse la jumătate de preț (Partea 2)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Decoratiune din lemn cu LED pentru Craciun – 45 lei\n2. Incarcator Retea Timebox – 49 lei\n3. Set cadou pentru vin cu 4 accesorii – 65 lei\n4. Ceas dama Quartz – 69 lei\n5. Ceas dama Quartz EXCELLANC Bicolor – 99 lei\n6. Set 3 sertare glisante soft close – 115 lei\n7. Lampa decorativa – 120 lei\n8. Lampa pliabila – 134 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#reduceri #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Fete, salvați asta 📌 8 cadouri pentru el sub 100 de lei (Partea 3)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Cana personalizata – 37 lei\n2. Set 2 Chei Multifunctionale Fulg de Nea – 39 lei\n3. Cana personalizata cu text pentru el – 46 lei\n4. Mini lanterna portabila multifunctionala – 50 lei\n5. Recipient pentru cafea din sticla Coffee Time cadoul ideal… – 60 lei\n6. Pahar de bere – 60 lei\n7. Ceas – 66 lei\n8. Ceas – 74 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget"
 }
