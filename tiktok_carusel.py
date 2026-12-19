@@ -37,7 +37,7 @@ ISTORIC = Path("idei/tiktok_istoric.json")
 FACEBOOK_MD = Path("idei/FACEBOOK.md")
 SITE_DIR = Path("site/tiktok")
 SITE = "https://cadouripebuget.online"
-NR_PRODUSE = 8
+NR_PRODUSE = 5  # 19 dec.: 5 in loc de 8, ca lumea sa parcurga caruselul pana la capat
 ZILE_FARA_REPETARE = 21
 MARCAJ = "📢 #publicitate · conține linkuri de afiliere"
 
@@ -338,33 +338,54 @@ def separator(d, y, lat=300):
     d.polygon([(W / 2, y - 8), (W / 2 + 8, y), (W / 2, y + 8), (W / 2 - 8, y)], fill=AURIU_DESCHIS)
 
 
+def rotunjeste_sus(lei):
+    """Regula lui Eugen (12 dec.): „arată a” se rotunjește în sus (131 -> 150)."""
+    import math
+    pas = 10 if lei < 100 else 50 if lei < 500 else 100
+    return int(math.ceil(lei / pas) * pas)
+
+
 def slide_coperta(data, poze):
+    """Coperta (19 dec.): o singură poză mare + un cârlig scurt. Pe TikTok se decide într-o secundă."""
     tema, parte = data["tema"], data["parte"]
     img = fundal(1)
     d = ImageDraw.Draw(img)
     y = SUS
     z = zile_craciun()
     sus = f"PARTEA {parte}" + (f"  ·  MAI SUNT {z} ZILE" if z and z > 1 else "  ·  MÂINE E CRĂCIUNUL" if z == 1 else "")
-    centrat(d, sus, sans(38, 700), y, AURIU, CX)
-    y += 70
-    for r in rupe(fara_emoji(tema["kicker"]), serif(104, 700), LAT, 2):
-        centrat(d, r, serif(104, 700), y, CREM, CX)
-        y += 124
-    y += 20
-    titlu = f"{len(data['produse'])} {tema['titlu']}"
-    for r in rupe(titlu, serif(70, 600), LAT, 3):
-        centrat(d, r, serif(70, 600), y, AURIU_DESCHIS, CX)
-        y += 88
-    # 4 poze mici, rotunde, pe un rand (miniatura arata produse reale)
-    y += 40
-    r = 92
-    xs = [CX - 3 * (r + 8), CX - (r + 8), CX + (r + 8), CX + 3 * (r + 8)]
-    for cx, poza in zip(xs, [p for p in poze if p][:4]):
-        mic = ImageOps.fit(poza, (2 * r, 2 * r))
-        m = Image.new("L", (2 * r, 2 * r), 0)
-        ImageDraw.Draw(m).ellipse([0, 0, 2 * r, 2 * r], fill=255)
-        img.paste(mic, (int(cx - r), int(y)), m)
-        ImageDraw.Draw(img).ellipse([cx - r, y, cx + r, y + 2 * r], outline=AURIU, width=4)
+    centrat(d, sus, sans(36, 700), y, AURIU, CX)
+    y += 64
+    r_ = recomandat(data["produse"])
+    poza = poze[r_] if (r_ is not None and r_ < len(poze)) else None
+    if poza is not None:
+        c = 470
+        card = Image.new("RGB", (c, c), (250, 246, 240))
+        mic = ImageOps.contain(poza, (c - 40, c - 40))
+        card.paste(mic, ((c - mic.width) // 2, (c - mic.height) // 2))
+        m = Image.new("L", (c, c), 0)
+        ImageDraw.Draw(m).rounded_rectangle([0, 0, c, c], 40, fill=255)
+        img.paste(card, (int(CX - c / 2), y), m)
+        d = ImageDraw.Draw(img)
+        d.rounded_rectangle([CX - c / 2 - 4, y - 4, CX + c / 2 + 4, y + c + 4], 44, outline=AURIU, width=4)
+        y += c + 36
+    p = data["produse"][r_] if r_ is not None else None
+    if p and p.get("discount", 0) >= 10 and p.get("pret_vechi"):
+        # nu spunem prețul mic pe copertă (celelalte produse costă mai mult) – doar „mult mai puțin”
+        centrat(d, f"Arată a {rotunjeste_sus(p['pret_vechi'])} de lei.", serif(78, 700), y, CREM, CX)
+        y += 100
+        centrat(d, "Costă mult mai puțin.", serif(62, 600), y, AURIU_DESCHIS, CX)
+        y += 96
+    else:
+        for r in rupe(fara_emoji(tema["kicker"]), serif(78, 700), LAT, 2):
+            centrat(d, r, serif(78, 700), y, CREM, CX)
+            y += 96
+        y += 10
+    titlu = f"{len(data['produse'])} {tema['titlu']}  ·  glisează →"
+    for r in rupe(titlu, sans(38, 600), LAT, 2):
+        if y + 46 > JOS:
+            break
+        centrat(d, r, sans(38, 600), y, GRI, CX)
+        y += 50
     return img
 
 
