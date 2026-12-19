@@ -165,13 +165,30 @@ def alege(produse, tema, istoric, norm, scor, exclude, n=NR_PRODUSE):
     return sorted(ales, key=lambda p: p["pret"])   # de la ieftin la scump: te tine pana la final
 
 
+def recomandat(produse):
+    """„Dacă iei unul singur”: cea mai mare reducere, la egalitate cel mai ieftin (Paradox of Choice, 19 dec.)."""
+    if not produse:
+        return None
+    return max(range(len(produse)), key=lambda i: (produse[i].get("discount", 0), -produse[i]["pret"]))
+
+
+def zile_craciun():
+    from datetime import date
+    azi = date.today()
+    z = (date(azi.year, 12, 25) - azi).days
+    return z if 1 <= z <= 10 else None
+
+
 def text_tiktok(tema, parte, produse):
     lista = "\n".join(f"{i}. {p['nume_scurt']} – {p['pret']:.0f} lei" for i, p in enumerate(produse, 1))
+    r = recomandat(produse)
+    unul = f"👉 Dacă iei unul singur: nr. {r + 1}, {produse[r]['nume_scurt']}.\n" if r is not None else ""
     tags = " ".join(dict.fromkeys([tema["tag"], "#ideidecadouri", "#cadouricraciun", "#cadouripebuget"]))
     return (f"{tema['kicker']} 📌 {len(produse)} {tema['titlu']} (Partea {parte})\n"
             f"{MARCAJ}\n\n{lista}\n\n"
-            f"Pe care l-ai alege? Scrie în comentarii 👇\n"
-            f"Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n{tags}")
+            f"{unul}Pe care l-ai alege? Scrie în comentarii 👇\n"
+            f"Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n"
+            f"🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n{tags}")
 
 
 def pas_alege():
@@ -326,7 +343,9 @@ def slide_coperta(data, poze):
     img = fundal(1)
     d = ImageDraw.Draw(img)
     y = SUS
-    centrat(d, f"PARTEA {parte}", sans(38, 700), y, AURIU, CX)
+    z = zile_craciun()
+    sus = f"PARTEA {parte}" + (f"  ·  MAI SUNT {z} ZILE" if z and z > 1 else "  ·  MÂINE E CRĂCIUNUL" if z == 1 else "")
+    centrat(d, sus, sans(38, 700), y, AURIU, CX)
     y += 70
     for r in rupe(fara_emoji(tema["kicker"]), serif(104, 700), LAT, 2):
         centrat(d, r, serif(104, 700), y, CREM, CX)
@@ -381,14 +400,37 @@ def slide_produs(data, p, poza, i, total):
     return img
 
 
-def slide_final(data):
+def slide_final(data, poze=None):
     img = fundal(99)
     d = ImageDraw.Draw(img)
-    y = SUS + 20
-    for r in ["Salvează", "ca să nu le pierzi"]:
-        centrat(d, r, serif(92, 700), y, CREM, CX)
-        y += 112
-    y += 50
+    y = SUS
+    r_ = recomandat(data["produse"])
+    poza = poze[r_] if (poze and r_ is not None and r_ < len(poze)) else None
+    if poza is not None:
+        # o singura recomandare clara: cine nu vrea sa aleaga din 8, ia asta
+        p = data["produse"][r_]
+        centrat(d, "Dacă iei unul singur:", serif(70, 700), y, CREM, CX)
+        y += 100
+        c = 300
+        card = Image.new("RGB", (c, c), (250, 246, 240))
+        mic = ImageOps.contain(poza, (c - 30, c - 30))
+        card.paste(mic, ((c - mic.width) // 2, (c - mic.height) // 2))
+        m = Image.new("L", (c, c), 0)
+        ImageDraw.Draw(m).rounded_rectangle([0, 0, c, c], 30, fill=255)
+        img.paste(card, (int(CX - c / 2), y), m)
+        d = ImageDraw.Draw(img)
+        d.rounded_rectangle([CX - c / 2 - 3, y - 3, CX + c / 2 + 3, y + c + 3], 33, outline=AURIU, width=3)
+        y += c + 24
+        for rr in rupe(fara_emoji(p["nume_scurt"]), serif(46, 600), LAT, 1):
+            centrat(d, rr, serif(46, 600), y, CREM, CX)
+            y += 58
+        centrat(d, f"nr. {r_ + 1}  ·  {p['pret']:.0f} lei", sans(40, 700), y, AURIU_DESCHIS, CX)
+        y += 80
+    else:
+        for r in ["Salvează", "ca să nu le pierzi"]:
+            centrat(d, r, serif(92, 700), y, CREM, CX)
+            y += 112
+        y += 50
     centrat(d, "Toate linkurile, cu prețul de azi:", sans(40, 500), y, CREM, CX)
     y += 80
     bw = 500
@@ -421,7 +463,7 @@ def pas_deseneaza():
     total = len(data["produse"]) + 2
     slides = [slide_coperta(data, poze)]
     slides += [slide_produs(data, p, poza, i, total) for i, (p, poza) in enumerate(zip(data["produse"], poze), 1)]
-    slides.append(slide_final(data))
+    slides.append(slide_final(data, poze))
     nume = []
     for i, s in enumerate(slides, 1):
         n = f"{data['data']}-{i:02d}.jpg"
