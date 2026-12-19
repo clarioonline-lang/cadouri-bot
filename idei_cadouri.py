@@ -190,9 +190,16 @@ EXCLUDE = ["piesa schimb", "piesă", "cablu", "adaptor", "filtru", "garantie", "
            "exterior", "friteuz", "aspirator", "periuta de dinti", "tocator"]
 
 
+# magazinele care chiar vand (clasamentul 2Performant pe sezon, 19 dec. 2026: Noriel #2 cu ~8.000 vanzari,
+# Carturesti #5, Ozone #7; Profitshare: Mindblower aduce cele mai multe clickuri) urca in lista zilei
+MAGAZINE_CARE_VAND = {"noriel": 20, "carturesti": 15, "ozone": 12, "mindblower": 10}
+
+
 def scor(p):
     n = norm(p["nume"] + " " + p["categorie"])
     s = p["discount"] * 1.5
+    mag = norm(p.get("magazin", ""))
+    s += max([v for k, v in MAGAZINE_CARE_VAND.items() if k in mag] or [0])
     s += sum(8 for w in BUN_DE_CADOU if norm(w) in n)
     s -= sum(50 for w in EXCLUDE if norm(w) in n)
     if p["imagine"]:
