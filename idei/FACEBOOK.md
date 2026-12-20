@@ -1,4 +1,4 @@
-# Postare Facebook – 2026-12-19
+# Postare Facebook – 2026-12-20
 
 ## ⚠️ Linkuri de verificat (1)
 
@@ -11,20 +11,20 @@ Detalii: idei/linkuri.md
 
 ## Produsul ales
 
-**Triggere gaming pentru telefon, tableta, Fortnite, Call of duty - Negru inchis** · 37 lei · -54% · timebox.ro
+**Decoratiune Picca Loulou, Luna cu stele aurii, 45 cm** · 40 lei · -67% · noriel.ro
 
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/triggere-gaming-pentru-telefon-tableta-fortnite-GS-190-M2-1.webp?v=1792569984)
+![poza](https://noriel.ro/media/catalog/product/n/0/n00040015_8719066007138.jpg)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-🎄 Mai sunt 6 zile până la Crăciun!
+🎄 Mai sunt 5 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Triggere gaming pentru telefon, tableta, Fortnite, Call of duty - Negru inchis
-💸 37 lei în loc de ~80 lei (-54%)
+🎁 Decoratiune Picca Loulou, Luna cu stele aurii, 45 cm
+💸 40 lei în loc de ~121 lei (-67%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -37,22 +37,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Triggere gaming pentru telefon, tableta, Fortnite, Call of duty - Negru inchis – 37 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=d7ZyiKJSjTK_&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+• Decoratiune Picca Loulou, Luna cu stele aurii, 45 cm – 40 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=69337ffd9&aff_code=3dece1a07&campaign_unique=bb3071a7d
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Recipient pentru ceai, cafea sau ciocolata | Mount Everest** · 49 lei · -50%
+**Joc magnetic de aruncare, Scratch, Maimuta amuzanta** · 40 lei · -64%
 
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=32002bfcf&aff_code=3dece1a07&campaign_unique=07b5f0fed
-
-## Postare de interacțiune (opțional, seara, fără produs)
-
-```
-Buget de cadouri anul ăsta: 50, 100 sau 200 lei de persoană? Votează în comentarii 👇
-```
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=802752483&aff_code=3dece1a07&campaign_unique=bb3071a7d
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -66,11 +60,11 @@ Buget de cadouri anul ăsta: 50, 100 sau 200 lei de persoană? Votează în come
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-🎄 Mai sunt 6 zile până la Crăciun!
+🎄 Mai sunt 5 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Triggere gaming pentru telefon, tableta, Fortnite, Call of duty - Negru inchis
-💸 37 lei în loc de ~80 lei (-54%)
+🎁 Decoratiune Picca Loulou, Luna cu stele aurii, 45 cm
+💸 40 lei în loc de ~121 lei (-67%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -86,11 +80,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!
+Pentru cine zice că „nu vrea nimic” de Crăciun 🎄
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Triggere gaming pentru telefon, tableta, Fortnite, Call of duty - Negru inchis
-💸 Răspunsul: 37 lei în loc de 80 lei (-54%)
+1️⃣ Sucitor creativ Cu Model Sarbatori fericite – 50 lei (în loc de 114 lei)
+2️⃣ Joc magnetic de aruncare – 40 lei (în loc de 111 lei)
+3️⃣ Decoratiune Picca Loulou – 40 lei (în loc de 121 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -106,22 +101,21 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Fete, salvați asta 📌 8 cadouri pentru el sub 100 de lei (Partea 3)
+Pentru cine are deja tot 📌 5 cadouri sub 100 de lei care chiar se folosesc (Partea 4)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Cana personalizata – 37 lei
-2. Set 2 Chei Multifunctionale Fulg de Nea – 39 lei
-3. Cana personalizata cu text pentru el – 46 lei
-4. Mini lanterna portabila multifunctionala – 50 lei
-5. Recipient pentru cafea din sticla Coffee Time cadoul ideal… – 60 lei
-6. Pahar de bere – 60 lei
-7. Ceas – 66 lei
-8. Ceas – 74 lei
+1. Incarcator Retea Timebox – 37 lei
+2. Joc – 44 lei
+3. Decoratiune pentru perete – 50 lei
+4. Jucarie de plus din bumbac organic – 50 lei
+5. Decoratiune de perete – 55 lei
 
+👉 Dacă iei unul singur: nr. 3, Decoratiune pentru perete.
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
+🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)
 
-#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget
+#ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.

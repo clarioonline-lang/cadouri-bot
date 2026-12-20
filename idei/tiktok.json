@@ -1,114 +1,67 @@
 {
- "data": "2026-12-19",
+ "data": "2026-12-20",
  "tema": {
-  "cheie": "el100",
-  "kicker": "Fete, salvați asta",
-  "titlu": "cadouri pentru el sub 100 de lei",
-  "nu": [
-   "dama",
-   "femei",
-   "bijuter",
-   "cercei",
-   "colier",
-   "ruj",
-   "machiaj",
-   "unghii",
-   "manichiur",
-   "pentru ea",
-   "fete",
-   "iubita",
-   "sotie",
-   "mama",
-   "gnom"
-  ],
+  "cheie": "tot100",
+  "kicker": "Pentru cine are deja tot",
+  "titlu": "cadouri sub 100 de lei care chiar se folosesc",
   "pret": [
    30,
    100
   ],
-  "tag": "#cadouripentruel"
+  "tag": "#ideidecadouri"
  },
- "parte": 3,
+ "parte": 4,
  "produse": [
   {
-   "nume": "Cana personalizata - Cel mai bun tata",
-   "nume_scurt": "Cana personalizata",
-   "pret": 37.0,
-   "pret_vechi": 37.0,
-   "discount": 0,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cana-personalizata-cea-mai-buna-mama-copie-2287-1074.jpg",
-   "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=5dd585b77&aff_code=3dece1a07&campaign_unique=d7287555a"
+   "nume": "Incarcator Retea Timebox, 4 Porturi, 36W, 2 x Type-C, 2 x USB, Negru",
+   "nume_scurt": "Incarcator Retea Timebox",
+   "pret": 36.99,
+   "pret_vechi": 79.99,
+   "discount": 54,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/47331278.jpg?v=1759837840",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=X9Bn2MDKhAIo&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
   },
   {
-   "nume": "Set 2 Chei Multifunctionale Fulg de Nea",
-   "nume_scurt": "Set 2 Chei Multifunctionale Fulg de Nea",
-   "pret": 38.9,
-   "pret_vechi": 78.0,
+   "nume": "Joc - Diced | Boxer Gifts",
+   "nume_scurt": "Joc",
+   "pret": 44.0,
+   "pret_vechi": 88.0,
    "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-2-chei-multifunctionale-fulg-de-nea-223217.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-2-chei-multifunctionale-fulg-de-nea.html"
-  },
-  {
-   "nume": "Cana personalizata cu text pentru el - Hot",
-   "nume_scurt": "Cana personalizata cu text pentru el",
-   "pret": 46.0,
-   "pret_vechi": 46.0,
-   "discount": 0,
-   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cana-personalizata-pentru-el-1920-5000.jpg",
-   "magazin": "3gifts.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=e0dcdca1a&aff_code=3dece1a07&campaign_unique=d7287555a"
-  },
-  {
-   "nume": "Mini lanterna portabila multifunctionala",
-   "nume_scurt": "Mini lanterna portabila multifunctionala",
-   "pret": 49.5,
-   "pret_vechi": 99.0,
-   "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/mini-lanterna-portabila-multifunctionala-089439.jpg",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fmini-lanterna-portabila-multifunctionala.html"
-  },
-  {
-   "nume": "Recipient pentru cafea din sticla Coffee Time V60  cadoul ideal pentru barista",
-   "nume_scurt": "Recipient pentru cafea din sticla Coffee Time cadoul ideal…",
-   "pret": 59.5,
-   "pret_vechi": 119.0,
-   "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/recipient-pentru-cafea-din-sticla-coffee-time-v60-cadoul-ideal-pentru-barista-804481.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Frecipient-pentru-cafea-din-sticla-coffee-time.html"
-  },
-  {
-   "nume": "Pahar de bere - Happy 21st | Boxer Gifts",
-   "nume_scurt": "Pahar de bere",
-   "pret": 60.45,
-   "pret_vechi": 93.0,
-   "discount": 35,
-   "imagine": "https://product-images.dc5.ro/3829217784-2.jpeg",
+   "imagine": "https://product-images.dc5.ro/2657536290-0.jpeg",
    "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=m6uk4btbxEjT&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=64dd207f3&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Ceas - Lucky Cat | Mustard",
-   "nume_scurt": "Ceas",
-   "pret": 66.0,
-   "pret_vechi": 165.0,
-   "discount": 60,
-   "imagine": "https://product-images.dc5.ro/2327406-0.jpeg",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=0707d1692&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "nume": "Decoratiune pentru perete, Picca Loulou, Iepurele Robin, 32 cm",
+   "nume_scurt": "Decoratiune pentru perete",
+   "pret": 49.99,
+   "pret_vechi": 159.99,
+   "discount": 69,
+   "imagine": "https://noriel.ro/media/catalog/product/n/0/n00040032_8719066011760_1.jpg",
+   "magazin": "noriel.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=7509be133&aff_code=3dece1a07&campaign_unique=bb3071a7d"
   },
   {
-   "nume": "Ceas - T-Rex | Mustard",
-   "nume_scurt": "Ceas",
-   "pret": 74.25,
-   "pret_vechi": 165.0,
-   "discount": 55,
-   "imagine": "https://product-images.dc5.ro/2327405-0.jpeg",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=2c9ac0783&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "nume": "Jucarie de plus din bumbac organic, Picca Loulou, Veverita Susan cu sort, 20 cm",
+   "nume_scurt": "Jucarie de plus din bumbac organic",
+   "pret": 49.99,
+   "pret_vechi": 159.99,
+   "discount": 69,
+   "imagine": "https://noriel.ro/media/catalog/product/n/0/n00015070_8719066012408_1.jpg",
+   "magazin": "noriel.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=f807317c8&aff_code=3dece1a07&campaign_unique=bb3071a7d"
+  },
+  {
+   "nume": "Decoratiune de perete, Ursul Beau cu guler, Bon Ton Toys, 32 cm",
+   "nume_scurt": "Decoratiune de perete",
+   "pret": 54.99,
+   "pret_vechi": 169.99,
+   "discount": 68,
+   "imagine": "https://noriel.ro/media/catalog/product/8/7/8719066011753_n02000031_1_.jpg",
+   "magazin": "noriel.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=cb0c80703&aff_code=3dece1a07&campaign_unique=bb3071a7d"
   }
  ],
- "text": "Fete, salvați asta 📌 8 cadouri pentru el sub 100 de lei (Partea 3)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Cana personalizata – 37 lei\n2. Set 2 Chei Multifunctionale Fulg de Nea – 39 lei\n3. Cana personalizata cu text pentru el – 46 lei\n4. Mini lanterna portabila multifunctionala – 50 lei\n5. Recipient pentru cafea din sticla Coffee Time cadoul ideal… – 60 lei\n6. Pahar de bere – 60 lei\n7. Ceas – 66 lei\n8. Ceas – 74 lei\n\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n\n#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Pentru cine are deja tot 📌 5 cadouri sub 100 de lei care chiar se folosesc (Partea 4)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Incarcator Retea Timebox – 37 lei\n2. Joc – 44 lei\n3. Decoratiune pentru perete – 50 lei\n4. Jucarie de plus din bumbac organic – 50 lei\n5. Decoratiune de perete – 55 lei\n\n👉 Dacă iei unul singur: nr. 3, Decoratiune pentru perete.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#ideidecadouri #cadouricraciun #cadouripebuget"
 }

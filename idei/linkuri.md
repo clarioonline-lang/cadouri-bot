@@ -1,13 +1,13 @@
-# Verificarea linkurilor de afiliere – 2026-12-19
+# Verificarea linkurilor de afiliere – 2026-12-20
 
 Verificate: **77 linkuri** (paginile magazinelor).
 
 | Rețea | Linkuri | Cu probleme |
 |---|---|---|
-| 2Performant | 49 | 1 |
-| Profitshare | 28 | 0 |
+| 2Performant | 50 | 1 |
+| Profitshare | 27 | 0 |
 
-Stări: blocat 25, feed 6, ok 45, stoc 1
+Stări: blocat 10, eroare 1, feed 7, ok 58, stoc 1
 
 ## ⚠️ De rezolvat (1)
 
@@ -18,16 +18,17 @@ Produsele puse de mână în ghiduri care au dispărut sau nu mai sunt pe stoc s
 
 ## Produse în feed-uri, pe magazine
 
-- 3gifts.ro: 1493
+- 3gifts.ro: 1492
 - Giftspot.ro: 383
 - Hotpick.ro: 663
 - Mindblower.ro: 536
 - Startdecor.ro: 2916
 - Watch24.ro: 25
-- carturesti.ro: 28520
-- glowmania.ro: 3281
-- sabon.ro: 377
-- teilor.ro: 12377
-- timebox.ro: 1303
+- carturesti.ro: 28489
+- glowmania.ro: 3267
+- noriel.ro: 11450
+- sabon.ro: 372
+- teilor.ro: 12425
+- timebox.ro: 1283
 
-_Nu s-au putut verifica automat 25 linkuri (3gifts.ro, carturesti.ro, educlass.ro, emag.ro blochează roboții). Pentru ele, lunea verific doar că linkul de afiliere e încă activ._
+_Nu s-au putut verifica automat 10 linkuri (carturesti.ro, educlass.ro, emag.ro blochează roboții). Pentru ele, lunea verific doar că linkul de afiliere e încă activ._
