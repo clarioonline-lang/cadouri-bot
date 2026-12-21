@@ -1,7 +1,9 @@
-# Postare Facebook – 2026-12-20
+# Postare Facebook – 2026-12-21
 
-## ⚠️ Linkuri de verificat (1)
+## ⚠️ Linkuri de verificat (3)
 
+- Cutie de Bijuterii Misterioasa, Neagra, cu Bratara 7 Chakre CADOU – stoc epuizat (în: ideile de azi)
+- 28509929 – stoc epuizat (în: listele Systeme)
 - Casca de baut bere – stoc epuizat (în: listele Systeme)
 
 Detalii: idei/linkuri.md
@@ -11,20 +13,20 @@ Detalii: idei/linkuri.md
 
 ## Produsul ales
 
-**Decoratiune Picca Loulou, Luna cu stele aurii, 45 cm** · 40 lei · -67% · noriel.ro
+**Organizator de cosmetice pentru calatorie** · 57 lei · -53% · Mindblower.ro
 
-![poza](https://noriel.ro/media/catalog/product/n/0/n00040015_8719066007138.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/organizator-de-cosmetice-pentru-calatorie-946665.png)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-🎄 Mai sunt 5 zile până la Crăciun!
+🎄 Mai sunt 4 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Decoratiune Picca Loulou, Luna cu stele aurii, 45 cm
-💸 40 lei în loc de ~121 lei (-67%)
+🎁 Organizator de cosmetice pentru calatorie
+💸 57 lei în loc de ~121 lei (-53%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -37,16 +39,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Decoratiune Picca Loulou, Luna cu stele aurii, 45 cm – 40 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=69337ffd9&aff_code=3dece1a07&campaign_unique=bb3071a7d
+• Organizator de cosmetice pentru calatorie – 57 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Forganizator-de-cosmetice-pentru-calatorie.html
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Joc magnetic de aruncare, Scratch, Maimuta amuzanta** · 40 lei · -64%
+**Cuier cu rama foto - Alb | Balvi** · 38 lei · -50%
 
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=802752483&aff_code=3dece1a07&campaign_unique=bb3071a7d
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=7d6f546bc&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -60,11 +62,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-🎄 Mai sunt 5 zile până la Crăciun!
+🎄 Mai sunt 4 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Decoratiune Picca Loulou, Luna cu stele aurii, 45 cm
-💸 40 lei în loc de ~121 lei (-67%)
+🎁 Organizator de cosmetice pentru calatorie
+💸 57 lei în loc de ~121 lei (-53%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -80,12 +82,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Pentru cine zice că „nu vrea nimic” de Crăciun 🎄
+Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Sucitor creativ Cu Model Sarbatori fericite – 50 lei (în loc de 114 lei)
-2️⃣ Joc magnetic de aruncare – 40 lei (în loc de 111 lei)
-3️⃣ Decoratiune Picca Loulou – 40 lei (în loc de 121 lei)
+1️⃣ Set de modelare din plastilina cu rucsac – 40 lei (în loc de 80 lei)
+2️⃣ Cuier cu rama foto – 38 lei (în loc de 76 lei)
+3️⃣ Organizator de cosmetice pentru calatorie – 57 lei (în loc de 121 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -101,21 +103,21 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Pentru cine are deja tot 📌 5 cadouri sub 100 de lei care chiar se folosesc (Partea 4)
+Băieți, salvați asta 📌 5 cadouri pentru ea sub 100 de lei (Partea 4)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Incarcator Retea Timebox – 37 lei
-2. Joc – 44 lei
-3. Decoratiune pentru perete – 50 lei
-4. Jucarie de plus din bumbac organic – 50 lei
-5. Decoratiune de perete – 55 lei
+1. Cana personalizata – 37 lei
+2. Husa curatare incaltaminte in masina spalat – 44 lei
+3. Lumanare – 50 lei
+4. Lumanare parfumata – 56 lei
+5. LEGO® Botanicals – 56 lei
 
-👉 Dacă iei unul singur: nr. 3, Decoratiune pentru perete.
+👉 Dacă iei unul singur: nr. 3, Lumanare.
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)
 
-#ideidecadouri #cadouricraciun #cadouripebuget
+#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.

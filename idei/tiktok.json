@@ -1,67 +1,78 @@
 {
- "data": "2026-12-20",
+ "data": "2026-12-21",
  "tema": {
-  "cheie": "tot100",
-  "kicker": "Pentru cine are deja tot",
-  "titlu": "cadouri sub 100 de lei care chiar se folosesc",
+  "cheie": "ea100",
+  "kicker": "Băieți, salvați asta",
+  "titlu": "cadouri pentru ea sub 100 de lei",
+  "nu": [
+   "barbat",
+   "barba",
+   "pentru el",
+   "baieti",
+   "whisky",
+   "bere",
+   "tata",
+   "aftershave",
+   "brichet"
+  ],
   "pret": [
    30,
    100
   ],
-  "tag": "#ideidecadouri"
+  "tag": "#cadouripentruea"
  },
  "parte": 4,
  "produse": [
   {
-   "nume": "Incarcator Retea Timebox, 4 Porturi, 36W, 2 x Type-C, 2 x USB, Negru",
-   "nume_scurt": "Incarcator Retea Timebox",
-   "pret": 36.99,
-   "pret_vechi": 79.99,
-   "discount": 54,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/47331278.jpg?v=1759837840",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=X9Bn2MDKhAIo&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+   "nume": "Cana personalizata - Cea mai buna mama",
+   "nume_scurt": "Cana personalizata",
+   "pret": 37.0,
+   "pret_vechi": 37.0,
+   "discount": 0,
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cana-personalizata-best-teacher-copie-2245-8335.jpg",
+   "magazin": "3gifts.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=bffa98f3a&aff_code=3dece1a07&campaign_unique=d7287555a"
   },
   {
-   "nume": "Joc - Diced | Boxer Gifts",
-   "nume_scurt": "Joc",
-   "pret": 44.0,
+   "nume": "Husa curatare incaltaminte in masina spalat",
+   "nume_scurt": "Husa curatare incaltaminte in masina spalat",
+   "pret": 43.9,
    "pret_vechi": 88.0,
    "discount": 50,
-   "imagine": "https://product-images.dc5.ro/2657536290-0.jpeg",
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/husa-curatare-incaltaminte-in-masina-spalat-965854.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fhusa-curatare-incaltaminte-in-masina-spalat.html"
+  },
+  {
+   "nume": "Lumanare - Totem Green | Paddywax",
+   "nume_scurt": "Lumanare",
+   "pret": 50.0,
+   "pret_vechi": 125.0,
+   "discount": 60,
+   "imagine": "https://product-images.dc5.ro/2100389083-1.jpeg",
    "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=64dd207f3&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=9KtddMMB8wza&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Decoratiune pentru perete, Picca Loulou, Iepurele Robin, 32 cm",
-   "nume_scurt": "Decoratiune pentru perete",
-   "pret": 49.99,
-   "pret_vechi": 159.99,
-   "discount": 69,
-   "imagine": "https://noriel.ro/media/catalog/product/n/0/n00040032_8719066011760_1.jpg",
-   "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=7509be133&aff_code=3dece1a07&campaign_unique=bb3071a7d"
+   "nume": "Lumanare parfumata - Santorini - Pink ceramic - Smochina neagra & Maslina | Paddywax",
+   "nume_scurt": "Lumanare parfumata",
+   "pret": 55.6,
+   "pret_vechi": 139.0,
+   "discount": 60,
+   "imagine": "https://product-images.dc5.ro/1691650141-2.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=OOApX-jvDQXi&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Jucarie de plus din bumbac organic, Picca Loulou, Veverita Susan cu sort, 20 cm",
-   "nume_scurt": "Jucarie de plus din bumbac organic",
-   "pret": 49.99,
-   "pret_vechi": 159.99,
-   "discount": 69,
-   "imagine": "https://noriel.ro/media/catalog/product/n/0/n00015070_8719066012408_1.jpg",
+   "nume": "LEGO® Botanicals - Trandafiri (40460)",
+   "nume_scurt": "LEGO® Botanicals",
+   "pret": 55.99,
+   "pret_vechi": 79.99,
+   "discount": 30,
+   "imagine": "https://noriel.ro/media/catalog/product/4/0/40460_5702017228402_lego_iconic_-_trandafiri_1_.jpg",
    "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=f807317c8&aff_code=3dece1a07&campaign_unique=bb3071a7d"
-  },
-  {
-   "nume": "Decoratiune de perete, Ursul Beau cu guler, Bon Ton Toys, 32 cm",
-   "nume_scurt": "Decoratiune de perete",
-   "pret": 54.99,
-   "pret_vechi": 169.99,
-   "discount": 68,
-   "imagine": "https://noriel.ro/media/catalog/product/8/7/8719066011753_n02000031_1_.jpg",
-   "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=cb0c80703&aff_code=3dece1a07&campaign_unique=bb3071a7d"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=73a9bb876&aff_code=3dece1a07&campaign_unique=bb3071a7d"
   }
  ],
- "text": "Pentru cine are deja tot 📌 5 cadouri sub 100 de lei care chiar se folosesc (Partea 4)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Incarcator Retea Timebox – 37 lei\n2. Joc – 44 lei\n3. Decoratiune pentru perete – 50 lei\n4. Jucarie de plus din bumbac organic – 50 lei\n5. Decoratiune de perete – 55 lei\n\n👉 Dacă iei unul singur: nr. 3, Decoratiune pentru perete.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Băieți, salvați asta 📌 5 cadouri pentru ea sub 100 de lei (Partea 4)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Cana personalizata – 37 lei\n2. Husa curatare incaltaminte in masina spalat – 44 lei\n3. Lumanare – 50 lei\n4. Lumanare parfumata – 56 lei\n5. LEGO® Botanicals – 56 lei\n\n👉 Dacă iei unul singur: nr. 3, Lumanare.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget"
 }

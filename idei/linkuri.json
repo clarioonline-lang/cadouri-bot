@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-20",
+ "actualizat": "2026-12-21",
  "destinatii": {
   "https://l.profitshare.ro/l/17309362": "https://www.perfectbijoux.ro/cumpara/inel-tennis-luciana-7750291",
   "https://l.profitshare.ro/l/17309366": "https://www.perfectbijoux.ro/cumpara/cercei-cu-perle-mira-7750304",
@@ -213,113 +213,116 @@
    "motiv": "magazinul nu lasă verificarea automată (511)",
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=69337ffd9&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
-   "nume": "Decoratiune Picca Loulou, Luna cu stele aurii, 45 cm",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=802752483&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
-   "nume": "Joc magnetic de aruncare, Scratch, Maimuta amuzanta",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=nV3Xy6crf6_y&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
-   "nume": "Ghid pentru plante - Don't Kill Your Houseplants | Boxer Gifts",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=JfVYkrWdVa_0&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
-   "nume": "Set educativ - Stem - Cosmos | Grafix",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-lenjerie-pat-o-persoana-sirena-mint-v2-bumbac-160x220-cm.html": {
-   "nume": "Set lenjerie pat o persoana Sirena - Mint v2, bumbac, 160x220 cm",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Forganizator-de-cosmetice-pentru-calatorie.html": {
+   "nume": "Organizator de cosmetice pentru calatorie",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/set-lenjerie-pat-o-persoana-sirena-mint-v2-bumbac-160x220-cm.html",
+   "dest": "https://mindblower.ro/organizator-de-cosmetice-pentru-calatorie.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 187.0,
+   "pret": 57.4,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsucitor-creativ-sarbatori-fericite.html": {
-   "nume": "Sucitor creativ Cu Model Sarbatori fericite",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=7d6f546bc&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
+   "nume": "Cuier cu rama foto - Alb | Balvi",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=NxtxJFlfjZGC&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
+   "nume": "Geanta pentru pranz - Thank You, Thank You | Fisura",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-bijuterii-22-5x17x12cm-misterioasa-2.html": {
+   "nume": "Cutie de Bijuterii Misterioasa, Neagra, cu Bratara 7 Chakre CADOU",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/sucitor-creativ-sarbatori-fericite.html",
+   "dest": "https://mindblower.ro/cutie-bijuterii-22-5x17x12cm-misterioasa-2.html",
+   "cod": 200,
+   "stare": "stoc",
+   "motiv": "stoc epuizat",
+   "zile_eroare": 0
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=c20757a86&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
+   "nume": "Joc de societate Pandemic, Pe muchie de cutit, Extensie",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=f118d5a8d&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
+   "nume": "Set de modelare din plastilina cu rucsac, Crafy, Portocaliu-Bleu",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=telIo26D18wI&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Lampa de Noapte tip Proiector Galaxie Timebox,  Sunete Albe, Alb",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=YlwN7zJ6eJ4K&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Set 2 Bare Sprijin Timebox, Inox 40 Cm, Antiderapant, 32 Mm, 200 Kg",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fpatura-electrica-dubla-cu-timer-150-x-160-cm-camry-cr-7417": {
+   "nume": "Patura Electrica Dubla cu timer 150 X 160 cm Camry CR 7417",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://hotpick.ro/patura-electrica-dubla-cu-timer-150-x-160-cm-camry-cr-7417",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 49.9,
+   "pret": null,
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=r-4onxJjhppn&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
-   "nume": "GS-814-ALB-SET -Incarcator Retea Timebox, 65W, 5 Porturi, 3 x USB, Alb",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=uIKcpICjgvOF&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
-   "nume": "Pachet Auto Timebox, Type-C la USB-C, 120W, 1m, cu 2x soclu auto, 2 x USB, Alb",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=c4946ffca&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Set Caiet elegance + pix in cutie  personalizate pentru Doctor",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fmermaids-magic-painting-book-usborne": {
-   "nume": "Mermaids Magic Painting Book Usborne",
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Faparat-de-calcat-cu-aburi-cr-5033": {
+   "nume": "Aparat de calcat cu aburi CR 5033",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://hotpick.ro/mermaids-magic-painting-book-usborne",
-   "cod": 451,
-   "stare": "eroare",
-   "motiv": "eroare 451",
-   "zile_eroare": 1
+   "dest": "https://hotpick.ro/aparat-de-calcat-cu-aburi-cr-5033",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": null,
+   "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fidei-haioase-de-cadou%2Fclopo%25C8%259Bel-de-mas%25C4%2583-ring-for-success-cheam%25C4%2583-succesul-la-tine-pe-birou.html": {
    "nume": "Clopoțel de masă ring for success cheamă succesul la tine pe birou",
@@ -420,9 +423,8 @@
    "retea": "Profitshare",
    "dest": "https://www.libris.ro/joc/joc-tari-si-orase-magnetice/28509929",
    "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 35.0,
+   "stare": "stoc",
+   "motiv": "stoc epuizat",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fidei-haioase-de-cadou%2Fcarti-de-joc-jumbo-poker-xxl.html": {
@@ -525,7 +527,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 38.0,
+   "pret": null,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-copii%2Fcana-game-over.html": {
@@ -551,7 +553,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 39.99,
+   "pret": null,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=0099d91f4&redirect_to=https%3A%2F%2Fwww.glowmania.ro%2Fwellness-aromaterapie%2F26552-umidificator-de-aer-lumina-ambientala-led-multicolor-400-ml-autonomie-10-ore-oprire-automata-alimentare-usb-c-fsi17978.html": {
@@ -564,7 +566,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 22.0,
+   "pret": null,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-barbati%2Fjumatate-de-pahar-de-vin.html": {
@@ -821,7 +823,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 171.0,
+   "pret": null,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=0099d91f4&redirect_to=https%3A%2F%2Fwww.glowmania.ro%2Flampi-cu-lava-si-glitter%2F12433-lampa-de-veghe-magma-efect-tornada-led-rgb-006w-355-cm-alimentare-duala-28019.html": {
@@ -834,7 +836,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 187.09,
+   "pret": null,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fidei-haioase-de-cadou%2Fprosop-de-baie-pentru-bogati-dollar.html": {
@@ -989,7 +991,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 160.0,
+   "pret": null,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=0099d91f4&redirect_to=https%3A%2F%2Fwww.glowmania.ro%2Fwellness-aromaterapie%2F30948-difuzor-aromaterapie-si-umidificator-zortiva-200-ml-led-rgb-3d-3-uleiuri-parfumate-incluse-fsi00028224.html": {
@@ -1002,7 +1004,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 118.0,
+   "pret": null,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-de-craciun%2Fcalendar-magnetic.html": {
@@ -1020,17 +1022,17 @@
   }
  },
  "feed": {
-  "Mindblower.ro": 536,
+  "Mindblower.ro": 521,
   "Giftspot.ro": 383,
   "noriel.ro": 11450,
-  "carturesti.ro": 28489,
-  "3gifts.ro": 1492,
+  "carturesti.ro": 28349,
+  "3gifts.ro": 1527,
   "sabon.ro": 372,
-  "teilor.ro": 12425,
-  "timebox.ro": 1283,
-  "glowmania.ro": 3267,
-  "Watch24.ro": 25,
-  "Hotpick.ro": 663,
+  "teilor.ro": 12406,
+  "timebox.ro": 1275,
+  "glowmania.ro": 3259,
+  "Watch24.ro": 24,
+  "Hotpick.ro": 653,
   "Startdecor.ro": 2916
  }
 }
