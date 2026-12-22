@@ -1,66 +1,22 @@
-# Idei de cadouri - 2026-12-21
-10 produse alese din 63275 (pret 30-200 lei).
+# Idei de cadouri - 2026-12-22
+10 produse alese din 63148 (pret 30-200 lei).
 
 ---
 
-## 1. Organizator de cosmetice pentru calatorie
-**57 lei** · **-53%** · Mindblower.ro · cadouri secret santa
+## 1. Puzzle 208 piese - Children's Reversible Jigsaws - Dinosaurs | Boxer Gifts
+**54 lei** · **-50%** · carturesti.ro  · Board games
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/organizator-de-cosmetice-pentru-calatorie-946665.png)
+![poza](https://product-images.dc5.ro/2061106400-1.jpeg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Forganizator-de-cosmetice-pentru-calatorie.html
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Organizator de cosmetice pentru calatorie
-Acum la 57 lei (redus cu 53% de la 123 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 2. Cuier cu rama foto - Alb | Balvi
-**38 lei** · **-50%** · carturesti.ro  · Home & Deco
-
-![poza](https://product-images.dc5.ro/1047879-1.jpeg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=7d6f546bc&aff_code=3dece1a07&campaign_unique=07b5f0fed
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Cuier cu rama foto - Alb | Balvi
-Acum la 38 lei (redus cu 50% de la 77 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 3. Geanta pentru pranz - Thank You, Thank You | Fisura
-**64 lei** · **-50%** · carturesti.ro  · Fashion
-
-![poza](https://product-images.dc5.ro/1911912881-0.jpeg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=NxtxJFlfjZGC&aff_code=3dece1a07&campaign_unique=07b5f0fed
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=B53XCNt__9RN&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Geanta pentru pranz - Thank You, Thank You | Fisura
-Acum la 64 lei (redus cu 50% de la 129 lei).
+Puzzle 208 piese - Children's Reversible Jigsaws - Dinosaurs | Boxer Gifts
+Acum la 54 lei (redus cu 50% de la 108 lei).
 
 Link în bio 🔗
 
@@ -69,42 +25,20 @@ Link în bio 🔗
 
 ---
 
-## 4. Cutie de Bijuterii Misterioasa, Neagra, cu Bratara 7 Chakre CADOU
-**167 lei** · **-44%** · Mindblower.ro · Top 100 Cadouri
+## 2. Lumanare parfumata - Santorini - Pink ceramic - Smochina neagra & Maslina | Paddywax
+**56 lei** · **-60%** · carturesti.ro  · Home & Deco
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cutie-de-bijuterii-misterioasa-neagra-cu-bratara-7-chakre-cadou-302458.jpg)
+![poza](https://product-images.dc5.ro/1691650141-2.jpeg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-bijuterii-22-5x17x12cm-misterioasa-2.html
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=OOApX-jvDQXi&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
-Idee de cadou care chiar se folosește 👇
+Cadou sub radar, efect garantat ✨
 
-Cutie de Bijuterii Misterioasa, Neagra, cu Bratara 7 Chakre CADOU
-Acum la 167 lei (redus cu 44% de la 296 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 5. Joc de societate Pandemic, Pe muchie de cutit, Extensie
-**80 lei** · **-50%** · noriel.ro  · Jocuri de societate
-
-![poza](https://noriel.ro/media/catalog/product/z/m/zmg71101ro_001w_joc_de_societate_pandemic_pe_muchie_de_cutit_extensie.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=c20757a86&aff_code=3dece1a07&campaign_unique=bb3071a7d
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Joc de societate Pandemic, Pe muchie de cutit, Extensie
-Acum la 80 lei (redus cu 50% de la 160 lei).
+Lumanare parfumata - Santorini - Pink ceramic - Smochina neagra & Maslina | Paddywax
+Acum la 56 lei (redus cu 60% de la 139 lei).
 
 Link în bio 🔗
 
@@ -113,20 +47,20 @@ Link în bio 🔗
 
 ---
 
-## 6. Set de modelare din plastilina cu rucsac, Crafy, Portocaliu-Bleu
-**40 lei** · **-50%** · noriel.ro  · Seturi de modelare
+## 3. Termos Glont Auriu
+**56 lei** · **-55%** · Mindblower.ro · cadouri secret santa
 
-![poza](https://noriel.ro/media/catalog/product/s/0/s01002786_8680863027868_set_de_modelare_din_plastilina_cu_rucsac_crafy_3_.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/termos-glont-auriu-185081.png)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=f118d5a8d&aff_code=3dece1a07&campaign_unique=bb3071a7d
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftermos-glont-auriu.html
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Set de modelare din plastilina cu rucsac, Crafy, Portocaliu-Bleu
-Acum la 40 lei (redus cu 50% de la 80 lei).
+Termos Glont Auriu
+Acum la 56 lei (redus cu 55% de la 124 lei).
 
 Link în bio 🔗
 
@@ -135,20 +69,20 @@ Link în bio 🔗
 
 ---
 
-## 7. Lampa de Noapte tip Proiector Galaxie Timebox,  Sunete Albe, Alb
-**125 lei** · **-46%** · timebox.ro · Home & Garden > Lighting > Night Lights & Ambient Lighting > Night Light Projectors
+## 4. Cana cadou de Craciun cu pereti dubli si capac - Oh-Brad-frumos
+**65 lei** · **-47%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/lampa-proiector-stele-bluetooth-sunete-albe-smart-GS-424-LAMP-AL.jpg?v=1782881949)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cana-cadou-de-craciun-cu-pereti-dubli-si-capac-oh-brad-frumos-803753.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=telIo26D18wI&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcana-cadou-de-craciun-oh-brad-frumos-cu-pereti-dubli.html
 
 **Caption propus:**
 
 ```
 Idee de cadou care chiar se folosește 👇
 
-Lampa de Noapte tip Proiector Galaxie Timebox,  Sunete Albe, Alb
-Acum la 125 lei (redus cu 46% de la 230 lei).
+Cana cadou de Craciun cu pereti dubli si capac - Oh-Brad-frumos
+Acum la 65 lei (redus cu 47% de la 122 lei).
 
 Link în bio 🔗
 
@@ -157,20 +91,20 @@ Link în bio 🔗
 
 ---
 
-## 8. Set 2 Bare Sprijin Timebox, Inox 40 Cm, Antiderapant, 32 Mm, 200 Kg
-**120 lei** · **-33%** · timebox.ro · Home & Garden > Bathroom Accessories > Safety Grab Bars
+## 5. Papusa LOL Surprise, OMG Loves Hello Kitty and Friends, Hello Kitty, 249870EUC
+**150 lei** · **-50%** · noriel.ro  · Papusi
 
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-2-bare-sprijin-timebox-inox-GS-799-SET-1.jpg?v=1791791909)
+![poza](https://noriel.ro/media/catalog/product/2/4/249702euc_n00024987_035051249870_1__1.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=YlwN7zJ6eJ4K&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=bo3_9luuNUSv&aff_code=3dece1a07&campaign_unique=bb3071a7d
 
 **Caption propus:**
 
 ```
-Nu știi ce să-i iei? 🎁
+Idee de cadou care chiar se folosește 👇
 
-Set 2 Bare Sprijin Timebox, Inox 40 Cm, Antiderapant, 32 Mm, 200 Kg
-Acum la 120 lei (redus cu 33% de la 180 lei).
+Papusa LOL Surprise, OMG Loves Hello Kitty and Friends, Hello Kitty, 249870EUC
+Acum la 150 lei (redus cu 50% de la 300 lei).
 
 Link în bio 🔗
 
@@ -179,42 +113,108 @@ Link în bio 🔗
 
 ---
 
-## 9. Patura Electrica Dubla cu timer 150 X 160 cm Camry CR 7417
-**200 lei** · **-26%** · Hotpick.ro · Paturi si perne electrice
+## 6. Trotineta pliabila cu 2 roti cu lumini, Chillafish, Flexxi Glow, Navy
+**150 lei** · **-50%** · noriel.ro  · Trotinete copii
 
-![poza](https://hotpick.ro/image/catalog/gomag/Patura-Electrica-Dubla-cu-timer-150-X-160-cm-Camry-CR-7417.jpg)
+![poza](https://noriel.ro/media/catalog/product/n/0/n01005403_5425029654037_1_.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fpatura-electrica-dubla-cu-timer-150-x-160-cm-camry-cr-7417
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=WWQ7-v-Y6DvQ&aff_code=3dece1a07&campaign_unique=bb3071a7d
 
 **Caption propus:**
 
 ```
-Pentru cine are deja tot 😄
+Cadou sub radar, efect garantat ✨
 
-Patura Electrica Dubla cu timer 150 X 160 cm Camry CR 7417
+Trotineta pliabila cu 2 roti cu lumini, Chillafish, Flexxi Glow, Navy
+Acum la 150 lei (redus cu 50% de la 300 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 7. Boxa portabila cu lumini RGB, Bluetooth, Sunet surround 360, 1200mah, Waterproof
+**80 lei** · **-38%** · timebox.ro · Electronics > Audio > Audio Components > Speakers
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/boxa-portabila-rezistanta-la-apa-timebox-lumini-rgb-GS-187-TG-157.jpg?v=1787994595)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=kiJqljOUojLB&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+
+**Caption propus:**
+
+```
+Cadou sub radar, efect garantat ✨
+
+Boxa portabila cu lumini RGB, Bluetooth, Sunet surround 360, 1200mah, Waterproof
+Acum la 80 lei (redus cu 38% de la 130 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 8. Set Calatorie Timebox, Type-C la USB-C, 66W, 1m, 3 x USB, Alb/Negru
+**138 lei** · **-31%** · timebox.ro · Electronics > Electronics Accessories > Power > Power Adapters & Chargers
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-calatorie-timebox-type-c-la-GS-826-NE-SET-1_286965d7-4013-425f-9939-d362bbe3c1cf.jpg?v=1792668428)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=iC4jwERTmOTV&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Set Calatorie Timebox, Type-C la USB-C, 66W, 1m, 3 x USB, Alb/Negru
+Acum la 138 lei (redus cu 31% de la 200 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 9. Set Rama foto si cana personalizate - Cadou Ziua mamei
+**129 lei** · 3gifts.ro  · Cadouri personalizate
+
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-rama-foto-si-cana-personalizate-cadou-pentru-mama-copie-469371.png)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=51e0a77fc&aff_code=3dece1a07&campaign_unique=d7287555a
+
+**Caption propus:**
+
+```
+Cadou sub radar, efect garantat ✨
+
+Set Rama foto si cana personalizate - Cadou Ziua mamei
+Costă 129 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 10. Umidificator cu ultrasunete 4 L  HUM-42
+**200 lei** · **-26%** · Hotpick.ro · Umidificatoare si Dezumidificatoare
+
+![poza](https://hotpick.ro/image/catalog/gomag/Umidificator-cu-ultrasunete-4-L-HUM-42.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fumidificator-cu-ultrasunete-4-l-hum-42
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Umidificator cu ultrasunete 4 L  HUM-42
 Acum la 200 lei (redus cu 26% de la 270 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 10. Aparat de calcat cu aburi CR 5033
-**115 lei** · **-23%** · Hotpick.ro · Fiare, statii & aparate de calcat cu abur
-
-![poza](https://hotpick.ro/image/catalog/gomag/Aparat-de-calcat-cu-aburi-CR-5033.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Faparat-de-calcat-cu-aburi-cr-5033
-
-**Caption propus:**
-
-```
-Nu știi ce să-i iei? 🎁
-
-Aparat de calcat cu aburi CR 5033
-Acum la 115 lei (redus cu 23% de la 150 lei).
 
 Link în bio 🔗
 

@@ -1,10 +1,8 @@
-# Postare Facebook – 2026-12-21
+# Postare Facebook – 2026-12-22
 
-## ⚠️ Linkuri de verificat (3)
+## ⚠️ Linkuri de verificat (1)
 
-- Cutie de Bijuterii Misterioasa, Neagra, cu Bratara 7 Chakre CADOU – stoc epuizat (în: ideile de azi)
-- 28509929 – stoc epuizat (în: listele Systeme)
-- Casca de baut bere – stoc epuizat (în: listele Systeme)
+- Casca de baut bere 1110 – stoc epuizat (în: listele Systeme)
 
 Detalii: idei/linkuri.md
 
@@ -13,20 +11,20 @@ Detalii: idei/linkuri.md
 
 ## Produsul ales
 
-**Organizator de cosmetice pentru calatorie** · 57 lei · -53% · Mindblower.ro
+**Lumanare parfumata - Santorini - Pink ceramic - Smochina neagra & Maslina | Paddywax** · 56 lei · -60% · carturesti.ro
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/organizator-de-cosmetice-pentru-calatorie-946665.png)
+![poza](https://product-images.dc5.ro/1691650141-2.jpeg)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-🎄 Mai sunt 4 zile până la Crăciun!
+🎄 Mai sunt 3 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Organizator de cosmetice pentru calatorie
-💸 57 lei în loc de ~121 lei (-53%)
+🎁 Lumanare parfumata - Santorini - Pink ceramic - Smochina neagra & Maslina | Paddywax
+💸 56 lei în loc de ~140 lei (-60%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -39,16 +37,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Organizator de cosmetice pentru calatorie – 57 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Forganizator-de-cosmetice-pentru-calatorie.html
+• Lumanare parfumata - Santorini - Pink ceramic - Smochina neagra & Maslina | Paddywax – 56 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=OOApX-jvDQXi&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Cuier cu rama foto - Alb | Balvi** · 38 lei · -50%
+**Termos Glont Auriu** · 56 lei · -55%
 
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=7d6f546bc&aff_code=3dece1a07&campaign_unique=07b5f0fed
+🔗 https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftermos-glont-auriu.html
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -62,11 +60,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-🎄 Mai sunt 4 zile până la Crăciun!
+🎄 Mai sunt 3 zile până la Crăciun!
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Organizator de cosmetice pentru calatorie
-💸 57 lei în loc de ~121 lei (-53%)
+🎁 Lumanare parfumata - Santorini - Pink ceramic - Smochina neagra & Maslina | Paddywax
+💸 56 lei în loc de ~140 lei (-60%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -82,12 +80,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁
+Etichetează pe cine trebuie să vadă asta 😉🎁
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Set de modelare din plastilina cu rucsac – 40 lei (în loc de 80 lei)
-2️⃣ Cuier cu rama foto – 38 lei (în loc de 76 lei)
-3️⃣ Organizator de cosmetice pentru calatorie – 57 lei (în loc de 121 lei)
+1️⃣ Puzzle 208 piese – 54 lei (în loc de 108 lei)
+2️⃣ Termos Glont Auriu – 56 lei (în loc de 124 lei)
+3️⃣ Lumanare parfumata – 56 lei (în loc de 140 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -103,21 +101,21 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Băieți, salvați asta 📌 5 cadouri pentru ea sub 100 de lei (Partea 4)
+Fete, salvați asta 📌 5 cadouri pentru el sub 200 de lei (Partea 3)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Cana personalizata – 37 lei
-2. Husa curatare incaltaminte in masina spalat – 44 lei
-3. Lumanare – 50 lei
-4. Lumanare parfumata – 56 lei
-5. LEGO® Botanicals – 56 lei
+1. Aparat de masaj electric multifunctional pentru scalp si… – 63 lei
+2. Jucarie de plus Barrado – 66 lei
+3. Carti de Joc Placate cu Aur 24K si cutie eleganta din lemn – 78 lei
+4. Jucarie de plus – 78 lei
+5. Ceas de perete – 80 lei
 
-👉 Dacă iei unul singur: nr. 3, Lumanare.
+👉 Dacă iei unul singur: nr. 1, Aparat de masaj electric multifunctional pentru scalp si….
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)
 
-#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget
+#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.
