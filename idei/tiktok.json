@@ -1,84 +1,67 @@
 {
- "data": "2026-12-22",
+ "data": "2026-12-23",
  "tema": {
-  "cheie": "el200",
-  "kicker": "Fete, salvați asta",
-  "titlu": "cadouri pentru el sub 200 de lei",
-  "nu": [
-   "dama",
-   "femei",
-   "bijuter",
-   "cercei",
-   "colier",
-   "ruj",
-   "machiaj",
-   "unghii",
-   "manichiur",
-   "pentru ea",
-   "fete",
-   "iubita",
-   "sotie",
-   "mama",
-   "gnom"
-  ],
+  "cheie": "sub50",
+  "kicker": "Secret Santa? Salvează asta",
+  "titlu": "cadouri sub 50 de lei care nu par ieftine",
   "pret": [
-   60,
-   200
+   20,
+   50
   ],
-  "tag": "#cadouripentruel"
+  "tag": "#secretsanta"
  },
  "parte": 3,
  "produse": [
   {
-   "nume": "Aparat de masaj electric multifunctional pentru scalp si corp",
-   "nume_scurt": "Aparat de masaj electric multifunctional pentru scalp si…",
-   "pret": 62.9,
-   "pret_vechi": 179.0,
-   "discount": 65,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/aparat-de-masaj-electric-multifunctional-pentru-scalp-si-corp-643288.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fdispozitiv-electric-pentru-masaj-capilar.html"
-  },
-  {
-   "nume": "Jucarie de plus Barrado, Pinocchio, 26 cm",
-   "nume_scurt": "Jucarie de plus Barrado",
-   "pret": 65.99,
-   "pret_vechi": 109.99,
-   "discount": 40,
-   "imagine": "https://noriel.ro/media/catalog/product/n/0/n00008235_jucarie_de_plus_barrado_pinocchio_26_cm.jpg",
-   "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=1a1d3262b&aff_code=3dece1a07&campaign_unique=bb3071a7d"
-  },
-  {
-   "nume": "Carti de Joc Placate cu Aur 24K si cutie eleganta din lemn",
-   "nume_scurt": "Carti de Joc Placate cu Aur 24K si cutie eleganta din lemn",
-   "pret": 77.9,
-   "pret_vechi": 156.0,
-   "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/carti-de-joc-placate-cu-aur-24k-si-cutie-eleganta-din-lemn-823189.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcarti-de-joc-aurite.html"
-  },
-  {
-   "nume": "Jucarie de plus, Barrado, Yennefer The Witcher, 27 cm",
-   "nume_scurt": "Jucarie de plus",
-   "pret": 77.99,
-   "pret_vechi": 129.99,
-   "discount": 40,
-   "imagine": "https://noriel.ro/media/catalog/product/8/4/8436591581291_pl16001812_001_yennefer_the_witcher_27_cm.jpg",
-   "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=2dc28ff58&aff_code=3dece1a07&campaign_unique=bb3071a7d"
-  },
-  {
-   "nume": "Ceas de perete - Cactus | Fisura",
-   "nume_scurt": "Ceas de perete",
-   "pret": 79.5,
-   "pret_vechi": 159.0,
-   "discount": 50,
-   "imagine": "https://product-images.dc5.ro/4315274116-1.jpeg",
+   "nume": "Suport farfurie - Emma Bridgewater | Elite Gift Boxes",
+   "nume_scurt": "Suport farfurie",
+   "pret": 21.6,
+   "pret_vechi": 54.0,
+   "discount": 60,
+   "imagine": "https://product-images.dc5.ro/49181265-0.jpeg",
    "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=fCBye3PQ-_xH&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=33386218b&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "Felicitare de Craciun 3D Oras de poveste",
+   "nume_scurt": "Felicitare de Craciun 3D Oras de poveste",
+   "pret": 24.9,
+   "pret_vechi": 72.0,
+   "discount": 65,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/felicitare-de-craciun-3d-oras-de-poveste-935985.jpg",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ffelicitare-de-craciun-3d-oras-de-poveste.html"
+  },
+  {
+   "nume": "Husa de Protectie Timebox, Apple iPhone 13 Pro, Microfibra in Interior, Rosu",
+   "nume_scurt": "Husa de Protectie Timebox",
+   "pret": 26.99,
+   "pret_vechi": 54.99,
+   "discount": 51,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/41051804-1.jpg?v=1759833613",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=xW70xKuV-pEz&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+  },
+  {
+   "nume": "Instalatie decorativa - Extra Long - Silver String Lights | Kikkerland",
+   "nume_scurt": "Instalatie decorativa",
+   "pret": 27.65,
+   "pret_vechi": 79.0,
+   "discount": 65,
+   "imagine": "https://product-images.dc5.ro/207307227-1.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=8cb689230&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "Umbrela Indragostitilor, Inima rosie",
+   "nume_scurt": "Umbrela Indragostitilor",
+   "pret": 27.9,
+   "pret_vechi": 155.0,
+   "discount": 82,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/umbrela-indragostitilor-inima-rosie-619978.jpg",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fumbrela-indragostitilor.html"
   }
  ],
- "text": "Fete, salvați asta 📌 5 cadouri pentru el sub 200 de lei (Partea 3)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Aparat de masaj electric multifunctional pentru scalp si… – 63 lei\n2. Jucarie de plus Barrado – 66 lei\n3. Carti de Joc Placate cu Aur 24K si cutie eleganta din lemn – 78 lei\n4. Jucarie de plus – 78 lei\n5. Ceas de perete – 80 lei\n\n👉 Dacă iei unul singur: nr. 1, Aparat de masaj electric multifunctional pentru scalp si….\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Secret Santa? Salvează asta 📌 5 cadouri sub 50 de lei care nu par ieftine (Partea 3)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Suport farfurie – 22 lei\n2. Felicitare de Craciun 3D Oras de poveste – 25 lei\n3. Husa de Protectie Timebox – 27 lei\n4. Instalatie decorativa – 28 lei\n5. Umbrela Indragostitilor – 28 lei\n\n👉 Dacă iei unul singur: nr. 5, Umbrela Indragostitilor.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget"
 }
