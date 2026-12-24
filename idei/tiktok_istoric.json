@@ -6,7 +6,7 @@
   "mos50": 5,
   "el200": 3,
   "sub50": 3,
-  "ea200": 2,
+  "ea200": 3,
   "redus": 2
  },
  "folosite": {
@@ -30,7 +30,7 @@
   "3gifts.ro|IN-56-0210532-Y1 E": "2026-11-30",
   "Giftspot.ro|26104": "2026-11-30",
   "Mindblower.ro|4291": "2026-11-30",
-  "Watch24.ro|CEAS-10": "2026-11-30",
+  "Watch24.ro|CEAS-10": "2026-12-24",
   "Hotpick.ro|94016": "2026-11-30",
   "Giftspot.ro|6371753": "2026-11-30",
   "3gifts.ro|5030457-001": "2026-11-30",
@@ -210,8 +210,12 @@
   "carturesti.ro|49181265": "2026-12-23",
   "Mindblower.ro|4535": "2026-12-23",
   "timebox.ro|55855582544256": "2026-12-23",
-  "carturesti.ro|207307227": "2026-12-23"
+  "carturesti.ro|207307227": "2026-12-23",
+  "carturesti.ro|1981677557": "2026-12-24",
+  "carturesti.ro|2318576289": "2026-12-24",
+  "Mindblower.ro|4515.White": "2026-12-24",
+  "Mindblower.ro|4514.Black": "2026-12-24"
  },
- "ultima_zi": "2026-12-23",
- "ultima_tema": "sub50"
+ "ultima_zi": "2026-12-24",
+ "ultima_tema": "ea200"
 }

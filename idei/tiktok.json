@@ -1,67 +1,78 @@
 {
- "data": "2026-12-23",
+ "data": "2026-12-24",
  "tema": {
-  "cheie": "sub50",
-  "kicker": "Secret Santa? Salvează asta",
-  "titlu": "cadouri sub 50 de lei care nu par ieftine",
-  "pret": [
-   20,
-   50
+  "cheie": "ea200",
+  "kicker": "Băieți, salvați asta",
+  "titlu": "cadouri pentru ea sub 200 de lei",
+  "nu": [
+   "barbat",
+   "barba",
+   "pentru el",
+   "baieti",
+   "whisky",
+   "bere",
+   "tata",
+   "aftershave",
+   "brichet"
   ],
-  "tag": "#secretsanta"
+  "pret": [
+   60,
+   200
+  ],
+  "tag": "#cadouripentruea"
  },
  "parte": 3,
  "produse": [
   {
-   "nume": "Suport farfurie - Emma Bridgewater | Elite Gift Boxes",
-   "nume_scurt": "Suport farfurie",
-   "pret": 21.6,
-   "pret_vechi": 54.0,
-   "discount": 60,
-   "imagine": "https://product-images.dc5.ro/49181265-0.jpeg",
+   "nume": "Ceas dama Quartz, Geneva Crystal Auriu",
+   "nume_scurt": "Ceas dama Quartz",
+   "pret": 60.0,
+   "pret_vechi": 120.0,
+   "discount": 50,
+   "imagine": "https://www.watch24.ro/images/products/img1/2292/full/ceas-dama-geneva-crystal-auriu-4521.jpeg",
+   "magazin": "Watch24.ro",
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2292-ceas-dama-quartz-geneva-crystal-auriu%2F"
+  },
+  {
+   "nume": "Lumanare parfumata - Dune - Pink Ceramic - Wildflowers and Birch | Paddywax",
+   "nume_scurt": "Lumanare parfumata",
+   "pret": 62.5,
+   "pret_vechi": 125.0,
+   "discount": 50,
+   "imagine": "https://product-images.dc5.ro/1981677557-1.png",
    "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=33386218b&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=P16rjIddJQoG&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Felicitare de Craciun 3D Oras de poveste",
-   "nume_scurt": "Felicitare de Craciun 3D Oras de poveste",
-   "pret": 24.9,
-   "pret_vechi": 72.0,
-   "discount": 65,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/felicitare-de-craciun-3d-oras-de-poveste-935985.jpg",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ffelicitare-de-craciun-3d-oras-de-poveste.html"
-  },
-  {
-   "nume": "Husa de Protectie Timebox, Apple iPhone 13 Pro, Microfibra in Interior, Rosu",
-   "nume_scurt": "Husa de Protectie Timebox",
-   "pret": 26.99,
-   "pret_vechi": 54.99,
-   "discount": 51,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/41051804-1.jpg?v=1759833613",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=xW70xKuV-pEz&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
-  },
-  {
-   "nume": "Instalatie decorativa - Extra Long - Silver String Lights | Kikkerland",
-   "nume_scurt": "Instalatie decorativa",
-   "pret": 27.65,
-   "pret_vechi": 79.0,
-   "discount": 65,
-   "imagine": "https://product-images.dc5.ro/207307227-1.jpeg",
+   "nume": "Set 4 lumanari - Pink & Blush | Paddywax",
+   "nume_scurt": "Set 4 lumanari",
+   "pret": 70.0,
+   "pret_vechi": 140.0,
+   "discount": 50,
+   "imagine": "https://product-images.dc5.ro/2318576289-0.jpeg",
    "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=8cb689230&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=iBdhuujEzSdE&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Umbrela Indragostitilor, Inima rosie",
-   "nume_scurt": "Umbrela Indragostitilor",
-   "pret": 27.9,
-   "pret_vechi": 155.0,
-   "discount": 82,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/umbrela-indragostitilor-inima-rosie-619978.jpg",
+   "nume": "Colier Purificator Aer Alb",
+   "nume_scurt": "Colier Purificator Aer Alb",
+   "pret": 84.91,
+   "pret_vechi": 179.0,
+   "discount": 53,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/colier-purificator-aer-alb-850208.jpg",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fumbrela-indragostitilor.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcolier-purificator-aer-alb.html"
+  },
+  {
+   "nume": "Bratara Purificator aer Clear Air Neagra",
+   "nume_scurt": "Bratara Purificator aer Clear Air Neagra",
+   "pret": 109.51,
+   "pret_vechi": 219.0,
+   "discount": 50,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/bratara-purificator-aer-clear-air-neagra-192298.jpg",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fbratara-purificator-aer-clear-air-neagra.html"
   }
  ],
- "text": "Secret Santa? Salvează asta 📌 5 cadouri sub 50 de lei care nu par ieftine (Partea 3)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Suport farfurie – 22 lei\n2. Felicitare de Craciun 3D Oras de poveste – 25 lei\n3. Husa de Protectie Timebox – 27 lei\n4. Instalatie decorativa – 28 lei\n5. Umbrela Indragostitilor – 28 lei\n\n👉 Dacă iei unul singur: nr. 5, Umbrela Indragostitilor.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Băieți, salvați asta 📌 5 cadouri pentru ea sub 200 de lei (Partea 3)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Ceas dama Quartz – 60 lei\n2. Lumanare parfumata – 62 lei\n3. Set 4 lumanari – 70 lei\n4. Colier Purificator Aer Alb – 85 lei\n5. Bratara Purificator aer Clear Air Neagra – 110 lei\n\n👉 Dacă iei unul singur: nr. 4, Colier Purificator Aer Alb.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget"
 }

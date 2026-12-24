@@ -1,31 +1,30 @@
-# Postare Facebook – 2026-12-23
+# Postare Facebook – 2026-12-24
 
-## ⚠️ Linkuri de verificat (2)
+## ⚠️ Linkuri de verificat (1)
 
 - Casca de baut bere 1110 – stoc epuizat (în: listele Systeme)
-- 27497 proiector galaxie cu led timer rotatie 360 grade 12 diapozitive reglare viteza si focalizare usb fsi18002 – stoc epuizat (în: listele Systeme)
 
 Detalii: idei/linkuri.md
 
 ---
-**Tema:** Numărătoare inversă de Crăciun 🎄 · **Postare:** automat, ~06:00
+**Tema:** Gadgeturi și idei trăsnite · **Postare:** automat, ~06:00
 
 ## Produsul ales
 
-**Jucarie de plus din bumbac organic, Picca Loulou, Zebra Ziggy, 25 cm** · 50 lei · -69% · noriel.ro
+**Tastatura Mecanica Gaming Timebox, Red Swtich, 60%, iluminare RGB, Alb** · 150 lei · -47% · timebox.ro
 
-![poza](https://noriel.ro/media/catalog/product/n/0/n00015073_8719066012439_1.jpg)
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/tastatura-mecanica-gaming-office-timebox-csgo-fornite-lol-copii11.jpg?v=1784789556)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-🎄 Mai sunt 2 zile până la Crăciun!
+Nu știi ce să cumperi? Gadgeturi și idei trăsnite 🎁
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Jucarie de plus din bumbac organic, Picca Loulou, Zebra Ziggy, 25 cm
-💸 50 lei în loc de ~161 lei (-69%)
+🎁 Tastatura Mecanica Gaming Timebox, Red Swtich, 60%, iluminare RGB, Alb
+💸 150 lei în loc de ~283 lei (-47%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -38,22 +37,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Jucarie de plus din bumbac organic, Picca Loulou, Zebra Ziggy, 25 cm – 50 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=fdac6959a&aff_code=3dece1a07&campaign_unique=bb3071a7d
+• Tastatura Mecanica Gaming Timebox, Red Swtich, 60%, iluminare RGB, Alb – 150 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=tBKv7MxYgnbo&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Portfard - Space | Catseye** · 66 lei · -60%
+**Set de joaca, Miniverse, Make It Mini Plush, 598039EUC** · 90 lei · -25%
 
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=HaJ0QdCo0fzm&aff_code=3dece1a07&campaign_unique=07b5f0fed
-
-## Postare de interacțiune (opțional, seara, fără produs)
-
-```
-Care a fost cel mai ciudat cadou pe care l-ai primit vreodată? 😅 Scrie-ne mai jos!
-```
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=y3EbWKgXkm74&aff_code=3dece1a07&campaign_unique=bb3071a7d
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -67,11 +60,11 @@ Care a fost cel mai ciudat cadou pe care l-ai primit vreodată? 😅 Scrie-ne ma
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-🎄 Mai sunt 2 zile până la Crăciun!
+Nu știi ce să cumperi? Gadgeturi și idei trăsnite 🎁
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Jucarie de plus din bumbac organic, Picca Loulou, Zebra Ziggy, 25 cm
-💸 50 lei în loc de ~161 lei (-69%)
+🎁 Tastatura Mecanica Gaming Timebox, Red Swtich, 60%, iluminare RGB, Alb
+💸 150 lei în loc de ~283 lei (-47%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -87,12 +80,11 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Pentru cine zice că „nu vrea nimic” de Crăciun 🎄
+Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Dispenser dublu pentru cereale – 117 lei (în loc de 254 lei)
-2️⃣ Portfard – 66 lei (în loc de 165 lei)
-3️⃣ Jucarie de plus din bumbac organic – 50 lei (în loc de 161 lei)
+🎁 Tabla - Dutch Tiles | Dutch Design
+💸 Răspunsul: 32 lei în loc de 80 lei (-60%)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -108,21 +100,21 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Secret Santa? Salvează asta 📌 5 cadouri sub 50 de lei care nu par ieftine (Partea 3)
+Băieți, salvați asta 📌 5 cadouri pentru ea sub 200 de lei (Partea 3)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Suport farfurie – 22 lei
-2. Felicitare de Craciun 3D Oras de poveste – 25 lei
-3. Husa de Protectie Timebox – 27 lei
-4. Instalatie decorativa – 28 lei
-5. Umbrela Indragostitilor – 28 lei
+1. Ceas dama Quartz – 60 lei
+2. Lumanare parfumata – 62 lei
+3. Set 4 lumanari – 70 lei
+4. Colier Purificator Aer Alb – 85 lei
+5. Bratara Purificator aer Clear Air Neagra – 110 lei
 
-👉 Dacă iei unul singur: nr. 5, Umbrela Indragostitilor.
+👉 Dacă iei unul singur: nr. 4, Colier Purificator Aer Alb.
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)
 
-#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget
+#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.
