@@ -1,30 +1,31 @@
-# Postare Facebook – 2026-12-24
+# Postare Facebook – 2026-12-25
 
-## ⚠️ Linkuri de verificat (1)
+## ⚠️ Linkuri de verificat (2)
 
 - Casca de baut bere 1110 – stoc epuizat (în: listele Systeme)
+- 27497 proiector galaxie cu led timer rotatie 360 grade 12 diapozitive reglare viteza si focalizare usb fsi18002 – stoc epuizat (în: listele Systeme)
 
 Detalii: idei/linkuri.md
 
 ---
-**Tema:** Gadgeturi și idei trăsnite · **Postare:** automat, ~06:00
+**Tema:** Cea mai mare reducere a săptămânii · **Postare:** automat, ~06:00
 
 ## Produsul ales
 
-**Tastatura Mecanica Gaming Timebox, Red Swtich, 60%, iluminare RGB, Alb** · 150 lei · -47% · timebox.ro
+**Tamburina Ploaie Steel Tongue Drum pentru Gradina si Meditatie, Verde** · 100 lei · -57% · timebox.ro
 
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/tastatura-mecanica-gaming-office-timebox-csgo-fornite-lol-copii11.jpg?v=1784789556)
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/tamburina-ploaie-toba-mediatie.jpg?v=1787560895)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-Nu știi ce să cumperi? Gadgeturi și idei trăsnite 🎁
+Nu știi ce să cumperi? Cea mai mare reducere a săptămânii 🎁
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Tastatura Mecanica Gaming Timebox, Red Swtich, 60%, iluminare RGB, Alb
-💸 150 lei în loc de ~283 lei (-47%)
+🎁 Tamburina Ploaie Steel Tongue Drum pentru Gradina si Meditatie, Verde
+💸 100 lei în loc de ~233 lei (-57%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -37,16 +38,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Tastatura Mecanica Gaming Timebox, Red Swtich, 60%, iluminare RGB, Alb – 150 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=tBKv7MxYgnbo&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+• Tamburina Ploaie Steel Tongue Drum pentru Gradina si Meditatie, Verde – 100 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=LfrO5YsFynbY&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Set de joaca, Miniverse, Make It Mini Plush, 598039EUC** · 90 lei · -25%
+**Incarcator Retea Timebox, 3 Porturi, 30W, 1 x Type-C, 1 x USB, Alb** · 49 lei · -53%
 
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=y3EbWKgXkm74&aff_code=3dece1a07&campaign_unique=bb3071a7d
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=rmpCQw4M9WLe&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -60,11 +61,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-Nu știi ce să cumperi? Gadgeturi și idei trăsnite 🎁
+Nu știi ce să cumperi? Cea mai mare reducere a săptămânii 🎁
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Tastatura Mecanica Gaming Timebox, Red Swtich, 60%, iluminare RGB, Alb
-💸 150 lei în loc de ~283 lei (-47%)
+🎁 Tamburina Ploaie Steel Tongue Drum pentru Gradina si Meditatie, Verde
+💸 100 lei în loc de ~233 lei (-57%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -80,11 +81,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!
+Etichetează pe cine trebuie să vadă asta 😉🎁
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Tabla - Dutch Tiles | Dutch Design
-💸 Răspunsul: 32 lei în loc de 80 lei (-60%)
+1️⃣ Dispozitiv perna cervicala pentru relaxarea Gatului si… – 54 lei (în loc de 108 lei)
+2️⃣ Incarcator Retea Timebox – 49 lei (în loc de 104 lei)
+3️⃣ Tamburina Ploaie Steel Tongue Drum pentru Gradina si… – 100 lei (în loc de 233 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -100,21 +102,21 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Băieți, salvați asta 📌 5 cadouri pentru ea sub 200 de lei (Partea 3)
+Salvează până nu se termină 📌 5 cadouri reduse la jumătate de preț (Partea 3)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Ceas dama Quartz – 60 lei
-2. Lumanare parfumata – 62 lei
-3. Set 4 lumanari – 70 lei
-4. Colier Purificator Aer Alb – 85 lei
-5. Bratara Purificator aer Clear Air Neagra – 110 lei
+1. Cana cafea de Craciun din sticla transparenta – 40 lei
+2. Decoratiune Picca Loulou – 40 lei
+3. Joc magnetic de aruncare – 40 lei
+4. Jucarie de plus din bumbac organic – 50 lei
+5. Puzzle 208 piese – 54 lei
 
-👉 Dacă iei unul singur: nr. 4, Colier Purificator Aer Alb.
+👉 Dacă iei unul singur: nr. 4, Jucarie de plus din bumbac organic.
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)
 
-#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget
+#reduceri #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.
