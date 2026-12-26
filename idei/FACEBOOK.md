@@ -1,31 +1,30 @@
-# Postare Facebook – 2026-12-25
+# Postare Facebook – 2026-12-26
 
-## ⚠️ Linkuri de verificat (2)
+## ⚠️ Linkuri de verificat (1)
 
-- Casca de baut bere 1110 – stoc epuizat (în: listele Systeme)
-- 27497 proiector galaxie cu led timer rotatie 360 grade 12 diapozitive reglare viteza si focalizare usb fsi18002 – stoc epuizat (în: listele Systeme)
+- Jumatate de pahar de vin – stoc epuizat (în: listele Systeme)
 
 Detalii: idei/linkuri.md
 
 ---
-**Tema:** Cea mai mare reducere a săptămânii · **Postare:** automat, ~06:00
+**Tema:** Pentru copii · **Postare:** automat, ~06:00
 
 ## Produsul ales
 
-**Tamburina Ploaie Steel Tongue Drum pentru Gradina si Meditatie, Verde** · 100 lei · -57% · timebox.ro
+**Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej** · 161 lei · -60% · timebox.ro
 
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/tamburina-ploaie-toba-mediatie.jpg?v=1787560895)
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/cort-copii-camera-baieti-fete-spatiu-joaca-timebox-1.jpg?v=1787558679)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-Nu știi ce să cumperi? Cea mai mare reducere a săptămânii 🎁
+Pentru copii: ideea de azi ✨
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Tamburina Ploaie Steel Tongue Drum pentru Gradina si Meditatie, Verde
-💸 100 lei în loc de ~233 lei (-57%)
+🎁 Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej
+💸 161 lei în loc de ~402 lei (-60%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -38,16 +37,22 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Tamburina Ploaie Steel Tongue Drum pentru Gradina si Meditatie, Verde – 100 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=LfrO5YsFynbY&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+• Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej – 161 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=n7SkTiWHunCq&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Incarcator Retea Timebox, 3 Porturi, 30W, 1 x Type-C, 1 x USB, Alb** · 49 lei · -53%
+**LEGO® Disney Pixar - Kevin si Dug (43290)** · 192 lei · -40%
 
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=rmpCQw4M9WLe&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=zaQxdE8ILa-Q&aff_code=3dece1a07&campaign_unique=bb3071a7d
+
+## Postare de interacțiune (opțional, seara, fără produs)
+
+```
+Buget de cadouri anul ăsta: 50, 100 sau 200 lei de persoană? Votează în comentarii 👇
+```
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -61,11 +66,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-Nu știi ce să cumperi? Cea mai mare reducere a săptămânii 🎁
+Pentru copii: ideea de azi ✨
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Tamburina Ploaie Steel Tongue Drum pentru Gradina si Meditatie, Verde
-💸 100 lei în loc de ~233 lei (-57%)
+🎁 Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej
+💸 161 lei în loc de ~402 lei (-60%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -81,12 +86,11 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Etichetează pe cine trebuie să vadă asta 😉🎁
+Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Dispozitiv perna cervicala pentru relaxarea Gatului si… – 54 lei (în loc de 108 lei)
-2️⃣ Incarcator Retea Timebox – 49 lei (în loc de 104 lei)
-3️⃣ Tamburina Ploaie Steel Tongue Drum pentru Gradina si… – 100 lei (în loc de 233 lei)
+🎁 Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej
+💸 Răspunsul: 161 lei în loc de 402 lei (-60%)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -102,21 +106,21 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Salvează până nu se termină 📌 5 cadouri reduse la jumătate de preț (Partea 3)
+Fete, salvați asta 📌 5 cadouri pentru el sub 100 de lei (Partea 4)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Cana cafea de Craciun din sticla transparenta – 40 lei
-2. Decoratiune Picca Loulou – 40 lei
-3. Joc magnetic de aruncare – 40 lei
-4. Jucarie de plus din bumbac organic – 50 lei
-5. Puzzle 208 piese – 54 lei
+1. Suport multifunctional pentru tableta – 50 lei
+2. Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata – 74 lei
+3. Jucarie de plus – 77 lei
+4. Ceas barbatesc Hannah Martin – 79 lei
+5. Lampa de birou LED RGB 5W – 80 lei
 
-👉 Dacă iei unul singur: nr. 4, Jucarie de plus din bumbac organic.
+👉 Dacă iei unul singur: nr. 2, Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata.
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)
 
-#reduceri #ideidecadouri #cadouricraciun #cadouripebuget
+#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.

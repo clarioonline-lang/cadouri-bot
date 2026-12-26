@@ -1,68 +1,84 @@
 {
- "data": "2026-12-25",
+ "data": "2026-12-26",
  "tema": {
-  "cheie": "redus",
-  "kicker": "Salvează până nu se termină",
-  "titlu": "cadouri reduse la jumătate de preț",
+  "cheie": "el100",
+  "kicker": "Fete, salvați asta",
+  "titlu": "cadouri pentru el sub 100 de lei",
+  "nu": [
+   "dama",
+   "femei",
+   "bijuter",
+   "cercei",
+   "colier",
+   "ruj",
+   "machiaj",
+   "unghii",
+   "manichiur",
+   "pentru ea",
+   "fete",
+   "iubita",
+   "sotie",
+   "mama",
+   "gnom"
+  ],
   "pret": [
    30,
-   200
+   100
   ],
-  "discount": 40,
-  "tag": "#reduceri"
+  "tag": "#cadouripentruel"
  },
- "parte": 3,
+ "parte": 4,
  "produse": [
   {
-   "nume": "Cana cafea de Craciun din sticla transparenta",
-   "nume_scurt": "Cana cafea de Craciun din sticla transparenta",
-   "pret": 39.91,
-   "pret_vechi": 102.0,
-   "discount": 61,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cana-cafea-de-craciun-din-sticla-transparenta-742064.jpg",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcana-de-cafea-christmas-time.html"
-  },
-  {
-   "nume": "Decoratiune Picca Loulou, Luna cu stele aurii, 45 cm",
-   "nume_scurt": "Decoratiune Picca Loulou",
-   "pret": 39.99,
-   "pret_vechi": 119.99,
-   "discount": 67,
-   "imagine": "https://noriel.ro/media/catalog/product/n/0/n00040015_8719066007138.jpg",
-   "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=69337ffd9&aff_code=3dece1a07&campaign_unique=bb3071a7d"
-  },
-  {
-   "nume": "Joc magnetic de aruncare, Scratch, Maimuta amuzanta",
-   "nume_scurt": "Joc magnetic de aruncare",
-   "pret": 39.99,
-   "pret_vechi": 109.99,
-   "discount": 64,
-   "imagine": "https://noriel.ro/media/catalog/product/5/4/5414561821540_6182154_001w_joc_magnetic_de_aruncare_scratch_maimuta_amuzanta_2_.jpg",
-   "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=802752483&aff_code=3dece1a07&campaign_unique=bb3071a7d"
-  },
-  {
-   "nume": "Jucarie de plus din bumbac organic, Picca Loulou, Elefantul Elliot, 25 cm",
-   "nume_scurt": "Jucarie de plus din bumbac organic",
-   "pret": 49.99,
-   "pret_vechi": 159.99,
-   "discount": 69,
-   "imagine": "https://noriel.ro/media/catalog/product/n/0/n00015072_8719066012422_1.jpg",
-   "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=caf91d28c&aff_code=3dece1a07&campaign_unique=bb3071a7d"
-  },
-  {
-   "nume": "Puzzle 208 piese - Children's Reversible Jigsaws - Dinosaurs | Boxer Gifts",
-   "nume_scurt": "Puzzle 208 piese",
-   "pret": 54.0,
-   "pret_vechi": 108.0,
+   "nume": "Suport multifunctional pentru tableta",
+   "nume_scurt": "Suport multifunctional pentru tableta",
+   "pret": 49.5,
+   "pret_vechi": 99.0,
    "discount": 50,
-   "imagine": "https://product-images.dc5.ro/2061106400-1.jpeg",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=B53XCNt__9RN&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/suport-multifunctional-pentru-tableta-943060.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsuport-multifunctional-pentru-telefon-si-tableta.html"
+  },
+  {
+   "nume": "Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata",
+   "nume_scurt": "Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata",
+   "pret": 74.4,
+   "pret_vechi": 158.0,
+   "discount": 53,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/unealta-multifunctionala-ciocan-12-in-1-cel-mai-bun-tata-264615.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Funealta-multifunctionala-ciocan-12-in-1-cel-mai-bun-tata.html"
+  },
+  {
+   "nume": "Jucarie de plus, Whitehouse Leisure, Bart, The Simpsons, 28 cm",
+   "nume_scurt": "Jucarie de plus",
+   "pret": 76.99,
+   "pret_vechi": 109.99,
+   "discount": 30,
+   "imagine": "https://noriel.ro/media/catalog/product/8/4/8436591587286_n00008728_1_.jpg",
+   "magazin": "noriel.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=79f_i4PxQjYy&aff_code=3dece1a07&campaign_unique=bb3071a7d"
+  },
+  {
+   "nume": "Ceas barbatesc Hannah Martin",
+   "nume_scurt": "Ceas barbatesc Hannah Martin",
+   "pret": 79.0,
+   "pret_vechi": 120.0,
+   "discount": 34,
+   "imagine": "https://www.watch24.ro/images/products/img1/7303/full/ceas-barbatesc-hannah-martin-bb-24-11226.jpg",
+   "magazin": "Watch24.ro",
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-barbatesti%2Fhannah-martin%2F7303-ceas-barbatesc-hannah-martin%2F"
+  },
+  {
+   "nume": "Lampa de birou LED RGB 5W, incarcare wireless Qi, difuzor Bluetooth 235 mm, ceas, functie alarma, 420 lm, baterie 3.7V 800mAh",
+   "nume_scurt": "Lampa de birou LED RGB 5W",
+   "pret": 80.0,
+   "pret_vechi": 80.0,
+   "discount": 0,
+   "imagine": "https://www.glowmania.ro/194450-large_default/lampa-de-birou-led-rgb-5w-incarcare-wireless-qi-difuzor-bluetooth-235-mm-ceas-functie-alarma-420-lm-baterie-37v-800mah.jpg",
+   "magazin": "glowmania.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=I5zz_Pbvda3E&aff_code=3dece1a07&campaign_unique=0099d91f4"
   }
  ],
- "text": "Salvează până nu se termină 📌 5 cadouri reduse la jumătate de preț (Partea 3)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Cana cafea de Craciun din sticla transparenta – 40 lei\n2. Decoratiune Picca Loulou – 40 lei\n3. Joc magnetic de aruncare – 40 lei\n4. Jucarie de plus din bumbac organic – 50 lei\n5. Puzzle 208 piese – 54 lei\n\n👉 Dacă iei unul singur: nr. 4, Jucarie de plus din bumbac organic.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#reduceri #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Fete, salvați asta 📌 5 cadouri pentru el sub 100 de lei (Partea 4)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Suport multifunctional pentru tableta – 50 lei\n2. Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata – 74 lei\n3. Jucarie de plus – 77 lei\n4. Ceas barbatesc Hannah Martin – 79 lei\n5. Lampa de birou LED RGB 5W – 80 lei\n\n👉 Dacă iei unul singur: nr. 2, Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget"
 }
