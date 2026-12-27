@@ -1,4 +1,4 @@
-# Verificarea linkurilor de afiliere – 2026-12-26
+# Verificarea linkurilor de afiliere – 2026-12-27
 
 Verificate: **79 linkuri** (paginile magazinelor).
 
@@ -22,15 +22,15 @@ Produsele puse de mână în ghiduri care au dispărut sau nu mai sunt pe stoc s
 Hotpick.ro,Sandwich maker": 1
 - 3gifts.ro: 1474
 - Giftspot.ro: 383
-- Hotpick.ro: 647
-- Mindblower.ro: 535
-- Startdecor.ro: 2877
-- Watch24.ro: 24
-- carturesti.ro: 27894
-- glowmania.ro: 3271
+- Hotpick.ro: 642
+- Mindblower.ro: 533
+- Startdecor.ro: 2873
+- Watch24.ro: 23
+- carturesti.ro: 27853
+- glowmania.ro: 3266
 - noriel.ro: 11450
-- sabon.ro: 391
-- teilor.ro: 11779
-- timebox.ro: 1357
+- sabon.ro: 387
+- teilor.ro: 11786
+- timebox.ro: 1339
 
 _Nu s-au putut verifica automat 13 linkuri (carturesti.ro, educlass.ro, emag.ro, watch24.ro blochează roboții). Pentru ele, lunea verific doar că linkul de afiliere e încă activ._

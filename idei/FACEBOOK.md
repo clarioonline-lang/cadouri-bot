@@ -1,4 +1,4 @@
-# Postare Facebook – 2026-12-26
+# Postare Facebook – 2026-12-27
 
 ## ⚠️ Linkuri de verificat (1)
 
@@ -7,51 +7,59 @@
 Detalii: idei/linkuri.md
 
 ---
-**Tema:** Pentru copii · **Postare:** automat, ~06:00
+**Tema:** Top 5 sub 100 lei · **Postare:** automat, ~06:00
 
-## Produsul ales
+## Album cu 5 poze
+Salvează pozele de mai jos și pune-le într-o singură postare, în ordinea asta:
 
-**Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej** · 161 lei · -60% · timebox.ro
+1. Pendul pentru indecisi Alegeri Trasnite
 
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/cort-copii-camera-baieti-fete-spatiu-joaca-timebox-1.jpg?v=1787558679)
+![poza 1](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pendul-pentru-indecisi-alegeri-trasnite-817638.png)
 
-Salvează poza: apasă lung pe ea → Salvează.
+2. Ceas dama Quartz EXCELLANC Bicolor, Bratara Elastica
+
+![poza 2](https://www.watch24.ro/images/products/img1/6391/full/ceas-dama-excellanc-1700036-002-8098.jpg)
+
+3. Kit de plantare - Galbenele | Radis et Capucine
+
+![poza 3](https://product-images.dc5.ro/3159018041-1.jpeg)
+
+4. CA04J115Y
+
+![poza 4](https://www.watch24.ro/images/products/img1/5005/full/ceas-dama-q-q-ca04j115y-4956.jpeg)
+
+5. Set creatie 3 mini-tablouri pe sfoara - pasari, fluturi, flori, jungla - 4 modele | Wins Holland
+
+![poza 5](https://product-images.dc5.ro/2256367843-1.png)
 
 ## Textul postării (fără link)
 
 ```
-Pentru copii: ideea de azi ✨
+🏆 Top 5 idei de cadouri sub 100 lei din săptămâna asta:
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej
-💸 161 lei în loc de ~402 lei (-60%)
+1. Pendul pentru indecisi Alegeri Trasnite – 43 lei
+2. Ceas dama Quartz EXCELLANC Bicolor, Bratara Elastica – 99 lei
+3. Kit de plantare - Galbenele | Radis et Capucine – 41 lei
+4. CA04J115Y – 99 lei
+5. Set creatie 3 mini-tablouri pe sfoara - pasari, fluturi, flori, jungla - 4 modele | Wins Holland – 42 lei
 
-Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
+Care îți place? Scrie numărul + CADOU în comentarii și îți trimit link-ul pe Messenger 📩
 
-Urmărește pagina pentru o idee nouă în fiecare zi 🔔
-
-#cadouripebuget #ideicadouri #cadouri #afiliere
+#cadouripebuget #ideicadouri #top5 #afiliere
 ```
 
-## Răspuns pe Messenger (celor care scriu CADOU)
+## Răspuns pe Messenger
 
 ```
-Salut! 🎁 Uite link-ul:
-• Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej – 161 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=n7SkTiWHunCq&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+Salut! 🎁 Uite link-urile:
+• Pendul pentru indecisi Alegeri Trasnite – 43 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpendul-pentru-indecisi-alegeri-trasnite.html
+• Ceas dama Quartz EXCELLANC Bicolor, Bratara Elastica – 99 lei: https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fexcellanc%2F6391-ceas-dama-quartz-excellanc-bicolor-bratara-elastica%2F
+• Kit de plantare - Galbenele | Radis et Capucine – 41 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=96cuDlRuwfhI&aff_code=3dece1a07&campaign_unique=07b5f0fed
+• CA04J115Y – 99 lei: https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fq-q%2F5005-ca04j115y%2F
+• Set creatie 3 mini-tablouri pe sfoara - pasari, fluturi, flori, jungla - 4 modele | Wins Holland – 42 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=0c1258431&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
-```
-
-## Rezervă (dacă primul nu-ți place)
-
-**LEGO® Disney Pixar - Kevin si Dug (43290)** · 192 lei · -40%
-
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=zaQxdE8ILa-Q&aff_code=3dece1a07&campaign_unique=bb3071a7d
-
-## Postare de interacțiune (opțional, seara, fără produs)
-
-```
-Buget de cadouri anul ăsta: 50, 100 sau 200 lei de persoană? Votează în comentarii 👇
 ```
 
 ---
@@ -60,17 +68,24 @@ Buget de cadouri anul ăsta: 50, 100 sau 200 lei de persoană? Votează în come
 ## Instagram (manual, de pe telefon)
 
 1. Deschide imaginile de mai jos pe telefon (apar după ~6:10), apasă lung → Salvează.
-2. În Instagram: + → Postare → alege imaginile.
+2. În Instagram: + → Postare → alege imaginile în ordine.
 3. Lipește textul de mai jos și publică.
 
 - https://cadouripebuget.online/imagini/postare-1.jpg
+- https://cadouripebuget.online/imagini/postare-2.jpg
+- https://cadouripebuget.online/imagini/postare-3.jpg
+- https://cadouripebuget.online/imagini/postare-4.jpg
+- https://cadouripebuget.online/imagini/postare-5.jpg
 
 ```
-Pentru copii: ideea de azi ✨
+🏆 Top 5 idei de cadouri sub 100 lei din săptămâna asta:
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej
-💸 161 lei în loc de ~402 lei (-60%)
+1. Pendul pentru indecisi Alegeri Trasnite – 43 lei
+2. Ceas dama Quartz EXCELLANC Bicolor, Bratara Elastica – 99 lei
+3. Kit de plantare - Galbenele | Radis et Capucine – 41 lei
+4. CA04J115Y – 99 lei
+5. Set creatie 3 mini-tablouri pe sfoara - pasari, fluturi, flori, jungla - 4 modele | Wins Holland – 42 lei
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -86,11 +101,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!
+Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej
-💸 Răspunsul: 161 lei în loc de 402 lei (-60%)
+1️⃣ Pendul pentru indecisi Alegeri Trasnite – 43 lei (în loc de 90 lei)
+2️⃣ Uscator de Haine Pliabil – 200 lei (în loc de 455 lei)
+3️⃣ Incalzitor de picioare cu temperatura ajustabila – 166 lei (în loc de 415 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -106,21 +122,21 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Fete, salvați asta 📌 5 cadouri pentru el sub 100 de lei (Partea 4)
+Pentru cine are deja tot 📌 5 cadouri sub 100 de lei care chiar se folosesc (Partea 5)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Suport multifunctional pentru tableta – 50 lei
-2. Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata – 74 lei
-3. Jucarie de plus – 77 lei
-4. Ceas barbatesc Hannah Martin – 79 lei
-5. Lampa de birou LED RGB 5W – 80 lei
+1. Rucsac – 35 lei
+2. Incarcator Retea Timebox – 48 lei
+3. Jucarie interactiva pentru pisici Smart Moving – 50 lei
+4. Jucarie de plus din bumbac organic – 50 lei
+5. Incarcator auto Timebox – 51 lei
 
-👉 Dacă iei unul singur: nr. 2, Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata.
+👉 Dacă iei unul singur: nr. 4, Jucarie de plus din bumbac organic.
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)
 
-#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget
+#ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.

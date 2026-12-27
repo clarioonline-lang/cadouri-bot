@@ -1,19 +1,31 @@
 {
-  "data": "2026-12-26",
-  "format": "ghiceste",
+  "data": "2026-12-27",
+  "format": "lista",
   "fisier": "imagini/reel.mp4",
-  "muzica": "evergreen_dreams.m4a",
-  "voce": "Ghicește cât costă. Scrie în comentarii, apoi uită-te până la final.",
-  "text_facebook": "Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!\n📢 #publicitate · conține linkuri de afiliere\n\n🎁 Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej\n💸 Răspunsul: 161 lei în loc de 402 lei (-60%)\n\n🔗 Linkurile directe sunt în primul comentariu 👇 (sau scrie CADOU și ți le trimitem pe Messenger 📩)\nToate cele 10 idei de azi sunt și pe site-ul din profilul paginii.\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #afiliere",
-  "text_instagram": "Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!\n📢 #publicitate · conține linkuri de afiliere\n\n🎁 Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej\n💸 Răspunsul: 161 lei în loc de 402 lei (-60%)\n\n🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.\nSalvează Reel-ul ca să-l ai la îndemână 📌\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #cadou #romania #afiliere",
+  "muzica": "jingle_cowbells.m4a",
+  "voce": "Arată a 450 de lei. Dar costă mult mai puțin. Și mai am două idei.",
+  "text_facebook": "Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁\n📢 #publicitate · conține linkuri de afiliere\n\n1️⃣ Pendul pentru indecisi Alegeri Trasnite – 43 lei (în loc de 90 lei)\n2️⃣ Uscator de Haine Pliabil – 200 lei (în loc de 455 lei)\n3️⃣ Incalzitor de picioare cu temperatura ajustabila – 166 lei (în loc de 415 lei)\n\n🔗 Linkurile directe sunt în primul comentariu 👇 (sau scrie CADOU și ți le trimitem pe Messenger 📩)\nToate cele 10 idei de azi sunt și pe site-ul din profilul paginii.\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #afiliere",
+  "text_instagram": "Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁\n📢 #publicitate · conține linkuri de afiliere\n\n1️⃣ Pendul pentru indecisi Alegeri Trasnite – 43 lei (în loc de 90 lei)\n2️⃣ Uscator de Haine Pliabil – 200 lei (în loc de 455 lei)\n3️⃣ Incalzitor de picioare cu temperatura ajustabila – 166 lei (în loc de 415 lei)\n\n🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.\nSalvează Reel-ul ca să-l ai la îndemână 📌\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #cadou #romania #afiliere",
   "produse": [
-    "Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej"
+    "Pendul pentru indecisi Alegeri Trasnite",
+    "Uscator de Haine Pliabil, Inteligent cu Comenzi Vocale, UV Sterilizare 99.99%",
+    "Incalzitor de picioare cu temperatura ajustabila"
   ],
   "linkuri": [
     {
-      "nume": "Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej",
-      "pret": 161,
-      "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=n7SkTiWHunCq&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+      "nume": "Pendul pentru indecisi Alegeri Trasnite",
+      "pret": 43,
+      "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpendul-pentru-indecisi-alegeri-trasnite.html"
+    },
+    {
+      "nume": "Uscator de Haine Pliabil, Inteligent cu Comenzi Vocale, UV Sterilizare 99.99%",
+      "pret": 200,
+      "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=qzAuxRG4dELV&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+    },
+    {
+      "nume": "Incalzitor de picioare cu temperatura ajustabila",
+      "pret": 166,
+      "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fincalzitor-de-picioare-cu-temperatura-ajustabila.html"
     }
   ]
 }

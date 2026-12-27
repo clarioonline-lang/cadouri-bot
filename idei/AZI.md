@@ -1,22 +1,22 @@
-# Idei de cadouri - 2026-12-26
-10 produse alese din 62111 (pret 30-200 lei).
+# Idei de cadouri - 2026-12-27
+10 produse alese din 62010 (pret 30-200 lei).
 
 ---
 
-## 1. Suport elegant pentru pensule machiaj
-**39 lei** · **-50%** · Mindblower.ro · cadouri secret santa
+## 1. Kit de plantare - Galbenele | Radis et Capucine
+**41 lei** · **-30%** · carturesti.ro  · Home & Deco
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/suport-elegant-pentru-pensule-machiaj-335184.png)
+![poza](https://product-images.dc5.ro/3159018041-1.jpeg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsuport-elegant-pentru-pensule-machiaj.html
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=96cuDlRuwfhI&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
-Cadou sub radar, efect garantat ✨
+Pentru cine are deja tot 😄
 
-Suport elegant pentru pensule machiaj
-Acum la 39 lei (redus cu 50% de la 79 lei).
+Kit de plantare - Galbenele | Radis et Capucine
+Acum la 41 lei (redus cu 30% de la 58 lei).
 
 Link în bio 🔗
 
@@ -25,20 +25,64 @@ Link în bio 🔗
 
 ---
 
-## 2. LEGO® Disney Pixar - Kevin si Dug (43290)
-**192 lei** · **-40%** · noriel.ro  · LEGO® Disney Pixar Toy Story 4
+## 2. Set creatie 3 mini-tablouri pe sfoara - pasari, fluturi, flori, jungla - 4 modele | Wins Holland
+**42 lei** · carturesti.ro  · Jocuri si Jucarii
 
-![poza](https://noriel.ro/media/catalog/product/5/7/5702018066713_n01043290_6_.jpg)
+![poza](https://product-images.dc5.ro/2256367843-1.png)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=zaQxdE8ILa-Q&aff_code=3dece1a07&campaign_unique=bb3071a7d
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=0c1258431&aff_code=3dece1a07&campaign_unique=07b5f0fed
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Set creatie 3 mini-tablouri pe sfoara - pasari, fluturi, flori, jungla - 4 modele | Wins Holland
+Costă 42 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 3. Set creativ, Candle Lab, Laborator de lumanari
+**50 lei** · noriel.ro  · Jocuri creative
+
+![poza](https://noriel.ro/media/catalog/product/s/0/s00075192_5015934751923_1_.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=5W23Uqoyizmi&aff_code=3dece1a07&campaign_unique=bb3071a7d
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Set creativ, Candle Lab, Laborator de lumanari
+Costă 50 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 4. Set de ceai si prajituri, Little Chef
+**40 lei** · noriel.ro  · Jucarii de rol si imitatie
+
+![poza](https://noriel.ro/media/catalog/product/s/0/s00023301_2017052233018_set_de_ceai_si_prajituri_little_chef_1_.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=759eb09e3&aff_code=3dece1a07&campaign_unique=bb3071a7d
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-LEGO® Disney Pixar - Kevin si Dug (43290)
-Acum la 192 lei (redus cu 40% de la 320 lei).
+Set de ceai si prajituri, Little Chef
+Costă 40 lei.
 
 Link în bio 🔗
 
@@ -47,42 +91,20 @@ Link în bio 🔗
 
 ---
 
-## 3. Set 2 pahare - Forever & Ever - Goofy & Pluto | Egan
-**48 lei** · **-40%** · carturesti.ro  · Hobby, arta, DIY
+## 5. Incalzitor de picioare cu temperatura ajustabila
+**166 lei** · **-60%** · Mindblower.ro · gadget
 
-![poza](https://product-images.dc5.ro/3014098635-1.jpeg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/incalzitor-de-picioare-cu-temperatura-ajustabila-561601.png)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=ed6QZQaNqDJd&aff_code=3dece1a07&campaign_unique=07b5f0fed
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fincalzitor-de-picioare-cu-temperatura-ajustabila.html
 
 **Caption propus:**
 
 ```
-Idee de cadou care chiar se folosește 👇
+Nu știi ce să-i iei? 🎁
 
-Set 2 pahare - Forever & Ever - Goofy & Pluto | Egan
-Acum la 48 lei (redus cu 40% de la 80 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 4. Set 4 suporturi pentru pahar - Dumbo | Half Moon Bay
-**38 lei** · **-40%** · carturesti.ro  · Hobby, arta, DIY
-
-![poza](https://product-images.dc5.ro/269979080-1.jpeg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=d68977609&aff_code=3dece1a07&campaign_unique=07b5f0fed
-
-**Caption propus:**
-
-```
-Cadou sub radar, efect garantat ✨
-
-Set 4 suporturi pentru pahar - Dumbo | Half Moon Bay
-Acum la 38 lei (redus cu 40% de la 63 lei).
+Incalzitor de picioare cu temperatura ajustabila
+Acum la 166 lei (redus cu 60% de la 412 lei).
 
 Link în bio 🔗
 
@@ -91,20 +113,20 @@ Link în bio 🔗
 
 ---
 
-## 5. Ascutitor de cutite manual, cu baza antialunecare
-**46 lei** · **-53%** · Mindblower.ro · Cadouri Zodia Berbec
+## 6. Pendul pentru indecisi Alegeri Trasnite
+**43 lei** · **-52%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/ascutitor-de-cutite-manual-cu-baza-antialunecare-660339.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pendul-pentru-indecisi-alegeri-trasnite-817638.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fascutitor-de-cutite-manual-cu-baza-antialunecare.html
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpendul-pentru-indecisi-alegeri-trasnite.html
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Ascutitor de cutite manual, cu baza antialunecare
-Acum la 46 lei (redus cu 53% de la 99 lei).
+Pendul pentru indecisi Alegeri Trasnite
+Acum la 43 lei (redus cu 52% de la 89 lei).
 
 Link în bio 🔗
 
@@ -113,20 +135,64 @@ Link în bio 🔗
 
 ---
 
-## 6. Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej
-**161 lei** · **-60%** · timebox.ro · Toys & Games > Outdoor Play Equipment > Play Tents & Tunnels
+## 7. Masina RC Timebox, - Lamborghini 4WD pentru viteza si drift, Verde
+**110 lei** · **-48%** · timebox.ro · Toys & Games > Toys > Remote Control Toys > Remote Control Cars & Trucks
 
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/cort-copii-camera-baieti-fete-spatiu-joaca-timebox-1.jpg?v=1787558679)
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/masina-rc-timebox-lamborghini-4wd-pentru-GS-743-VE-1.jpg?v=1793271122)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=n7SkTiWHunCq&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=RRe7rhe1FICE&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Masina RC Timebox, - Lamborghini 4WD pentru viteza si drift, Verde
+Acum la 110 lei (redus cu 48% de la 210 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 8. Uscator de Haine Pliabil, Inteligent cu Comenzi Vocale, UV Sterilizare 99.99%
+**200 lei** · **-56%** · timebox.ro · Home & Garden > Household Appliances > Laundry Appliances > Dryers
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/uscator-haine-pliabil-smart-uv.jpg?v=1775214421)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=qzAuxRG4dELV&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+
+**Caption propus:**
+
+```
+Pentru cine are deja tot 😄
+
+Uscator de Haine Pliabil, Inteligent cu Comenzi Vocale, UV Sterilizare 99.99%
+Acum la 200 lei (redus cu 56% de la 450 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 9. Ceas dama Quartz EXCELLANC Bicolor, Bratara Elastica
+**99 lei** · **-45%** · Watch24.ro · CEASURI DAMA
+
+![poza](https://www.watch24.ro/images/products/img1/6391/full/ceas-dama-excellanc-1700036-002-8098.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fexcellanc%2F6391-ceas-dama-quartz-excellanc-bicolor-bratara-elastica%2F
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Cort copii tip Casuta de Joaca pentru Baieti, Fete, Pliabil Tip Casa, Asamblare Rapida, Bej
-Acum la 161 lei (redus cu 60% de la 400 lei).
+Ceas dama Quartz EXCELLANC Bicolor, Bratara Elastica
+Acum la 99 lei (redus cu 45% de la 180 lei).
 
 Link în bio 🔗
 
@@ -135,86 +201,20 @@ Link în bio 🔗
 
 ---
 
-## 7. LEGO® Star Wars - Vehicul de lupta AT-AT cu aspect de turta dulce (40806)
-**192 lei** · **-40%** · noriel.ro  · LEGO® Star Wars
+## 10. CA04J115Y
+**99 lei** · **-29%** · Watch24.ro · CEASURI DAMA
 
-![poza](https://noriel.ro/media/catalog/product/5/7/5702017829968_t01040806_1_.jpg)
+![poza](https://www.watch24.ro/images/products/img1/5005/full/ceas-dama-q-q-ca04j115y-4956.jpeg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=uBy_EW2SytER&aff_code=3dece1a07&campaign_unique=bb3071a7d
+🔗 Link afiliat: https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fq-q%2F5005-ca04j115y%2F
 
 **Caption propus:**
 
 ```
 Pentru cine are deja tot 😄
 
-LEGO® Star Wars - Vehicul de lupta AT-AT cu aspect de turta dulce (40806)
-Acum la 192 lei (redus cu 40% de la 320 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 8. SUPERSLIM AURIU-ALB
-**99 lei** · **-50%** · Watch24.ro · CEASURI BARBATESTI
-
-![poza](https://www.watch24.ro/images/products/img1/2887/full/ceas-barbatesc-curren-superslim-auriu-alb-44663.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-barbatesti%2Fcurren%2F2887-superslim-auriu-alb%2F
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-SUPERSLIM AURIU-ALB
-Acum la 99 lei (redus cu 50% de la 200 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 9. Set DIY bijuterii pentru fete 4, 6 ani, 520 de piese, Roz
-**157 lei** · **-35%** · timebox.ro · Toys & Games > Toys > Art & Drawing Toys > Beading & Jewelry Making Kits
-
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-diy-bijuterii-pentru-fete-4-GS-730-1.jpg?v=1793197253)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=LsAwGzMNZgbu&aff_code=3dece1a07&campaign_unique=58a5c4d0e
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Set DIY bijuterii pentru fete 4, 6 ani, 520 de piese, Roz
-Acum la 157 lei (redus cu 35% de la 240 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 10. DA79J101Y
-**149 lei** · **-32%** · Watch24.ro · CEASURI DAMA
-
-![poza](https://www.watch24.ro/images/products/img1/4703/full/ceas-dama-q-q-da79j101y-4180.jpeg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fq-q%2F4703-da79j101y%2F
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-DA79J101Y
-Acum la 149 lei (redus cu 32% de la 220 lei).
+CA04J115Y
+Acum la 99 lei (redus cu 29% de la 140 lei).
 
 Link în bio 🔗
 

@@ -1,84 +1,67 @@
 {
- "data": "2026-12-26",
+ "data": "2026-12-27",
  "tema": {
-  "cheie": "el100",
-  "kicker": "Fete, salvați asta",
-  "titlu": "cadouri pentru el sub 100 de lei",
-  "nu": [
-   "dama",
-   "femei",
-   "bijuter",
-   "cercei",
-   "colier",
-   "ruj",
-   "machiaj",
-   "unghii",
-   "manichiur",
-   "pentru ea",
-   "fete",
-   "iubita",
-   "sotie",
-   "mama",
-   "gnom"
-  ],
+  "cheie": "tot100",
+  "kicker": "Pentru cine are deja tot",
+  "titlu": "cadouri sub 100 de lei care chiar se folosesc",
   "pret": [
    30,
    100
   ],
-  "tag": "#cadouripentruel"
+  "tag": "#ideidecadouri"
  },
- "parte": 4,
+ "parte": 5,
  "produse": [
   {
-   "nume": "Suport multifunctional pentru tableta",
-   "nume_scurt": "Suport multifunctional pentru tableta",
-   "pret": 49.5,
+   "nume": "Rucsac - Monstarz | Puckator",
+   "nume_scurt": "Rucsac",
+   "pret": 34.65,
    "pret_vechi": 99.0,
-   "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/suport-multifunctional-pentru-tableta-943060.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsuport-multifunctional-pentru-telefon-si-tableta.html"
+   "discount": 65,
+   "imagine": "https://product-images.dc5.ro/379184714-1.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=luGkpkHJWAVG&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata",
-   "nume_scurt": "Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata",
-   "pret": 74.4,
-   "pret_vechi": 158.0,
-   "discount": 53,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/unealta-multifunctionala-ciocan-12-in-1-cel-mai-bun-tata-264615.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Funealta-multifunctionala-ciocan-12-in-1-cel-mai-bun-tata.html"
+   "nume": "Incarcator Retea Timebox, 3 Porturi, 30W, 1 x Type-C, 2 x USB, LED, Negru",
+   "nume_scurt": "Incarcator Retea Timebox",
+   "pret": 47.99,
+   "pret_vechi": 89.99,
+   "discount": 47,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/incarcator-retea-3-porturi-negru-adc-GS-086-NE-1.jpg?v=1784731776",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=DQbrdkdDTXwO&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
   },
   {
-   "nume": "Jucarie de plus, Whitehouse Leisure, Bart, The Simpsons, 28 cm",
-   "nume_scurt": "Jucarie de plus",
-   "pret": 76.99,
-   "pret_vechi": 109.99,
-   "discount": 30,
-   "imagine": "https://noriel.ro/media/catalog/product/8/4/8436591587286_n00008728_1_.jpg",
+   "nume": "Jucarie interactiva pentru pisici Smart Moving",
+   "nume_scurt": "Jucarie interactiva pentru pisici Smart Moving",
+   "pret": 49.9,
+   "pret_vechi": 124.0,
+   "discount": 60,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/jucarie-interactiva-pentru-pisici-smart-moving-869367.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjucarie-interactiva-pentru-pisici-smart-moving.html"
+  },
+  {
+   "nume": "Jucarie de plus din bumbac organic, Picca Loulou, Zebra Ziggy, 25 cm",
+   "nume_scurt": "Jucarie de plus din bumbac organic",
+   "pret": 49.99,
+   "pret_vechi": 159.99,
+   "discount": 69,
+   "imagine": "https://noriel.ro/media/catalog/product/n/0/n00015073_8719066012439_1.jpg",
    "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=79f_i4PxQjYy&aff_code=3dece1a07&campaign_unique=bb3071a7d"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=fdac6959a&aff_code=3dece1a07&campaign_unique=bb3071a7d"
   },
   {
-   "nume": "Ceas barbatesc Hannah Martin",
-   "nume_scurt": "Ceas barbatesc Hannah Martin",
-   "pret": 79.0,
-   "pret_vechi": 120.0,
-   "discount": 34,
-   "imagine": "https://www.watch24.ro/images/products/img1/7303/full/ceas-barbatesc-hannah-martin-bb-24-11226.jpg",
-   "magazin": "Watch24.ro",
-   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-barbatesti%2Fhannah-martin%2F7303-ceas-barbatesc-hannah-martin%2F"
-  },
-  {
-   "nume": "Lampa de birou LED RGB 5W, incarcare wireless Qi, difuzor Bluetooth 235 mm, ceas, functie alarma, 420 lm, baterie 3.7V 800mAh",
-   "nume_scurt": "Lampa de birou LED RGB 5W",
-   "pret": 80.0,
-   "pret_vechi": 80.0,
-   "discount": 0,
-   "imagine": "https://www.glowmania.ro/194450-large_default/lampa-de-birou-led-rgb-5w-incarcare-wireless-qi-difuzor-bluetooth-235-mm-ceas-functie-alarma-420-lm-baterie-37v-800mah.jpg",
-   "magazin": "glowmania.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=I5zz_Pbvda3E&aff_code=3dece1a07&campaign_unique=0099d91f4"
+   "nume": "Incarcator auto Timebox, 43W, 1 x USB , 1 x USB-C, Lumini LED, Negru",
+   "nume_scurt": "Incarcator auto Timebox",
+   "pret": 50.99,
+   "pret_vechi": 84.99,
+   "discount": 40,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/incarcator-auto-timebox-43w-1-x-GS-239-1.jpg?v=1792581938",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=ExiwA88FWzrp&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
   }
  ],
- "text": "Fete, salvați asta 📌 5 cadouri pentru el sub 100 de lei (Partea 4)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Suport multifunctional pentru tableta – 50 lei\n2. Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata – 74 lei\n3. Jucarie de plus – 77 lei\n4. Ceas barbatesc Hannah Martin – 79 lei\n5. Lampa de birou LED RGB 5W – 80 lei\n\n👉 Dacă iei unul singur: nr. 2, Unealta multifunctionala Ciocan 12 in 1 Cel mai bun tata.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Pentru cine are deja tot 📌 5 cadouri sub 100 de lei care chiar se folosesc (Partea 5)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Rucsac – 35 lei\n2. Incarcator Retea Timebox – 48 lei\n3. Jucarie interactiva pentru pisici Smart Moving – 50 lei\n4. Jucarie de plus din bumbac organic – 50 lei\n5. Incarcator auto Timebox – 51 lei\n\n👉 Dacă iei unul singur: nr. 4, Jucarie de plus din bumbac organic.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#ideidecadouri #cadouricraciun #cadouripebuget"
 }
