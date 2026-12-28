@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-27",
+ "actualizat": "2026-12-28",
  "destinatii": {
   "https://l.profitshare.ro/l/17309362": "https://www.perfectbijoux.ro/cumpara/inel-tennis-luciana-7750291",
   "https://l.profitshare.ro/l/17309366": "https://www.perfectbijoux.ro/cumpara/cercei-cu-perle-mira-7750304",
@@ -213,111 +213,111 @@
    "motiv": "magazinul nu lasă verificarea automată (511)",
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=96cuDlRuwfhI&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
-   "nume": "Kit de plantare - Galbenele | Radis et Capucine",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=0c1258431&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
-   "nume": "Set creatie 3 mini-tablouri pe sfoara - pasari, fluturi, flori, jungla - 4 modele | Wins Holland",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=5W23Uqoyizmi&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
-   "nume": "Set creativ, Candle Lab, Laborator de lumanari",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=759eb09e3&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
-   "nume": "Set de ceai si prajituri, Little Chef",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fincalzitor-de-picioare-cu-temperatura-ajustabila.html": {
-   "nume": "Incalzitor de picioare cu temperatura ajustabila",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-barbati-pentru-soferul-cu-personalitate.html": {
+   "nume": "Pachet Cadou Barbati, Pentru Soferul cu Personalitate",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/incalzitor-de-picioare-cu-temperatura-ajustabila.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 166.4,
-   "zile_eroare": 0
-  },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpendul-pentru-indecisi-alegeri-trasnite.html": {
-   "nume": "Pendul pentru indecisi Alegeri Trasnite",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "Profitshare",
-   "dest": "https://mindblower.ro/pendul-pentru-indecisi-alegeri-trasnite.html",
+   "dest": "https://mindblower.ro/pachet-cadou-barbati-pentru-soferul-cu-personalitate.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
    "pret": null,
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=RRe7rhe1FICE&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
-   "nume": "Masina RC Timebox, - Lamborghini 4WD pentru viteza si drift, Verde",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=qzAuxRG4dELV&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
-   "nume": "Uscator de Haine Pliabil, Inteligent cu Comenzi Vocale, UV Sterilizare 99.99%",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fexcellanc%2F6391-ceas-dama-quartz-excellanc-bicolor-bratara-elastica%2F": {
-   "nume": "Ceas dama Quartz EXCELLANC Bicolor, Bratara Elastica",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-bucatarul-ordonat.html": {
+   "nume": "Pachet Cadou pentru Bucatarul Ordonat",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://www.watch24.ro/ceasuri-dama/excellanc/6391-ceas-dama-quartz-excellanc-bicolor-bratara-elastica/",
+   "dest": "https://mindblower.ro/pachet-cadou-pentru-bucatarul-ordonat.html",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": null,
+   "zile_eroare": 0
+  },
+  "https://profitshare.ro/lps/5uH/hU0/?redirect=https%3A%2F%2Fstartdecor.ro%2F135%2F7054-smart-gadgets-banda-led-5944202030586.html": {
+   "nume": "Smart & Gadgets Banda led",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://startdecor.ro/135/7054-smart-gadgets-banda-led-5944202030586.html",
    "cod": 403,
    "stare": "blocat",
    "motiv": "magazinul nu lasă verificarea automată (403)",
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fq-q%2F5005-ca04j115y%2F": {
-   "nume": "CA04J115Y",
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ftrimmer-multifunctional-domo-do1091td": {
+   "nume": "Trimmer multifunctional Domo DO1091TD",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://www.watch24.ro/ceasuri-dama/q-q/5005-ca04j115y/",
+   "dest": "https://hotpick.ro/trimmer-multifunctional-domo-do1091td",
+   "cod": 451,
+   "stare": "eroare",
+   "motiv": "eroare 451",
+   "zile_eroare": 1
+  },
+  "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fbreloc-aparat-foto-cu-sunet-i-lumin-led%2F": {
+   "nume": "Breloc Aparat Foto cu Sunet și Lumină LED",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://www.giftspot.ro/cadou/breloc-aparat-foto-cu-sunet-i-lumin-led/",
+   "cod": 403,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (403)",
+   "zile_eroare": 0
+  },
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fdragons-magic-painting-book-usborne": {
+   "nume": "Dragons Magic Painting Book Usborne",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://hotpick.ro/dragons-magic-painting-book-usborne",
+   "cod": 451,
+   "stare": "eroare",
+   "motiv": "eroare 451",
+   "zile_eroare": 1
+  },
+  "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Flumini-led-pentru-roti-de-bicicleta%2F": {
+   "nume": "Lumini LED pentru Roți de Bicicletă",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://www.giftspot.ro/cadou/lumini-led-pentru-roti-de-bicicleta/",
+   "cod": 403,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (403)",
+   "zile_eroare": 0
+  },
+  "https://profitshare.ro/lps/5uH/hU0/?redirect=https%3A%2F%2Fstartdecor.ro%2F165%2F7997-glitter-mini-lampi-decorative-5943224101724.html": {
+   "nume": "Glitter Mini Lampi decorative",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://startdecor.ro/165/7997-glitter-mini-lampi-decorative-5943224101724.html",
+   "cod": 403,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (403)",
+   "zile_eroare": 0
+  },
+  "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2291-ceas-dama-quartz-geneva-crystal-argintiu%2F": {
+   "nume": "Ceas dama Quartz, Geneva Crystal Argintiu",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "Profitshare",
+   "dest": "https://www.watch24.ro/ceasuri-dama/geneva/2291-ceas-dama-quartz-geneva-crystal-argintiu/",
    "cod": 403,
    "stare": "blocat",
    "motiv": "magazinul nu lasă verificarea automată (403)",
@@ -526,7 +526,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": null,
+   "pret": 38.0,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-copii%2Fcana-game-over.html": {
@@ -552,7 +552,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": null,
+   "pret": 39.99,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=0099d91f4&redirect_to=https%3A%2F%2Fwww.glowmania.ro%2Fwellness-aromaterapie%2F26552-umidificator-de-aer-lumina-ambientala-led-multicolor-400-ml-autonomie-10-ore-oprire-automata-alimentare-usb-c-fsi17978.html": {
@@ -565,7 +565,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": null,
+   "pret": 22.0,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-barbati%2Fjumatate-de-pahar-de-vin.html": {
@@ -796,7 +796,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 79.99,
+   "pret": 63.99,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-de-craciun%2Ftermometru-galileo.html": {
@@ -861,7 +861,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": null,
+   "pret": 187.09,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fidei-haioase-de-cadou%2Fprosop-de-baie-pentru-bogati-dollar.html": {
@@ -1016,7 +1016,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": null,
+   "pret": 172.0,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=0099d91f4&redirect_to=https%3A%2F%2Fwww.glowmania.ro%2Fwellness-aromaterapie%2F30948-difuzor-aromaterapie-si-umidificator-zortiva-200-ml-led-rgb-3d-3-uleiuri-parfumate-incluse-fsi00028224.html": {
@@ -1029,7 +1029,7 @@
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": null,
+   "pret": 118.0,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-de-craciun%2Fcalendar-magnetic.html": {
@@ -1050,12 +1050,12 @@
   "Mindblower.ro": 533,
   "Giftspot.ro": 383,
   "noriel.ro": 11450,
-  "carturesti.ro": 27853,
+  "carturesti.ro": 27810,
   "3gifts.ro": 1474,
-  "sabon.ro": 387,
-  "teilor.ro": 11786,
-  "timebox.ro": 1339,
-  "glowmania.ro": 3266,
+  "sabon.ro": 385,
+  "teilor.ro": 11784,
+  "timebox.ro": 1333,
+  "glowmania.ro": 3257,
   "Watch24.ro": 23,
   "Startdecor.ro": 2873,
   "Hotpick.ro": 642,

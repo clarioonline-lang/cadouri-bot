@@ -1,67 +1,78 @@
 {
- "data": "2026-12-27",
+ "data": "2026-12-28",
  "tema": {
-  "cheie": "tot100",
-  "kicker": "Pentru cine are deja tot",
-  "titlu": "cadouri sub 100 de lei care chiar se folosesc",
+  "cheie": "ea100",
+  "kicker": "Băieți, salvați asta",
+  "titlu": "cadouri pentru ea sub 100 de lei",
+  "nu": [
+   "barbat",
+   "barba",
+   "pentru el",
+   "baieti",
+   "whisky",
+   "bere",
+   "tata",
+   "aftershave",
+   "brichet"
+  ],
   "pret": [
    30,
    100
   ],
-  "tag": "#ideidecadouri"
+  "tag": "#cadouripentruea"
  },
  "parte": 5,
  "produse": [
   {
-   "nume": "Rucsac - Monstarz | Puckator",
-   "nume_scurt": "Rucsac",
-   "pret": 34.65,
-   "pret_vechi": 99.0,
-   "discount": 65,
-   "imagine": "https://product-images.dc5.ro/379184714-1.jpeg",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=luGkpkHJWAVG&aff_code=3dece1a07&campaign_unique=07b5f0fed"
-  },
-  {
-   "nume": "Incarcator Retea Timebox, 3 Porturi, 30W, 1 x Type-C, 2 x USB, LED, Negru",
-   "nume_scurt": "Incarcator Retea Timebox",
-   "pret": 47.99,
-   "pret_vechi": 89.99,
-   "discount": 47,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/incarcator-retea-3-porturi-negru-adc-GS-086-NE-1.jpg?v=1784731776",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=DQbrdkdDTXwO&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
-  },
-  {
-   "nume": "Jucarie interactiva pentru pisici Smart Moving",
-   "nume_scurt": "Jucarie interactiva pentru pisici Smart Moving",
-   "pret": 49.9,
-   "pret_vechi": 124.0,
-   "discount": 60,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/jucarie-interactiva-pentru-pisici-smart-moving-869367.png",
+   "nume": "Suport elegant pentru pensule machiaj",
+   "nume_scurt": "Suport elegant pentru pensule machiaj",
+   "pret": 39.49,
+   "pret_vechi": 79.0,
+   "discount": 50,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/suport-elegant-pentru-pensule-machiaj-335184.png",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fjucarie-interactiva-pentru-pisici-smart-moving.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsuport-elegant-pentru-pensule-machiaj.html"
   },
   {
-   "nume": "Jucarie de plus din bumbac organic, Picca Loulou, Zebra Ziggy, 25 cm",
-   "nume_scurt": "Jucarie de plus din bumbac organic",
-   "pret": 49.99,
-   "pret_vechi": 159.99,
-   "discount": 69,
-   "imagine": "https://noriel.ro/media/catalog/product/n/0/n00015073_8719066012439_1.jpg",
-   "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=fdac6959a&aff_code=3dece1a07&campaign_unique=bb3071a7d"
+   "nume": "Cutie de bijuterii, Grey, My love, Bratara 7 Chakre CADOU",
+   "nume_scurt": "Cutie de bijuterii",
+   "pret": 40.9,
+   "pret_vechi": 95.0,
+   "discount": 57,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cutie-de-bijuterii-grey-my-love-bratara-7-chakre-cadou-565257.jpg",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-de-bijuterii-grey-20x15x4-8cm-my-love.html"
   },
   {
-   "nume": "Incarcator auto Timebox, 43W, 1 x USB , 1 x USB-C, Lumini LED, Negru",
-   "nume_scurt": "Incarcator auto Timebox",
-   "pret": 50.99,
-   "pret_vechi": 84.99,
-   "discount": 40,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/incarcator-auto-timebox-43w-1-x-GS-239-1.jpg?v=1792581938",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=ExiwA88FWzrp&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+   "nume": "Suport Bijuterii Cerb",
+   "nume_scurt": "Suport Bijuterii Cerb",
+   "pret": 49.0,
+   "pret_vechi": 49.0,
+   "discount": 0,
+   "imagine": "https://www.giftspot.ro/wp-content/uploads/2024/05/suport-bijuterii-cerb.jpg",
+   "magazin": "Giftspot.ro",
+   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fsuport-bijuterii-cerb%2F"
+  },
+  {
+   "nume": "Ceas dama Quartz Geneva, Negru cu RoseGold",
+   "nume_scurt": "Ceas dama Quartz Geneva",
+   "pret": 49.01,
+   "pret_vechi": 80.0,
+   "discount": 39,
+   "imagine": "https://www.watch24.ro/images/products/img1/2466/full/ceas-dama-geneva-jacqueline-negru-968.jpeg",
+   "magazin": "Watch24.ro",
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2466-ceas-dama-quartz-geneva-negru-cu-rosegold%2F"
+  },
+  {
+   "nume": "Cana de cafea Aroma florilor",
+   "nume_scurt": "Cana de cafea Aroma florilor",
+   "pret": 49.56,
+   "pret_vechi": 90.0,
+   "discount": 45,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cana-de-cafea-aroma-florilor-397480.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcana-de-cafea-aroma-florilor.html"
   }
  ],
- "text": "Pentru cine are deja tot 📌 5 cadouri sub 100 de lei care chiar se folosesc (Partea 5)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Rucsac – 35 lei\n2. Incarcator Retea Timebox – 48 lei\n3. Jucarie interactiva pentru pisici Smart Moving – 50 lei\n4. Jucarie de plus din bumbac organic – 50 lei\n5. Incarcator auto Timebox – 51 lei\n\n👉 Dacă iei unul singur: nr. 4, Jucarie de plus din bumbac organic.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Băieți, salvați asta 📌 5 cadouri pentru ea sub 100 de lei (Partea 5)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Suport elegant pentru pensule machiaj – 39 lei\n2. Cutie de bijuterii – 41 lei\n3. Suport Bijuterii Cerb – 49 lei\n4. Ceas dama Quartz Geneva – 49 lei\n5. Cana de cafea Aroma florilor – 50 lei\n\n👉 Dacă iei unul singur: nr. 2, Cutie de bijuterii.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget"
 }
