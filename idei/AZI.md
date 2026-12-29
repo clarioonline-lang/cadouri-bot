@@ -1,110 +1,22 @@
-# Idei de cadouri - 2026-12-28
-9 produse alese din 4455 (pret 30-200 lei).
+# Idei de cadouri - 2026-12-29
+10 produse alese din 61947 (pret 30-200 lei).
 
 ---
 
-## 1. Pachet Cadou Barbati, Pentru Soferul cu Personalitate
-**106 lei** · **-68%** · Mindblower.ro · cadouri secret santa
+## 1. Rucsac calatorie si laptop 15.6 inch Gentleman Tech cu Port USB, 42x30x12 cm, Bagaj de mana gratuit avion WizzAir Ryanair, Material impermeabil Oxford, Negru
+**94 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pachet-cadou-barbati-pentru-soferul-cu-personalitate-871495.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/rucsac-calatorie-si-laptop-15-6-inch-gentleman-tech-cu-port-usb-42x30x12-cm-bagaj-de-mana-gratuit-avion-wizzair-ryanair-material-impermeabil-oxford-ne-577261.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-barbati-pentru-soferul-cu-personalitate.html
-
-**Caption propus:**
-
-```
-Nu știi ce să-i iei? 🎁
-
-Pachet Cadou Barbati, Pentru Soferul cu Personalitate
-Acum la 106 lei (redus cu 68% de la 327 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 2. Pachet Cadou pentru Bucatarul Ordonat
-**104 lei** · **-56%** · Mindblower.ro · gadget
-
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pachet-cadou-pentru-bucatarul-ordonat-716304.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpachet-cadou-pentru-bucatarul-ordonat.html
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Pachet Cadou pentru Bucatarul Ordonat
-Acum la 104 lei (redus cu 56% de la 234 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 3. Smart & Gadgets Banda led
-**158 lei** · Startdecor.ro · Becuri
-
-![poza](http://startdecor.ro/img/p/1/8/0/9/9/18099.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/5uH/hU0/?redirect=https%3A%2F%2Fstartdecor.ro%2F135%2F7054-smart-gadgets-banda-led-5944202030586.html
-
-**Caption propus:**
-
-```
-Cadou sub radar, efect garantat ✨
-
-Smart & Gadgets Banda led
-Costă 158 lei.
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 4. Trimmer multifunctional Domo DO1091TD
-**130 lei** · **-10%** · Hotpick.ro · Trimmere
-
-![poza](https://hotpick.ro/image/catalog/Domo/05.04.2022/Trimmer-multifunctional-Domo-DO1091TD.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ftrimmer-multifunctional-domo-do1091td
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Trimmer multifunctional Domo DO1091TD
-Acum la 130 lei (redus cu 10% de la 145 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 5. Breloc Aparat Foto cu Sunet și Lumină LED
-**49 lei** · Giftspot.ro · Alte Cadouri Mici
-
-![poza](https://www.giftspot.ro/wp-content/uploads/2026/10/breloc-aparat-foto-cu-sunet-si-lumina-led-01.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fbreloc-aparat-foto-cu-sunet-i-lumin-led%2F
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Frucsac-laptop-gentleman-tech.html
 
 **Caption propus:**
 
 ```
 Idee de cadou care chiar se folosește 👇
 
-Breloc Aparat Foto cu Sunet și Lumină LED
-Costă 49 lei.
+Rucsac calatorie si laptop 15.6 inch Gentleman Tech cu Port USB, 42x30x12 cm, Bagaj de mana gratuit avion WizzAir Ryanair, Material impermeabil Oxford, Negru
+Acum la 94 lei (redus cu 50% de la 188 lei).
 
 Link în bio 🔗
 
@@ -113,20 +25,20 @@ Link în bio 🔗
 
 ---
 
-## 6. Dragons Magic Painting Book Usborne
-**36 lei** · **-20%** · Hotpick.ro · Carti
+## 2. Lanterna multifunctionala de supravietuire
+**53 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://hotpick.ro/image/catalog/gomag/Dragons-Magic-Painting-Book-Usborne.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/lanterna-multifunctionala-de-supravietuire-331338.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fdragons-magic-painting-book-usborne
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Flanterna-multifunctionala-de-supravietuire.html
 
 **Caption propus:**
 
 ```
 Pentru cine are deja tot 😄
 
-Dragons Magic Painting Book Usborne
-Acum la 36 lei (redus cu 20% de la 45 lei).
+Lanterna multifunctionala de supravietuire
+Acum la 53 lei (redus cu 50% de la 106 lei).
 
 Link în bio 🔗
 
@@ -135,42 +47,20 @@ Link în bio 🔗
 
 ---
 
-## 7. Lumini LED pentru Roți de Bicicletă
-**79 lei** · Giftspot.ro · Alte Cadouri Mici
+## 3. Ceasca - Astre - White Gold | Sema Design
+**62 lei** · **-30%** · carturesti.ro  · Ceai & accesorii
 
-![poza](https://www.giftspot.ro/wp-content/uploads/2025/11/lumini-led-pentru-roti-de-bicicleta.jpg)
+![poza](https://product-images.dc5.ro/1939707881-0.jpeg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Flumini-led-pentru-roti-de-bicicleta%2F
-
-**Caption propus:**
-
-```
-Cadou sub radar, efect garantat ✨
-
-Lumini LED pentru Roți de Bicicletă
-Costă 79 lei.
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 8. Glitter Mini Lampi decorative
-**88 lei** · Startdecor.ro · Iluminat interior
-
-![poza](http://startdecor.ro/img/p/2/1/5/1/5/21515.jpg)
-
-🔗 Link afiliat: https://profitshare.ro/lps/5uH/hU0/?redirect=https%3A%2F%2Fstartdecor.ro%2F165%2F7997-glitter-mini-lampi-decorative-5943224101724.html
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=NkibaR3Gg8P1&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Glitter Mini Lampi decorative
-Costă 88 lei.
+Ceasca - Astre - White Gold | Sema Design
+Acum la 62 lei (redus cu 30% de la 88 lei).
 
 Link în bio 🔗
 
@@ -179,20 +69,152 @@ Link în bio 🔗
 
 ---
 
-## 9. Ceas dama Quartz, Geneva Crystal Argintiu
-**69 lei** · **-43%** · Watch24.ro · CEASURI DAMA
+## 4. Set 2 Pachete Carti Royal Canasta Poker - Din Plastic | AS
+**40 lei** · carturesti.ro  · Board games
 
-![poza](https://www.watch24.ro/images/products/img1/2291/full/ceas-dama-geneva-crystal-argintiu-4519.jpeg)
+![poza](https://product-images.dc5.ro/1149018847-4.jpeg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2291-ceas-dama-quartz-geneva-crystal-argintiu%2F
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=8f593d1de&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Ceas dama Quartz, Geneva Crystal Argintiu
-Acum la 69 lei (redus cu 43% de la 120 lei).
+Set 2 Pachete Carti Royal Canasta Poker - Din Plastic | AS
+Costă 40 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 5. Set patine cu rotile si protectii, Rising Sports, Hello Kitty, Marime 25-31, Roz
+**120 lei** · **-40%** · noriel.ro  · Role si skateboard
+
+![poza](https://noriel.ro/media/catalog/product/s/0/s00006421-20.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=amoXdjYcc0Fa&aff_code=3dece1a07&campaign_unique=bb3071a7d
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Set patine cu rotile si protectii, Rising Sports, Hello Kitty, Marime 25-31, Roz
+Acum la 120 lei (redus cu 40% de la 200 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 6. LEGO® Iconic - Minifigurina Mos Craciun supradimensionata (40820)
+**192 lei** · **-40%** · noriel.ro  · LEGO® Iconic
+
+![poza](https://noriel.ro/media/catalog/product/5/7/5702017831015_t00040820_2_.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=0lHS1PqpMrBD&aff_code=3dece1a07&campaign_unique=bb3071a7d
+
+**Caption propus:**
+
+```
+Cadou sub radar, efect garantat ✨
+
+LEGO® Iconic - Minifigurina Mos Craciun supradimensionata (40820)
+Acum la 192 lei (redus cu 40% de la 320 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 7. Aeroterma ceramica electrica Timebox, compact si silentios, Albastru
+**99 lei** · **-51%** · timebox.ro · Home & Garden > Household Appliances > Climate Control Appliances > Space Heaters
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/aeroterma-ceramica-electrica-mica-birou-dormitor-incalzire-timebox-2.jpg?v=1787569311)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=oZ2LRSphLfbm&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Aeroterma ceramica electrica Timebox, compact si silentios, Albastru
+Acum la 99 lei (redus cu 51% de la 200 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 8. Mousepad ergonomic cu Spuma cu Memorie pentru, Albastru
+**70 lei** · **-50%** · timebox.ro · Electronics > Electronics Accessories > Computer Accessories > Mouse Pads
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/mousepad-ergonomic-cu-spuma-cu-memorie-GS-342-ARUROZ-SET-1.jpg?v=1792653133)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=j8yUaLlmC2O_&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+
+**Caption propus:**
+
+```
+Pentru cine are deja tot 😄
+
+Mousepad ergonomic cu Spuma cu Memorie pentru, Albastru
+Acum la 70 lei (redus cu 50% de la 140 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 9. Set Cadou pentru pasionatul de muzica- Agenda +Set scris + Cana
+**180 lei** · 3gifts.ro  · Cadouri personalizate
+
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-cadou-pentru-avocat-agenda-set-scris-cana-copie-276323.png)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=xRZlLYaSnua4&aff_code=3dece1a07&campaign_unique=d7287555a
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Set Cadou pentru pasionatul de muzica- Agenda +Set scris + Cana
+Costă 180 lei.
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 10. Cadou pentru Doctor - Agenda +Set scris + Cana
+**180 lei** · 3gifts.ro  · Cadouri personalizate
+
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cadou-pentru-doctor-agenda-set-scris-cana-442740.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=dbfe4d851&aff_code=3dece1a07&campaign_unique=d7287555a
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Cadou pentru Doctor - Agenda +Set scris + Cana
+Costă 180 lei.
 
 Link în bio 🔗
 

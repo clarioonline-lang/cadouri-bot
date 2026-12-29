@@ -1,20 +1,16 @@
-# Verificarea linkurilor de afiliere – 2026-12-28
+# Verificarea linkurilor de afiliere – 2026-12-29
 
-Verificate: **78 linkuri** (complet, inclusiv linkurile scurte).
+Verificate: **79 linkuri** (paginile magazinelor).
 
 | Rețea | Linkuri | Cu probleme |
 |---|---|---|
-| 2Performant | 46 | 1 |
-| Profitshare | 32 | 0 |
+| 2Performant | 54 | 0 |
+| Profitshare | 25 | 0 |
 
-Stări: blocat 16, eroare 2, ok 59, stoc 1
+Stări: blocat 11, feed 8, ok 60
 
-## ⚠️ De rezolvat (1)
+## ✅ Toate linkurile verificate sunt în regulă
 
-- **Jumatate de pahar de vin** (2Performant, în: listele Systeme) – stoc epuizat  
-  https://www.3gifts.ro/cadouri-pentru-barbati/jumatate-de-pahar-de-vin.html
-
-Produsele puse de mână în ghiduri care au dispărut sau nu mai sunt pe stoc sunt ascunse automat. Pe listele Systeme trebuie înlocuite de mână.
 
 ## Produse în feed-uri, pe magazine
 
@@ -23,14 +19,14 @@ Hotpick.ro,Sandwich maker": 1
 - 3gifts.ro: 1474
 - Giftspot.ro: 383
 - Hotpick.ro: 642
-- Mindblower.ro: 533
+- Mindblower.ro: 532
 - Startdecor.ro: 2873
 - Watch24.ro: 23
-- carturesti.ro: 27810
+- carturesti.ro: 27765
 - glowmania.ro: 3257
 - noriel.ro: 11450
-- sabon.ro: 385
-- teilor.ro: 11784
-- timebox.ro: 1333
+- sabon.ro: 410
+- teilor.ro: 11769
+- timebox.ro: 1323
 
-_Nu s-au putut verifica automat 16 linkuri (carturesti.ro, educlass.ro, emag.ro, giftspot.ro, startdecor.ro, watch24.ro blochează roboții). Pentru ele, lunea verific doar că linkul de afiliere e încă activ._
+_Nu s-au putut verifica automat 11 linkuri (carturesti.ro, educlass.ro, emag.ro blochează roboții). Pentru ele, lunea verific doar că linkul de afiliere e încă activ._

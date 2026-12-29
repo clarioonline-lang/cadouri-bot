@@ -1,78 +1,84 @@
 {
- "data": "2026-12-28",
+ "data": "2026-12-29",
  "tema": {
-  "cheie": "ea100",
-  "kicker": "Băieți, salvați asta",
-  "titlu": "cadouri pentru ea sub 100 de lei",
+  "cheie": "el200",
+  "kicker": "Fete, salvați asta",
+  "titlu": "cadouri pentru el sub 200 de lei",
   "nu": [
-   "barbat",
-   "barba",
-   "pentru el",
-   "baieti",
-   "whisky",
-   "bere",
-   "tata",
-   "aftershave",
-   "brichet"
+   "dama",
+   "femei",
+   "bijuter",
+   "cercei",
+   "colier",
+   "ruj",
+   "machiaj",
+   "unghii",
+   "manichiur",
+   "pentru ea",
+   "fete",
+   "iubita",
+   "sotie",
+   "mama",
+   "gnom"
   ],
   "pret": [
-   30,
-   100
+   60,
+   200
   ],
-  "tag": "#cadouripentruea"
+  "tag": "#cadouripentruel"
  },
- "parte": 5,
+ "parte": 4,
  "produse": [
   {
-   "nume": "Suport elegant pentru pensule machiaj",
-   "nume_scurt": "Suport elegant pentru pensule machiaj",
-   "pret": 39.49,
-   "pret_vechi": 79.0,
+   "nume": "LEGO® Super Heroes - Omul Paianjen in masina vs Wolverine venomizat (76336)",
+   "nume_scurt": "LEGO® Super Heroes",
+   "pret": 69.99,
+   "pret_vechi": 99.99,
+   "discount": 30,
+   "imagine": "https://noriel.ro/media/catalog/product/n/0/n01076336_5702018063194_1_.jpg",
+   "magazin": "noriel.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=Wn0Y5BxWwjx2&aff_code=3dece1a07&campaign_unique=bb3071a7d"
+  },
+  {
+   "nume": "Jucarie de plus Barrado, Gon Hunter X Hunter, 26 cm",
+   "nume_scurt": "Jucarie de plus Barrado",
+   "pret": 83.99,
+   "pret_vechi": 139.99,
+   "discount": 40,
+   "imagine": "https://noriel.ro/media/catalog/product/n/0/n01008252_jucarie_de_plus_barrado_gon_hunter_x_hunter_26_cm_2_.jpg",
+   "magazin": "noriel.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=4ee682a20&aff_code=3dece1a07&campaign_unique=bb3071a7d"
+  },
+  {
+   "nume": "Cutie pentru 3 ceasuri, piele PU impletita, interior catifelat, fermoar, 20x10x9 cm, negru",
+   "nume_scurt": "Cutie pentru 3 ceasuri",
+   "pret": 84.99,
+   "pret_vechi": 99.99,
+   "discount": 15,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/cutie-pentru-3-ceasuri-piele-pu-EZ-JWB017B01-1_1a4feb91-6fe3-4368-bdc4-833f521f45fd.png?v=1796388220",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=oaIfxzrClirW&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+  },
+  {
+   "nume": "Set 4 ustensile gratar cu husa Oxford",
+   "nume_scurt": "Set 4 ustensile gratar cu husa Oxford",
+   "pret": 89.0,
+   "pret_vechi": 178.0,
    "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/suport-elegant-pentru-pensule-machiaj-335184.png",
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-4-ustensile-gratar-cu-husa-oxford-176496.png",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fsuport-elegant-pentru-pensule-machiaj.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-4-ustensile-gratar-cu-husa-oxford.html"
   },
   {
-   "nume": "Cutie de bijuterii, Grey, My love, Bratara 7 Chakre CADOU",
-   "nume_scurt": "Cutie de bijuterii",
-   "pret": 40.9,
-   "pret_vechi": 95.0,
-   "discount": 57,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cutie-de-bijuterii-grey-my-love-bratara-7-chakre-cadou-565257.jpg",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-de-bijuterii-grey-20x15x4-8cm-my-love.html"
-  },
-  {
-   "nume": "Suport Bijuterii Cerb",
-   "nume_scurt": "Suport Bijuterii Cerb",
-   "pret": 49.0,
-   "pret_vechi": 49.0,
-   "discount": 0,
-   "imagine": "https://www.giftspot.ro/wp-content/uploads/2024/05/suport-bijuterii-cerb.jpg",
-   "magazin": "Giftspot.ro",
-   "link": "https://profitshare.ro/lps/m9H/hU0/?redirect=https%3A%2F%2Fwww.giftspot.ro%2Fcadou%2Fsuport-bijuterii-cerb%2F"
-  },
-  {
-   "nume": "Ceas dama Quartz Geneva, Negru cu RoseGold",
-   "nume_scurt": "Ceas dama Quartz Geneva",
-   "pret": 49.01,
-   "pret_vechi": 80.0,
-   "discount": 39,
-   "imagine": "https://www.watch24.ro/images/products/img1/2466/full/ceas-dama-geneva-jacqueline-negru-968.jpeg",
+   "nume": "Ceas barbatesc Quartz Geneva, Maro Inchis",
+   "nume_scurt": "Ceas barbatesc Quartz Geneva",
+   "pret": 89.0,
+   "pret_vechi": 140.0,
+   "discount": 36,
+   "imagine": "https://www.watch24.ro/images/products/img1/3000/full/ceas-barbatesc-geneva-definition-maro-4557.jpeg",
    "magazin": "Watch24.ro",
-   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2466-ceas-dama-quartz-geneva-negru-cu-rosegold%2F"
-  },
-  {
-   "nume": "Cana de cafea Aroma florilor",
-   "nume_scurt": "Cana de cafea Aroma florilor",
-   "pret": 49.56,
-   "pret_vechi": 90.0,
-   "discount": 45,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cana-de-cafea-aroma-florilor-397480.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcana-de-cafea-aroma-florilor.html"
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-barbatesti%2Fgeneva%2F3000-ceas-barbatesc-quartz-geneva-maro-inchis%2F"
   }
  ],
- "text": "Băieți, salvați asta 📌 5 cadouri pentru ea sub 100 de lei (Partea 5)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Suport elegant pentru pensule machiaj – 39 lei\n2. Cutie de bijuterii – 41 lei\n3. Suport Bijuterii Cerb – 49 lei\n4. Ceas dama Quartz Geneva – 49 lei\n5. Cana de cafea Aroma florilor – 50 lei\n\n👉 Dacă iei unul singur: nr. 2, Cutie de bijuterii.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Fete, salvați asta 📌 5 cadouri pentru el sub 200 de lei (Partea 4)\n📢 #publicitate · conține linkuri de afiliere\n\n1. LEGO® Super Heroes – 70 lei\n2. Jucarie de plus Barrado – 84 lei\n3. Cutie pentru 3 ceasuri – 85 lei\n4. Set 4 ustensile gratar cu husa Oxford – 89 lei\n5. Ceas barbatesc Quartz Geneva – 89 lei\n\n👉 Dacă iei unul singur: nr. 4, Set 4 ustensile gratar cu husa Oxford.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget"
 }
