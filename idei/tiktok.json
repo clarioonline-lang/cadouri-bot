@@ -1,84 +1,67 @@
 {
- "data": "2026-12-29",
+ "data": "2026-12-30",
  "tema": {
-  "cheie": "el200",
-  "kicker": "Fete, salvați asta",
-  "titlu": "cadouri pentru el sub 200 de lei",
-  "nu": [
-   "dama",
-   "femei",
-   "bijuter",
-   "cercei",
-   "colier",
-   "ruj",
-   "machiaj",
-   "unghii",
-   "manichiur",
-   "pentru ea",
-   "fete",
-   "iubita",
-   "sotie",
-   "mama",
-   "gnom"
-  ],
+  "cheie": "sub50",
+  "kicker": "Secret Santa? Salvează asta",
+  "titlu": "cadouri sub 50 de lei care nu par ieftine",
   "pret": [
-   60,
-   200
+   20,
+   50
   ],
-  "tag": "#cadouripentruel"
+  "tag": "#secretsanta"
  },
  "parte": 4,
  "produse": [
   {
-   "nume": "LEGO® Super Heroes - Omul Paianjen in masina vs Wolverine venomizat (76336)",
-   "nume_scurt": "LEGO® Super Heroes",
-   "pret": 69.99,
-   "pret_vechi": 99.99,
-   "discount": 30,
-   "imagine": "https://noriel.ro/media/catalog/product/n/0/n01076336_5702018063194_1_.jpg",
-   "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=Wn0Y5BxWwjx2&aff_code=3dece1a07&campaign_unique=bb3071a7d"
+   "nume": "Cana - Barber Shop | Catseye",
+   "nume_scurt": "Cana",
+   "pret": 21.2,
+   "pret_vechi": 53.0,
+   "discount": 60,
+   "imagine": "https://product-images.dc5.ro/1034046-2.png",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=sRuX8tEaU2QZ&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Jucarie de plus Barrado, Gon Hunter X Hunter, 26 cm",
-   "nume_scurt": "Jucarie de plus Barrado",
-   "pret": 83.99,
-   "pret_vechi": 139.99,
-   "discount": 40,
-   "imagine": "https://noriel.ro/media/catalog/product/n/0/n01008252_jucarie_de_plus_barrado_gon_hunter_x_hunter_26_cm_2_.jpg",
-   "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=4ee682a20&aff_code=3dece1a07&campaign_unique=bb3071a7d"
-  },
-  {
-   "nume": "Cutie pentru 3 ceasuri, piele PU impletita, interior catifelat, fermoar, 20x10x9 cm, negru",
-   "nume_scurt": "Cutie pentru 3 ceasuri",
-   "pret": 84.99,
-   "pret_vechi": 99.99,
-   "discount": 15,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/cutie-pentru-3-ceasuri-piele-pu-EZ-JWB017B01-1_1a4feb91-6fe3-4368-bdc4-833f521f45fd.png?v=1796388220",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=oaIfxzrClirW&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
-  },
-  {
-   "nume": "Set 4 ustensile gratar cu husa Oxford",
-   "nume_scurt": "Set 4 ustensile gratar cu husa Oxford",
-   "pret": 89.0,
-   "pret_vechi": 178.0,
-   "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-4-ustensile-gratar-cu-husa-oxford-176496.png",
+   "nume": "Felicitare de Craciun 3D Cerbul si Padurea fermecata",
+   "nume_scurt": "Felicitare de Craciun 3D Cerbul si Padurea fermecata",
+   "pret": 24.9,
+   "pret_vechi": 72.0,
+   "discount": 65,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/felicitare-de-craciun-3d-cerbul-si-padurea-fermecata-466590.jpg",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-4-ustensile-gratar-cu-husa-oxford.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ffelicitare-de-craciun-3d-cerbul-si-padurea-fermecata.html"
   },
   {
-   "nume": "Ceas barbatesc Quartz Geneva, Maro Inchis",
-   "nume_scurt": "Ceas barbatesc Quartz Geneva",
-   "pret": 89.0,
-   "pret_vechi": 140.0,
-   "discount": 36,
-   "imagine": "https://www.watch24.ro/images/products/img1/3000/full/ceas-barbatesc-geneva-definition-maro-4557.jpeg",
-   "magazin": "Watch24.ro",
-   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-barbatesti%2Fgeneva%2F3000-ceas-barbatesc-quartz-geneva-maro-inchis%2F"
+   "nume": "Lampa - Mini Letter - Z | Legami",
+   "nume_scurt": "Lampa",
+   "pret": 25.5,
+   "pret_vechi": 51.0,
+   "discount": 50,
+   "imagine": "https://product-images.dc5.ro/243888352-0.png",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=da82581e7&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "Set cadou pentru ea perie faciala si bentita cosmetica Radianta",
+   "nume_scurt": "Set cadou pentru ea perie faciala si bentita cosmetica…",
+   "pret": 25.89,
+   "pret_vechi": 52.0,
+   "discount": 50,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-cadou-pentru-ea-perie-faciala-si-bentita-cosmetica-radianta-976002.png",
+   "magazin": "Mindblower.ro",
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-pentru-ea-perie-faciala-si-bentita-cosmetica-radianta.html"
+  },
+  {
+   "nume": "Husa de Protectie Timebox, Apple iPhone 13 Pro, Microfibra in Interior, Gri",
+   "nume_scurt": "Husa de Protectie Timebox",
+   "pret": 26.99,
+   "pret_vechi": 54.99,
+   "discount": 51,
+   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/41051539.jpg?v=1759833578",
+   "magazin": "timebox.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=gWECGYlAR0Nv&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
   }
  ],
- "text": "Fete, salvați asta 📌 5 cadouri pentru el sub 200 de lei (Partea 4)\n📢 #publicitate · conține linkuri de afiliere\n\n1. LEGO® Super Heroes – 70 lei\n2. Jucarie de plus Barrado – 84 lei\n3. Cutie pentru 3 ceasuri – 85 lei\n4. Set 4 ustensile gratar cu husa Oxford – 89 lei\n5. Ceas barbatesc Quartz Geneva – 89 lei\n\n👉 Dacă iei unul singur: nr. 4, Set 4 ustensile gratar cu husa Oxford.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Secret Santa? Salvează asta 📌 5 cadouri sub 50 de lei care nu par ieftine (Partea 4)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Cana – 21 lei\n2. Felicitare de Craciun 3D Cerbul si Padurea fermecata – 25 lei\n3. Lampa – 26 lei\n4. Set cadou pentru ea perie faciala si bentita cosmetica… – 26 lei\n5. Husa de Protectie Timebox – 27 lei\n\n👉 Dacă iei unul singur: nr. 2, Felicitare de Craciun 3D Cerbul si Padurea fermecata.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget"
 }

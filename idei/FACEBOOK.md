@@ -1,22 +1,30 @@
-# Postare Facebook – 2026-12-29
-**Tema:** Pentru ea · **Postare:** automat, ~06:00
+# Postare Facebook – 2026-12-30
+
+## ⚠️ Linkuri de verificat (1)
+
+- Suport vin forma butoi 12 sticle cu placheta personalizabila la multi ani – stoc epuizat (în: listele Systeme)
+
+Detalii: idei/linkuri.md
+
+---
+**Tema:** Pentru el · **Postare:** automat, ~06:00
 
 ## Produsul ales
 
-**Aeroterma ceramica electrica Timebox, compact si silentios, Albastru** · 99 lei · -51% · timebox.ro
+**Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android** · 96 lei · -63% · Mindblower.ro
 
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/aeroterma-ceramica-electrica-mica-birou-dormitor-incalzire-timebox-2.jpg?v=1787569311)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/casti-wireless-bluetooth-s42-cu-afisaj-led-si-microfon-compatibile-cu-ios-si-android-411570.png)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-Tema zilei: Pentru ea 👇
+Nu știi ce să cumperi? Pentru el 🎁
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Aeroterma ceramica electrica Timebox, compact si silentios, Albastru
-💸 99 lei în loc de ~202 lei (-51%)
+🎁 Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android
+💸 96 lei în loc de ~259 lei (-63%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -29,16 +37,22 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Aeroterma ceramica electrica Timebox, compact si silentios, Albastru – 99 lei: https://event.2performant.com/events/click?ad_type=product_store&unique=oZ2LRSphLfbm&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+• Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android – 96 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcasti-wireless-in-ear-cu-afisaj-led-s42.html
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Rucsac calatorie si laptop 15.6 inch Gentleman Tech cu Port USB, 42x30x12 cm, Bagaj de mana gratuit avion WizzAir Ryanair, Material impermeabil Oxford, Negru** · 94 lei · -50%
+**Difuzor - Mi Square | Mi Square** · 152 lei · -50%
 
-🔗 https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Frucsac-laptop-gentleman-tech.html
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=MGNOl9r7lzJp&aff_code=3dece1a07&campaign_unique=07b5f0fed
+
+## Postare de interacțiune (opțional, seara, fără produs)
+
+```
+Care a fost cel mai ciudat cadou pe care l-ai primit vreodată? 😅 Scrie-ne mai jos!
+```
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -52,11 +66,11 @@ Salut! 🎁 Uite link-ul:
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-Tema zilei: Pentru ea 👇
+Nu știi ce să cumperi? Pentru el 🎁
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Aeroterma ceramica electrica Timebox, compact si silentios, Albastru
-💸 99 lei în loc de ~202 lei (-51%)
+🎁 Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android
+💸 96 lei în loc de ~259 lei (-63%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -72,12 +86,12 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Pentru cine zice că „nu vrea nimic” de Crăciun 🎄
+Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Mousepad ergonomic cu Spuma cu Memorie pentru – 70 lei (în loc de 140 lei)
-2️⃣ Lanterna multifunctionala de supravietuire – 53 lei (în loc de 106 lei)
-3️⃣ Aeroterma ceramica electrica Timebox – 99 lei (în loc de 202 lei)
+1️⃣ Bratara Purificator aer Clear Air Neagra – 110 lei (în loc de 220 lei)
+2️⃣ Set 4 lumanari – 70 lei (în loc de 140 lei)
+3️⃣ Casti wireless Bluetooth S42 cu afisaj LED si microfon – 96 lei (în loc de 259 lei)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -93,21 +107,21 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Fete, salvați asta 📌 5 cadouri pentru el sub 200 de lei (Partea 4)
+Secret Santa? Salvează asta 📌 5 cadouri sub 50 de lei care nu par ieftine (Partea 4)
 📢 #publicitate · conține linkuri de afiliere
 
-1. LEGO® Super Heroes – 70 lei
-2. Jucarie de plus Barrado – 84 lei
-3. Cutie pentru 3 ceasuri – 85 lei
-4. Set 4 ustensile gratar cu husa Oxford – 89 lei
-5. Ceas barbatesc Quartz Geneva – 89 lei
+1. Cana – 21 lei
+2. Felicitare de Craciun 3D Cerbul si Padurea fermecata – 25 lei
+3. Lampa – 26 lei
+4. Set cadou pentru ea perie faciala si bentita cosmetica… – 26 lei
+5. Husa de Protectie Timebox – 27 lei
 
-👉 Dacă iei unul singur: nr. 4, Set 4 ustensile gratar cu husa Oxford.
+👉 Dacă iei unul singur: nr. 2, Felicitare de Craciun 3D Cerbul si Padurea fermecata.
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)
 
-#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget
+#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.
