@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-30",
+ "actualizat": "2026-12-31",
  "destinatii": {
   "https://l.profitshare.ro/l/17309362": "https://www.perfectbijoux.ro/cumpara/inel-tennis-luciana-7750291",
   "https://l.profitshare.ro/l/17309366": "https://www.perfectbijoux.ro/cumpara/cercei-cu-perle-mira-7750304",
@@ -213,8 +213,8 @@
    "motiv": "magazinul nu lasă verificarea automată (511)",
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=MGNOl9r7lzJp&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
-   "nume": "Difuzor - Mi Square | Mi Square",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=OkwJDIIm_axH&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
+   "nume": "Set creativ - Lampa - Flori | Kikkerland",
    "unde": [
     "ideile de azi"
    ],
@@ -223,8 +223,8 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=UAiHAgyJSMHu&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
-   "nume": "Set 4 lumanari - Taper Candles - Orange & Peach | Paddywax",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=JsN6QI6XRHH4&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
+   "nume": "Parfum de camera - ECO Green - Bamboo and Green Tea | Paddywax",
    "unde": [
     "ideile de azi"
    ],
@@ -233,44 +233,54 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fbratara-purificator-aer-clear-air-neagra.html": {
-   "nume": "Bratara Purificator aer Clear Air Neagra",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=73a9bb876&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
+   "nume": "LEGO® Botanicals - Trandafiri (40460)",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=hVcjPP_lrRvd&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
+   "nume": "LEGO® Creator - Sticla de parfum cu flori decorativa (31383)",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fdecoratiune-din-lemn-cu-led-pentru-craciun.html": {
+   "nume": "Decoratiune din lemn cu LED pentru Craciun",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/bratara-purificator-aer-clear-air-neagra.html",
+   "dest": "https://mindblower.ro/decoratiune-din-lemn-cu-led-pentru-craciun.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": null,
+   "pret": 39.9,
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=bB3ii-Qrj2Oi&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
-   "nume": "Figurina decorativa, Alska, Mos Craciun in pijamale, 28 cm",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcasti-wireless-in-ear-cu-afisaj-led-s42.html": {
-   "nume": "Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpila-electrica-pentru-talpi-set-10-accesorii.html": {
+   "nume": "Pila electrica pentru talpi set 10 accesorii",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/casti-wireless-in-ear-cu-afisaj-led-s42.html",
+   "dest": "https://mindblower.ro/pila-electrica-pentru-talpi-set-10-accesorii.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": null,
+   "pret": 79.9,
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=f4eff693c&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
-   "nume": "Vopsea acrilica, pastel",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=rtTwLnjfVdMv&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Olita copii WC cu Treapta pentru baieti, fete, Pliabil, Galben",
    "unde": [
     "ideile de azi"
    ],
@@ -279,8 +289,8 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=r-mH8_NCYNnN&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
-   "nume": "Triggere gaming pentru telefon, tableta, Fortnite, Call of duty -, Negru",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=KRRUQLbchkX1&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Pachet Auto Timebox, Type-C la USB-C, 4 in 1, 166W, 1m, cu 1 x soclu auto, Alb",
    "unde": [
     "ideile de azi"
    ],
@@ -289,35 +299,29 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=-E3JMKdQMKWG&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
-   "nume": "Set Constructie 3D Timebox, Model Cherry Blossom LED, Multicolor",
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Flunch-box-caserola-cu-baterie-de-gheata-livoo-men-287r": {
+   "nume": "Lunch box - Caserola cu baterie de gheata Livoo MEN 287R",
    "unde": [
     "ideile de azi"
    ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
+   "retea": "Profitshare",
+   "dest": "https://hotpick.ro/lunch-box-caserola-cu-baterie-de-gheata-livoo-men-287r",
+   "cod": 451,
+   "stare": "eroare",
+   "motiv": "eroare 451",
+   "zile_eroare": 1
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=MLn-zhj_udlA&aff_code=3dece1a07&campaign_unique=0099d91f4": {
-   "nume": "Bec LED, iluminare ghirlanda, E27, filament COB, alb cald, 1W, 60 lm, set 10 bucati",
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Foglinda-cosmetica-cu-led-camry-cr-2169": {
+   "nume": "Oglinda cosmetica cu LED Camry CR2169, 5x",
    "unde": [
     "ideile de azi"
    ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=62171d8a0&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Cadou pentru Pescar - Agenda personalizata + cana",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
+   "retea": "Profitshare",
+   "dest": "https://hotpick.ro/oglinda-cosmetica-cu-led-camry-cr-2169",
+   "cod": 451,
+   "stare": "eroare",
+   "motiv": "eroare 451",
+   "zile_eroare": 1
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fidei-haioase-de-cadou%2Fclopo%25C8%259Bel-de-mas%25C4%2583-ring-for-success-cheam%25C4%2583-succesul-la-tine-pe-birou.html": {
    "nume": "Clopoțel de masă ring for success cheamă succesul la tine pe birou",
@@ -518,10 +522,11 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.glowmania.ro/lampi-de-veghe-si-proiectoare/27410-lampa-cu-proiector-led-control-tactil-si-telecomanda-16-culori-reglare-intensitate-luminoasa-usb-baterie-400-mah-fsi16842.html",
-   "cod": 500,
-   "stare": "eroare",
-   "motiv": "eroare 500",
-   "zile_eroare": 1
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 38.0,
+   "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-copii%2Fcana-game-over.html": {
    "nume": "Cana game over",
@@ -543,10 +548,11 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.glowmania.ro/lampi-de-sare/30419-lampa-de-sare-himalaya-1-2-kg-suport-din-lemn-salt1-2.html",
-   "cod": 500,
-   "stare": "eroare",
-   "motiv": "eroare 500",
-   "zile_eroare": 1
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 39.99,
+   "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=0099d91f4&redirect_to=https%3A%2F%2Fwww.glowmania.ro%2Fwellness-aromaterapie%2F26552-umidificator-de-aer-lumina-ambientala-led-multicolor-400-ml-autonomie-10-ore-oprire-automata-alimentare-usb-c-fsi17978.html": {
    "nume": "26552 umidificator de aer lumina ambientala led multicolor 400 ml autonomie 10 ore oprire automata alimentare usb c fsi17978",
@@ -555,10 +561,11 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.glowmania.ro/wellness-aromaterapie/26552-umidificator-de-aer-lumina-ambientala-led-multicolor-400-ml-autonomie-10-ore-oprire-automata-alimentare-usb-c-fsi17978.html",
-   "cod": 500,
-   "stare": "eroare",
-   "motiv": "eroare 500",
-   "zile_eroare": 1
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 22.0,
+   "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-barbati%2Fjumatate-de-pahar-de-vin.html": {
    "nume": "Jumatate de pahar de vin",
@@ -851,10 +858,11 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.glowmania.ro/lampi-cu-lava-si-glitter/12433-lampa-de-veghe-magma-efect-tornada-led-rgb-006w-355-cm-alimentare-duala-28019.html",
-   "cod": 500,
-   "stare": "eroare",
-   "motiv": "eroare 500",
-   "zile_eroare": 1
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 187.09,
+   "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fidei-haioase-de-cadou%2Fprosop-de-baie-pentru-bogati-dollar.html": {
    "nume": "Prosop de baie pentru bogati dollar",
@@ -863,9 +871,10 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/idei-haioase-de-cadou/prosop-de-baie-pentru-bogati-dollar.html",
-   "cod": 429,
-   "stare": "blocat",
-   "motiv": "magazinul nu lasă verificarea automată (429)",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 120.0,
    "zile_eroare": 0
   },
   "https://l.profitshare.ro/l/17309370": {
@@ -965,10 +974,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-de-craciun/set-carcasa-de-whisky-cu-2-pahare.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 185.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-barbati%2Fsuport-vin-forma-butoi-12-sticle-cu-placheta-personalizabila-la-multi-ani.html": {
@@ -990,9 +998,10 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-de-craciun/set-pentru-jucatori-cana-suport-cana-si-brelocuri.html",
-   "cod": 429,
-   "stare": "blocat",
-   "motiv": "magazinul nu lasă verificarea automată (429)",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 110.0,
    "zile_eroare": 0
   },
   "https://l.profitshare.ro/l/17309373": {
@@ -1015,10 +1024,11 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.glowmania.ro/wellness-aromaterapie/30948-difuzor-aromaterapie-si-umidificator-zortiva-200-ml-led-rgb-3d-3-uleiuri-parfumate-incluse-fsi00028224.html",
-   "cod": 500,
-   "stare": "eroare",
-   "motiv": "eroare 500",
-   "zile_eroare": 1
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 118.0,
+   "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-de-craciun%2Fcalendar-magnetic.html": {
    "nume": "Calendar magnetic",
@@ -1035,18 +1045,18 @@
   }
  },
  "feed": {
-  "Mindblower.ro": 493,
+  "Mindblower.ro": 492,
   "Giftspot.ro": 383,
   "noriel.ro": 11450,
-  "carturesti.ro": 27808,
-  "3gifts.ro": 1474,
-  "sabon.ro": 407,
+  "carturesti.ro": 27893,
+  "3gifts.ro": 1473,
+  "sabon.ro": 405,
   "teilor.ro": 11769,
-  "timebox.ro": 1357,
-  "glowmania.ro": 3250,
-  "Watch24.ro": 25,
-  "Startdecor.ro": 2876,
-  "Hotpick.ro": 643,
+  "timebox.ro": 1384,
+  "glowmania.ro": 3266,
+  "Watch24.ro": 24,
+  "Startdecor.ro": 2873,
+  "Hotpick.ro": 639,
   ",//profitshare.ro/lps/5uH/hU0/?redirect=https%3A%2F%2Fstartdecor.ro%2F214%2F11956-covor-gazon-artificial-verde-tip-iarba-40-mm-sri-lanka.html,https://startdecor.ro/214/11956-covor-gazon-artificial-verde-tip-iarba-40-mm-sri-lanka.html,http://startdecor.ro/img/p/3/8/0/2/6/38026.jpg,142.8,142.8,,,lei,0,in_stock,0\nHotpick.ro,Sandwich maker\"": 1
  }
 }

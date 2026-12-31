@@ -1,22 +1,22 @@
-# Idei de cadouri - 2026-12-30
-10 produse alese din 61936 (pret 30-200 lei).
+# Idei de cadouri - 2026-12-31
+10 produse alese din 62052 (pret 30-200 lei).
 
 ---
 
-## 1. Difuzor - Mi Square | Mi Square
-**152 lei** · **-50%** · carturesti.ro  · Gadgeturi si accesorii
+## 1. Set creativ - Lampa - Flori | Kikkerland
+**30 lei** · **-50%** · carturesti.ro  · Home & Deco
 
-![poza](https://product-images.dc5.ro/250032911-0.jpeg)
+![poza](https://product-images.dc5.ro/4282554671-0.png)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=MGNOl9r7lzJp&aff_code=3dece1a07&campaign_unique=07b5f0fed
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=OkwJDIIm_axH&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
-Cadou sub radar, efect garantat ✨
+Nu știi ce să-i iei? 🎁
 
-Difuzor - Mi Square | Mi Square
-Acum la 152 lei (redus cu 50% de la 305 lei).
+Set creativ - Lampa - Flori | Kikkerland
+Acum la 30 lei (redus cu 50% de la 60 lei).
 
 Link în bio 🔗
 
@@ -25,20 +25,20 @@ Link în bio 🔗
 
 ---
 
-## 2. Set 4 lumanari - Taper Candles - Orange & Peach | Paddywax
-**70 lei** · **-50%** · carturesti.ro  · Home & Deco
+## 2. Parfum de camera - ECO Green - Bamboo and Green Tea | Paddywax
+**74 lei** · **-50%** · carturesti.ro  · Home & Deco
 
-![poza](https://product-images.dc5.ro/2318576292-0.jpeg)
+![poza](https://product-images.dc5.ro/1377108269-1.png)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=UAiHAgyJSMHu&aff_code=3dece1a07&campaign_unique=07b5f0fed
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=JsN6QI6XRHH4&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
 Idee de cadou care chiar se folosește 👇
 
-Set 4 lumanari - Taper Candles - Orange & Peach | Paddywax
-Acum la 70 lei (redus cu 50% de la 140 lei).
+Parfum de camera - ECO Green - Bamboo and Green Tea | Paddywax
+Acum la 74 lei (redus cu 50% de la 149 lei).
 
 Link în bio 🔗
 
@@ -47,42 +47,20 @@ Link în bio 🔗
 
 ---
 
-## 3. Bratara Purificator aer Clear Air Neagra
-**110 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
+## 3. LEGO® Botanicals - Trandafiri (40460)
+**56 lei** · **-30%** · noriel.ro  · LEGO® Botanicals
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/bratara-purificator-aer-clear-air-neagra-192298.jpg)
+![poza](https://noriel.ro/media/catalog/product/4/0/40460_5702017228402_lego_iconic_-_trandafiri_1_.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fbratara-purificator-aer-clear-air-neagra.html
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=73a9bb876&aff_code=3dece1a07&campaign_unique=bb3071a7d
 
 **Caption propus:**
 
 ```
-Nu știi ce să-i iei? 🎁
+Idee de cadou care chiar se folosește 👇
 
-Bratara Purificator aer Clear Air Neagra
-Acum la 110 lei (redus cu 50% de la 219 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 4. Figurina decorativa, Alska, Mos Craciun in pijamale, 28 cm
-**84 lei** · **-30%** · noriel.ro  · Articole de petrecere
-
-![poza](https://noriel.ro/media/catalog/product/s/0/s00006186-1-2025.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=bB3ii-Qrj2Oi&aff_code=3dece1a07&campaign_unique=bb3071a7d
-
-**Caption propus:**
-
-```
-Nu știi ce să-i iei? 🎁
-
-Figurina decorativa, Alska, Mos Craciun in pijamale, 28 cm
-Acum la 84 lei (redus cu 30% de la 120 lei).
+LEGO® Botanicals - Trandafiri (40460)
+Acum la 56 lei (redus cu 30% de la 80 lei).
 
 Link în bio 🔗
 
@@ -91,20 +69,20 @@ Link în bio 🔗
 
 ---
 
-## 5. Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android
-**96 lei** · **-63%** · Mindblower.ro · gadget
+## 4. LEGO® Creator - Sticla de parfum cu flori decorativa (31383)
+**128 lei** · **-20%** · noriel.ro  · LEGO® Creator
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/casti-wireless-bluetooth-s42-cu-afisaj-led-si-microfon-compatibile-cu-ios-si-android-411570.png)
+![poza](https://noriel.ro/media/catalog/product/t/0/t01031383_5702018054765_1_.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcasti-wireless-in-ear-cu-afisaj-led-s42.html
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=hVcjPP_lrRvd&aff_code=3dece1a07&campaign_unique=bb3071a7d
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android
-Acum la 96 lei (redus cu 63% de la 256 lei).
+LEGO® Creator - Sticla de parfum cu flori decorativa (31383)
+Acum la 128 lei (redus cu 20% de la 160 lei).
 
 Link în bio 🔗
 
@@ -113,20 +91,20 @@ Link în bio 🔗
 
 ---
 
-## 6. Vopsea acrilica, pastel
-**42 lei** · **-40%** · noriel.ro  · Seturi pictura si desen
+## 5. Decoratiune din lemn cu LED pentru Craciun
+**40 lei** · **-67%** · Mindblower.ro · gadget
 
-![poza](https://noriel.ro/media/catalog/product/_/4/_484978_vopsea_acrilica_pastel_1_.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/decoratiune-din-lemn-cu-led-pentru-craciun-344216.png)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=f4eff693c&aff_code=3dece1a07&campaign_unique=bb3071a7d
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fdecoratiune-din-lemn-cu-led-pentru-craciun.html
 
 **Caption propus:**
 
 ```
 Pentru cine are deja tot 😄
 
-Vopsea acrilica, pastel
-Acum la 42 lei (redus cu 40% de la 70 lei).
+Decoratiune din lemn cu LED pentru Craciun
+Acum la 40 lei (redus cu 67% de la 121 lei).
 
 Link în bio 🔗
 
@@ -135,20 +113,42 @@ Link în bio 🔗
 
 ---
 
-## 7. Triggere gaming pentru telefon, tableta, Fortnite, Call of duty -, Negru
-**45 lei** · **-44%** · timebox.ro · Electronics > Video Game Console Accessories > Portable Game Console Accessories
+## 6. Pila electrica pentru talpi set 10 accesorii
+**80 lei** · **-60%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/trigger-gaming-telefon-cod-fornite-iphone-samsung-timeboxGS-190-M1.jpg?v=1787994527)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pila-electrica-pentru-talpi-set-10-accesorii-729397.png)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=r-mH8_NCYNnN&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpila-electrica-pentru-talpi-set-10-accesorii.html
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Pila electrica pentru talpi set 10 accesorii
+Acum la 80 lei (redus cu 60% de la 199 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 7. Olita copii WC cu Treapta pentru baieti, fete, Pliabil, Galben
+**116 lei** · **-42%** · timebox.ro · Baby & Toddler > Potty Training > Toilet Seats & Step Stools
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/olita-copii-wc-cu-treapta-pentru-GS-538-YLW-1.jpg?v=1792571992)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=rtTwLnjfVdMv&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-Triggere gaming pentru telefon, tableta, Fortnite, Call of duty -, Negru
-Acum la 45 lei (redus cu 44% de la 80 lei).
+Olita copii WC cu Treapta pentru baieti, fete, Pliabil, Galben
+Acum la 116 lei (redus cu 42% de la 200 lei).
 
 Link în bio 🔗
 
@@ -157,20 +157,42 @@ Link în bio 🔗
 
 ---
 
-## 8. Set Constructie 3D Timebox, Model Cherry Blossom LED, Multicolor
-**180 lei** · **-28%** · timebox.ro · Toys & Games > Toys > Building Toys > Construction Set Toys
+## 8. Pachet Auto Timebox, Type-C la USB-C, 4 in 1, 166W, 1m, cu 1 x soclu auto, Alb
+**99 lei** · **-38%** · timebox.ro · Electronics > Electronics Accessories > Power > Power Adapters & Chargers
 
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-constructie-3d-timebox-model-cherry-GS-682-M1-1.webp?v=1792569777)
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/pachet-auto-timebox-type-c-la-GS-823-SET-1.jpg?v=1792668807)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=-E3JMKdQMKWG&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=KRRUQLbchkX1&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Pachet Auto Timebox, Type-C la USB-C, 4 in 1, 166W, 1m, cu 1 x soclu auto, Alb
+Acum la 99 lei (redus cu 38% de la 160 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 9. Lunch box - Caserola cu baterie de gheata Livoo MEN 287R
+**30 lei** · **-33%** · Hotpick.ro · Caserole electrice si genti termoizolante
+
+![poza](https://hotpick.ro/image/catalog/gomag/Lunch-box-Caserola-cu-baterie-de-gheata-Livoo-MEN-287R.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Flunch-box-caserola-cu-baterie-de-gheata-livoo-men-287r
 
 **Caption propus:**
 
 ```
 Idee de cadou care chiar se folosește 👇
 
-Set Constructie 3D Timebox, Model Cherry Blossom LED, Multicolor
-Acum la 180 lei (redus cu 28% de la 250 lei).
+Lunch box - Caserola cu baterie de gheata Livoo MEN 287R
+Acum la 30 lei (redus cu 33% de la 45 lei).
 
 Link în bio 🔗
 
@@ -179,42 +201,20 @@ Link în bio 🔗
 
 ---
 
-## 9. Bec LED, iluminare ghirlanda, E27, filament COB, alb cald, 1W, 60 lm, set 10 bucati
-**43 lei** · glowmania.ro · Iluminat > Becuri decorative cu LED
+## 10. Oglinda cosmetica cu LED Camry CR2169, 5x
+**50 lei** · **-29%** · Hotpick.ro · Oglinzi cosmetice
 
-![poza](https://www.glowmania.ro/100090-large_default/bec-led-iluminare-ghirlanda-e27-filament-cob-alb-cald-1w-60-lm-set-10-bucati.jpg)
+![poza](https://hotpick.ro/image/catalog/gomag/Oglinda-cosmetica-cu-LED-Camry-CR-2169.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=MLn-zhj_udlA&aff_code=3dece1a07&campaign_unique=0099d91f4
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Bec LED, iluminare ghirlanda, E27, filament COB, alb cald, 1W, 60 lm, set 10 bucati
-Costă 43 lei.
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 10. Cadou pentru Pescar - Agenda personalizata + cana
-**90 lei** · 3gifts.ro  · Pentru cine
-
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cadou-pentru-pescar-agenda-personalizata-cana-106276.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=62171d8a0&aff_code=3dece1a07&campaign_unique=d7287555a
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Foglinda-cosmetica-cu-led-camry-cr-2169
 
 **Caption propus:**
 
 ```
-Cadou sub radar, efect garantat ✨
+Nu știi ce să-i iei? 🎁
 
-Cadou pentru Pescar - Agenda personalizata + cana
-Costă 90 lei.
+Oglinda cosmetica cu LED Camry CR2169, 5x
+Acum la 50 lei (redus cu 29% de la 70 lei).
 
 Link în bio 🔗
 

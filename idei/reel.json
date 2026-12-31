@@ -1,31 +1,19 @@
 {
-  "data": "2026-12-30",
-  "format": "lista",
+  "data": "2026-12-31",
+  "format": "ghiceste",
   "fisier": "imagini/reel.mp4",
-  "muzica": "christmas_medley.m4a",
-  "voce": "Arată a 300 de lei. Dar costă mult mai puțin. Și mai am două idei.",
-  "text_facebook": "Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁\n📢 #publicitate · conține linkuri de afiliere\n\n1️⃣ Bratara Purificator aer Clear Air Neagra – 110 lei (în loc de 220 lei)\n2️⃣ Set 4 lumanari – 70 lei (în loc de 140 lei)\n3️⃣ Casti wireless Bluetooth S42 cu afisaj LED si microfon – 96 lei (în loc de 259 lei)\n\n🔗 Linkurile directe sunt în primul comentariu 👇 (sau scrie CADOU și ți le trimitem pe Messenger 📩)\nToate cele 10 idei de azi sunt și pe site-ul din profilul paginii.\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #afiliere",
-  "text_instagram": "Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁\n📢 #publicitate · conține linkuri de afiliere\n\n1️⃣ Bratara Purificator aer Clear Air Neagra – 110 lei (în loc de 220 lei)\n2️⃣ Set 4 lumanari – 70 lei (în loc de 140 lei)\n3️⃣ Casti wireless Bluetooth S42 cu afisaj LED si microfon – 96 lei (în loc de 259 lei)\n\n🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.\nSalvează Reel-ul ca să-l ai la îndemână 📌\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #cadou #romania #afiliere",
+  "muzica": "cookies_for_santa.m4a",
+  "voce": "Ghicește cât costă. Scrie în comentarii, apoi uită-te până la final.",
+  "text_facebook": "Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!\n📢 #publicitate · conține linkuri de afiliere\n\n🎁 Decoratiune din lemn cu LED pentru Craciun\n💸 Răspunsul: 40 lei în loc de 121 lei (-67%)\n\n🔗 Linkurile directe sunt în primul comentariu 👇 (sau scrie CADOU și ți le trimitem pe Messenger 📩)\nToate cele 10 idei de azi sunt și pe site-ul din profilul paginii.\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #afiliere",
+  "text_instagram": "Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!\n📢 #publicitate · conține linkuri de afiliere\n\n🎁 Decoratiune din lemn cu LED pentru Craciun\n💸 Răspunsul: 40 lei în loc de 121 lei (-67%)\n\n🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.\nSalvează Reel-ul ca să-l ai la îndemână 📌\n\n#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #cadou #romania #afiliere",
   "produse": [
-    "Bratara Purificator aer Clear Air Neagra",
-    "Set 4 lumanari - Taper Candles - Orange & Peach | Paddywax",
-    "Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android"
+    "Decoratiune din lemn cu LED pentru Craciun"
   ],
   "linkuri": [
     {
-      "nume": "Bratara Purificator aer Clear Air Neagra",
-      "pret": 110,
-      "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fbratara-purificator-aer-clear-air-neagra.html"
-    },
-    {
-      "nume": "Set 4 lumanari - Taper Candles - Orange & Peach | Paddywax",
-      "pret": 70,
-      "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=UAiHAgyJSMHu&aff_code=3dece1a07&campaign_unique=07b5f0fed"
-    },
-    {
-      "nume": "Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android",
-      "pret": 96,
-      "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcasti-wireless-in-ear-cu-afisaj-led-s42.html"
+      "nume": "Decoratiune din lemn cu LED pentru Craciun",
+      "pret": 40,
+      "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fdecoratiune-din-lemn-cu-led-pentru-craciun.html"
     }
   ]
 }

@@ -1,4 +1,4 @@
-# Postare Facebook – 2026-12-30
+# Postare Facebook – 2026-12-31
 
 ## ⚠️ Linkuri de verificat (1)
 
@@ -7,24 +7,24 @@
 Detalii: idei/linkuri.md
 
 ---
-**Tema:** Pentru el · **Postare:** automat, ~06:00
+**Tema:** Gadgeturi și idei trăsnite · **Postare:** automat, ~06:00
 
 ## Produsul ales
 
-**Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android** · 96 lei · -63% · Mindblower.ro
+**Decoratiune din lemn cu LED pentru Craciun** · 40 lei · -67% · Mindblower.ro
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/casti-wireless-bluetooth-s42-cu-afisaj-led-si-microfon-compatibile-cu-ios-si-android-411570.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/decoratiune-din-lemn-cu-led-pentru-craciun-344216.png)
 
 Salvează poza: apasă lung pe ea → Salvează.
 
 ## Textul postării (fără link)
 
 ```
-Nu știi ce să cumperi? Pentru el 🎁
+Gadgeturi și idei trăsnite: ideea de azi ✨
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android
-💸 96 lei în loc de ~259 lei (-63%)
+🎁 Decoratiune din lemn cu LED pentru Craciun
+💸 40 lei în loc de ~121 lei (-67%)
 
 Vrei link-ul? Scrie CADOU în comentarii și ți-l trimit pe Messenger 📩
 
@@ -37,22 +37,16 @@ Urmărește pagina pentru o idee nouă în fiecare zi 🔔
 
 ```
 Salut! 🎁 Uite link-ul:
-• Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android – 96 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcasti-wireless-in-ear-cu-afisaj-led-s42.html
+• Decoratiune din lemn cu LED pentru Craciun – 40 lei: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fdecoratiune-din-lemn-cu-led-pentru-craciun.html
 
 (Link de afiliere: dacă cumperi, primesc un mic comision, fără costuri în plus pentru tine.)
 ```
 
 ## Rezervă (dacă primul nu-ți place)
 
-**Difuzor - Mi Square | Mi Square** · 152 lei · -50%
+**Set creativ - Lampa - Flori | Kikkerland** · 30 lei · -50%
 
-🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=MGNOl9r7lzJp&aff_code=3dece1a07&campaign_unique=07b5f0fed
-
-## Postare de interacțiune (opțional, seara, fără produs)
-
-```
-Care a fost cel mai ciudat cadou pe care l-ai primit vreodată? 😅 Scrie-ne mai jos!
-```
+🔗 https://event.2performant.com/events/click?ad_type=product_store&unique=OkwJDIIm_axH&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 ---
 *Nu pune link-ul în postare sau în comentarii: Facebook limitează paginile la câteva link-uri pe lună. Link-ul îl trimiți doar pe Messenger.*
@@ -66,11 +60,11 @@ Care a fost cel mai ciudat cadou pe care l-ai primit vreodată? 😅 Scrie-ne ma
 - https://cadouripebuget.online/imagini/postare-1.jpg
 
 ```
-Nu știi ce să cumperi? Pentru el 🎁
+Gadgeturi și idei trăsnite: ideea de azi ✨
 📢 #publicitate · conține linkuri de afiliere
 
-🎁 Casti wireless Bluetooth S42 cu afisaj LED si microfon, compatibile  cu iOS si Android
-💸 96 lei în loc de ~259 lei (-63%)
+🎁 Decoratiune din lemn cu LED pentru Craciun
+💸 40 lei în loc de ~121 lei (-67%)
 
 🔗 Link în bio → „Ideile de azi”: găsești acolo produsul, cu link direct la magazin.
 Salvează postarea ca s-o ai la îndemână 📌
@@ -86,12 +80,11 @@ Salvează postarea ca s-o ai la îndemână 📌
 3. Lipește textul de mai jos.
 
 ```
-Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁
+Ghicește prețul înainte să apară 👀 Scrie în comentarii cât crezi că costă!
 📢 #publicitate · conține linkuri de afiliere
 
-1️⃣ Bratara Purificator aer Clear Air Neagra – 110 lei (în loc de 220 lei)
-2️⃣ Set 4 lumanari – 70 lei (în loc de 140 lei)
-3️⃣ Casti wireless Bluetooth S42 cu afisaj LED si microfon – 96 lei (în loc de 259 lei)
+🎁 Decoratiune din lemn cu LED pentru Craciun
+💸 Răspunsul: 40 lei în loc de 121 lei (-67%)
 
 🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.
 Salvează Reel-ul ca să-l ai la îndemână 📌
@@ -107,21 +100,21 @@ Imaginile (10, în ordine): https://cadouripebuget.online/tiktok/ (după ~06:30;
 Text:
 
 ```
-Secret Santa? Salvează asta 📌 5 cadouri sub 50 de lei care nu par ieftine (Partea 4)
+Băieți, salvați asta 📌 5 cadouri pentru ea sub 200 de lei (Partea 4)
 📢 #publicitate · conține linkuri de afiliere
 
-1. Cana – 21 lei
-2. Felicitare de Craciun 3D Cerbul si Padurea fermecata – 25 lei
-3. Lampa – 26 lei
-4. Set cadou pentru ea perie faciala si bentita cosmetica… – 26 lei
-5. Husa de Protectie Timebox – 27 lei
+1. Ceas dama Quartz Geneva Trendy – 69 lei
+2. Ceas dama Quartz – 69 lei
+3. Parfum de camera – 74 lei
+4. Set cadou Buchet romantic 7 trandafiri de sapun – 76 lei
+5. Lumanare parfumata – 80 lei
 
-👉 Dacă iei unul singur: nr. 2, Felicitare de Craciun 3D Cerbul si Padurea fermecata.
+👉 Dacă iei unul singur: nr. 4, Set cadou Buchet romantic 7 trandafiri de sapun.
 Pe care l-ai alege? Scrie în comentarii 👇
 Link-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)
 🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)
 
-#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget
+#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget
 ```
 
 La postare: „Afișează mai mult” → „Dezvăluie conținutul postării” → „Marca ta”. Adaugă un sunet popular din TikTok.

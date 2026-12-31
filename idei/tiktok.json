@@ -1,67 +1,78 @@
 {
- "data": "2026-12-30",
+ "data": "2026-12-31",
  "tema": {
-  "cheie": "sub50",
-  "kicker": "Secret Santa? Salvează asta",
-  "titlu": "cadouri sub 50 de lei care nu par ieftine",
-  "pret": [
-   20,
-   50
+  "cheie": "ea200",
+  "kicker": "Băieți, salvați asta",
+  "titlu": "cadouri pentru ea sub 200 de lei",
+  "nu": [
+   "barbat",
+   "barba",
+   "pentru el",
+   "baieti",
+   "whisky",
+   "bere",
+   "tata",
+   "aftershave",
+   "brichet"
   ],
-  "tag": "#secretsanta"
+  "pret": [
+   60,
+   200
+  ],
+  "tag": "#cadouripentruea"
  },
  "parte": 4,
  "produse": [
   {
-   "nume": "Cana - Barber Shop | Catseye",
-   "nume_scurt": "Cana",
-   "pret": 21.2,
-   "pret_vechi": 53.0,
-   "discount": 60,
-   "imagine": "https://product-images.dc5.ro/1034046-2.png",
-   "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=sRuX8tEaU2QZ&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "nume": "Ceas dama Quartz Geneva Trendy",
+   "nume_scurt": "Ceas dama Quartz Geneva Trendy",
+   "pret": 68.99,
+   "pret_vechi": 120.0,
+   "discount": 43,
+   "imagine": "https://www.watch24.ro/images/products/img1/2266/full/ceas-dama-geneva-geneva-trendy-auriu-450.jpeg",
+   "magazin": "Watch24.ro",
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2266-ceas-dama-quartz-geneva-trendy%2F"
   },
   {
-   "nume": "Felicitare de Craciun 3D Cerbul si Padurea fermecata",
-   "nume_scurt": "Felicitare de Craciun 3D Cerbul si Padurea fermecata",
-   "pret": 24.9,
-   "pret_vechi": 72.0,
-   "discount": 65,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/felicitare-de-craciun-3d-cerbul-si-padurea-fermecata-466590.jpg",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ffelicitare-de-craciun-3d-cerbul-si-padurea-fermecata.html"
+   "nume": "Ceas dama Quartz, Geneva Crystal Argintiu",
+   "nume_scurt": "Ceas dama Quartz",
+   "pret": 68.99,
+   "pret_vechi": 120.0,
+   "discount": 43,
+   "imagine": "https://www.watch24.ro/images/products/img1/2291/full/ceas-dama-geneva-crystal-argintiu-4519.jpeg",
+   "magazin": "Watch24.ro",
+   "link": "https://profitshare.ro/lps/8S4/hU0/?redirect=https%3A%2F%2Fwww.watch24.ro%2Fceasuri-dama%2Fgeneva%2F2291-ceas-dama-quartz-geneva-crystal-argintiu%2F"
   },
   {
-   "nume": "Lampa - Mini Letter - Z | Legami",
-   "nume_scurt": "Lampa",
-   "pret": 25.5,
-   "pret_vechi": 51.0,
+   "nume": "Parfum de camera - ECO Green - Thyme and Olive Leaf | Paddywax",
+   "nume_scurt": "Parfum de camera",
+   "pret": 74.5,
+   "pret_vechi": 149.0,
    "discount": 50,
-   "imagine": "https://product-images.dc5.ro/243888352-0.png",
+   "imagine": "https://product-images.dc5.ro/1377108385-1.png",
    "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=da82581e7&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=qs1nsGixhDFY&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Set cadou pentru ea perie faciala si bentita cosmetica Radianta",
-   "nume_scurt": "Set cadou pentru ea perie faciala si bentita cosmetica…",
-   "pret": 25.89,
-   "pret_vechi": 52.0,
-   "discount": 50,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-cadou-pentru-ea-perie-faciala-si-bentita-cosmetica-radianta-976002.png",
+   "nume": "Set cadou Buchet romantic 7 trandafiri de sapun",
+   "nume_scurt": "Set cadou Buchet romantic 7 trandafiri de sapun",
+   "pret": 76.4,
+   "pret_vechi": 167.0,
+   "discount": 54,
+   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/set-cadou-buchet-romantic-7-trandafiri-de-sapun-551929.png",
    "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-pentru-ea-perie-faciala-si-bentita-cosmetica-radianta.html"
+   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fset-cadou-buchet-romantic-7-trandafiri-de-sapun.html"
   },
   {
-   "nume": "Husa de Protectie Timebox, Apple iPhone 13 Pro, Microfibra in Interior, Gri",
-   "nume_scurt": "Husa de Protectie Timebox",
-   "pret": 26.99,
-   "pret_vechi": 54.99,
-   "discount": 51,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/41051539.jpg?v=1759833578",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=gWECGYlAR0Nv&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+   "nume": "Lumanare parfumata - Folia Matte Speckled - Baby Blue - Salt and Sage | Paddywax",
+   "nume_scurt": "Lumanare parfumata",
+   "pret": 79.5,
+   "pret_vechi": 159.0,
+   "discount": 50,
+   "imagine": "https://product-images.dc5.ro/2100389109-1.png",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=ofCi_dPdOtRN&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   }
  ],
- "text": "Secret Santa? Salvează asta 📌 5 cadouri sub 50 de lei care nu par ieftine (Partea 4)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Cana – 21 lei\n2. Felicitare de Craciun 3D Cerbul si Padurea fermecata – 25 lei\n3. Lampa – 26 lei\n4. Set cadou pentru ea perie faciala si bentita cosmetica… – 26 lei\n5. Husa de Protectie Timebox – 27 lei\n\n👉 Dacă iei unul singur: nr. 2, Felicitare de Craciun 3D Cerbul si Padurea fermecata.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#secretsanta #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Băieți, salvați asta 📌 5 cadouri pentru ea sub 200 de lei (Partea 4)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Ceas dama Quartz Geneva Trendy – 69 lei\n2. Ceas dama Quartz – 69 lei\n3. Parfum de camera – 74 lei\n4. Set cadou Buchet romantic 7 trandafiri de sapun – 76 lei\n5. Lumanare parfumata – 80 lei\n\n👉 Dacă iei unul singur: nr. 4, Set cadou Buchet romantic 7 trandafiri de sapun.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#cadouripentruea #ideidecadouri #cadouricraciun #cadouripebuget"
 }
