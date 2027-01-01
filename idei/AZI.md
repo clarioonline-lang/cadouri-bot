@@ -1,44 +1,22 @@
-# Idei de cadouri - 2026-12-31
-10 produse alese din 62052 (pret 30-200 lei).
+# Idei de cadouri - 2027-01-01
+10 produse alese din 62059 (pret 30-200 lei).
 
 ---
 
-## 1. Set creativ - Lampa - Flori | Kikkerland
-**30 lei** · **-50%** · carturesti.ro  · Home & Deco
+## 1. Lampa decorativa - Super Mini Alice Mushroom - White Ash | Gingko
+**120 lei** · **-50%** · carturesti.ro  · Home & Deco
 
-![poza](https://product-images.dc5.ro/4282554671-0.png)
+![poza](https://product-images.dc5.ro/3196216230-1.jpeg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=OkwJDIIm_axH&aff_code=3dece1a07&campaign_unique=07b5f0fed
-
-**Caption propus:**
-
-```
-Nu știi ce să-i iei? 🎁
-
-Set creativ - Lampa - Flori | Kikkerland
-Acum la 30 lei (redus cu 50% de la 60 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 2. Parfum de camera - ECO Green - Bamboo and Green Tea | Paddywax
-**74 lei** · **-50%** · carturesti.ro  · Home & Deco
-
-![poza](https://product-images.dc5.ro/1377108269-1.png)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=JsN6QI6XRHH4&aff_code=3dece1a07&campaign_unique=07b5f0fed
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=Gj8Q0X_oJS-S&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
 Idee de cadou care chiar se folosește 👇
 
-Parfum de camera - ECO Green - Bamboo and Green Tea | Paddywax
-Acum la 74 lei (redus cu 50% de la 149 lei).
+Lampa decorativa - Super Mini Alice Mushroom - White Ash | Gingko
+Acum la 120 lei (redus cu 50% de la 239 lei).
 
 Link în bio 🔗
 
@@ -47,42 +25,20 @@ Link în bio 🔗
 
 ---
 
-## 3. LEGO® Botanicals - Trandafiri (40460)
-**56 lei** · **-30%** · noriel.ro  · LEGO® Botanicals
+## 2. Set cadou pentru vin cu 4 accesorii, in cutie din lemn
+**65 lei** · **-50%** · Mindblower.ro · gadget
 
-![poza](https://noriel.ro/media/catalog/product/4/0/40460_5702017228402_lego_iconic_-_trandafiri_1_.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cutie-cadou-4-accesorii-vin-286928.png)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=73a9bb876&aff_code=3dece1a07&campaign_unique=bb3071a7d
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-LEGO® Botanicals - Trandafiri (40460)
-Acum la 56 lei (redus cu 30% de la 80 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 4. LEGO® Creator - Sticla de parfum cu flori decorativa (31383)
-**128 lei** · **-20%** · noriel.ro  · LEGO® Creator
-
-![poza](https://noriel.ro/media/catalog/product/t/0/t01031383_5702018054765_1_.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=hVcjPP_lrRvd&aff_code=3dece1a07&campaign_unique=bb3071a7d
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-cadou-4-accesorii-vin.html
 
 **Caption propus:**
 
 ```
 Cadou sub radar, efect garantat ✨
 
-LEGO® Creator - Sticla de parfum cu flori decorativa (31383)
-Acum la 128 lei (redus cu 20% de la 160 lei).
+Set cadou pentru vin cu 4 accesorii, in cutie din lemn
+Acum la 65 lei (redus cu 50% de la 129 lei).
 
 Link în bio 🔗
 
@@ -91,20 +47,20 @@ Link în bio 🔗
 
 ---
 
-## 5. Decoratiune din lemn cu LED pentru Craciun
-**40 lei** · **-67%** · Mindblower.ro · gadget
+## 3. Aparat de masaj electric multifunctional pentru scalp si corp
+**63 lei** · **-65%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/decoratiune-din-lemn-cu-led-pentru-craciun-344216.png)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/aparat-de-masaj-electric-multifunctional-pentru-scalp-si-corp-643288.png)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fdecoratiune-din-lemn-cu-led-pentru-craciun.html
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fdispozitiv-electric-pentru-masaj-capilar.html
 
 **Caption propus:**
 
 ```
 Pentru cine are deja tot 😄
 
-Decoratiune din lemn cu LED pentru Craciun
-Acum la 40 lei (redus cu 67% de la 121 lei).
+Aparat de masaj electric multifunctional pentru scalp si corp
+Acum la 63 lei (redus cu 65% de la 179 lei).
 
 Link în bio 🔗
 
@@ -113,20 +69,20 @@ Link în bio 🔗
 
 ---
 
-## 6. Pila electrica pentru talpi set 10 accesorii
-**80 lei** · **-60%** · Mindblower.ro · Top 100 Cadouri
+## 4. Set unelte curcubeu cu lumina | Kikkerland
+**37 lei** · **-50%** · carturesti.ro  · Gadgeturi si accesorii
 
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pila-electrica-pentru-talpi-set-10-accesorii-729397.png)
+![poza](https://product-images.dc5.ro/285390432-1.jpeg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpila-electrica-pentru-talpi-set-10-accesorii.html
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=5ac032040&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
-Nu știi ce să-i iei? 🎁
+Pentru cine are deja tot 😄
 
-Pila electrica pentru talpi set 10 accesorii
-Acum la 80 lei (redus cu 60% de la 199 lei).
+Set unelte curcubeu cu lumina | Kikkerland
+Acum la 37 lei (redus cu 50% de la 74 lei).
 
 Link în bio 🔗
 
@@ -135,42 +91,20 @@ Link în bio 🔗
 
 ---
 
-## 7. Olita copii WC cu Treapta pentru baieti, fete, Pliabil, Galben
-**116 lei** · **-42%** · timebox.ro · Baby & Toddler > Potty Training > Toilet Seats & Step Stools
+## 5. Set de modelare din plastilina cu rucsac, Crafy, Roz-Mov
+**40 lei** · **-50%** · noriel.ro  · Seturi de modelare
 
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/olita-copii-wc-cu-treapta-pentru-GS-538-YLW-1.jpg?v=1792571992)
+![poza](https://noriel.ro/media/catalog/product/s/0/s01002786_8680863027868_set_de_modelare_din_plastilina_cu_rucsac_crafy_roz-mov_1_.jpg)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=rtTwLnjfVdMv&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=0c08e2a59&aff_code=3dece1a07&campaign_unique=bb3071a7d
 
 **Caption propus:**
 
 ```
-Cadou sub radar, efect garantat ✨
+Pentru cine are deja tot 😄
 
-Olita copii WC cu Treapta pentru baieti, fete, Pliabil, Galben
-Acum la 116 lei (redus cu 42% de la 200 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 8. Pachet Auto Timebox, Type-C la USB-C, 4 in 1, 166W, 1m, cu 1 x soclu auto, Alb
-**99 lei** · **-38%** · timebox.ro · Electronics > Electronics Accessories > Power > Power Adapters & Chargers
-
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/pachet-auto-timebox-type-c-la-GS-823-SET-1.jpg?v=1792668807)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=KRRUQLbchkX1&aff_code=3dece1a07&campaign_unique=58a5c4d0e
-
-**Caption propus:**
-
-```
-Nu știi ce să-i iei? 🎁
-
-Pachet Auto Timebox, Type-C la USB-C, 4 in 1, 166W, 1m, cu 1 x soclu auto, Alb
-Acum la 99 lei (redus cu 38% de la 160 lei).
+Set de modelare din plastilina cu rucsac, Crafy, Roz-Mov
+Acum la 40 lei (redus cu 50% de la 80 lei).
 
 Link în bio 🔗
 
@@ -179,20 +113,20 @@ Link în bio 🔗
 
 ---
 
-## 9. Lunch box - Caserola cu baterie de gheata Livoo MEN 287R
-**30 lei** · **-33%** · Hotpick.ro · Caserole electrice si genti termoizolante
+## 6. Set 3 decoratiuni, Alska, Om de zapada, Mos Craciun si gheata cu cadouri
+**49 lei** · **-30%** · noriel.ro  · Articole de petrecere
 
-![poza](https://hotpick.ro/image/catalog/gomag/Lunch-box-Caserola-cu-baterie-de-gheata-Livoo-MEN-287R.jpg)
+![poza](https://noriel.ro/media/catalog/product/s/0/s00006168-2-2025.jpg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Flunch-box-caserola-cu-baterie-de-gheata-livoo-men-287r
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=Ld3b7Hh998bT&aff_code=3dece1a07&campaign_unique=bb3071a7d
 
 **Caption propus:**
 
 ```
 Idee de cadou care chiar se folosește 👇
 
-Lunch box - Caserola cu baterie de gheata Livoo MEN 287R
-Acum la 30 lei (redus cu 33% de la 45 lei).
+Set 3 decoratiuni, Alska, Om de zapada, Mos Craciun si gheata cu cadouri
+Acum la 49 lei (redus cu 30% de la 70 lei).
 
 Link în bio 🔗
 
@@ -201,20 +135,86 @@ Link în bio 🔗
 
 ---
 
-## 10. Oglinda cosmetica cu LED Camry CR2169, 5x
-**50 lei** · **-29%** · Hotpick.ro · Oglinzi cosmetice
+## 7. Cutie Pranz Alimentara 8 Compartimente Timebox, Etansa 800-1000Ml, Capac Sigur, Bej
+**55 lei** · **-31%** · timebox.ro · Home & Garden > Kitchen & Dining > Food Storage > Food Storage Containers
 
-![poza](https://hotpick.ro/image/catalog/gomag/Oglinda-cosmetica-cu-LED-Camry-CR-2169.jpg)
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/cutie-alimentara-8-compartimente-timebox-etansa-GS-777-1.jpg?v=1787063638)
 
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Foglinda-cosmetica-cu-led-camry-cr-2169
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=_AAQmTZLM21B&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+
+**Caption propus:**
+
+```
+Pentru cine are deja tot 😄
+
+Cutie Pranz Alimentara 8 Compartimente Timebox, Etansa 800-1000Ml, Capac Sigur, Bej
+Acum la 55 lei (redus cu 31% de la 80 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 8. Controller Wireless Timebox, RGB, LED 9 Culori, Turbo Ajustabil, Vibratii, Negru
+**128 lei** · **-33%** · timebox.ro · Electronics > Video Game Console Accessories > Home Game Console Accessories
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/controller-wireless-xbox-ps-pc-bluetooth-timebox-GS-510.jpg?v=1787994494)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=s-Gj1XKMu6uI&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Oglinda cosmetica cu LED Camry CR2169, 5x
-Acum la 50 lei (redus cu 29% de la 70 lei).
+Controller Wireless Timebox, RGB, LED 9 Culori, Turbo Ajustabil, Vibratii, Negru
+Acum la 128 lei (redus cu 33% de la 190 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 9. Fierbator electric VK-3717, Capacitate 1,7 L, 2000 W
+**105 lei** · **-34%** · Hotpick.ro · Fierbatoare
+
+![poza](https://hotpick.ro/image/catalog/gomag/Fierbator-electric-VK-3717-Capacitate-1-7-L-2000-W.jpg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ffierbator-electric-vk-3717-capacitate-1-7-l-2000-w
+
+**Caption propus:**
+
+```
+Pentru cine are deja tot 😄
+
+Fierbator electric VK-3717, Capacitate 1,7 L, 2000 W
+Acum la 105 lei (redus cu 34% de la 160 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 10. Set pix  in cutie din lemn personalizata - profesor
+**99 lei** · 3gifts.ro  · Cadouri evenimente
+
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-pix-in-cutie-din-lemn-personalizata-profesor-871100.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=dca0743b6&aff_code=3dece1a07&campaign_unique=d7287555a
+
+**Caption propus:**
+
+```
+Pentru cine are deja tot 😄
+
+Set pix  in cutie din lemn personalizata - profesor
+Costă 99 lei.
 
 Link în bio 🔗
 

@@ -1,13 +1,13 @@
-# Verificarea linkurilor de afiliere – 2026-12-31
+# Verificarea linkurilor de afiliere – 2027-01-01
 
 Verificate: **79 linkuri** (paginile magazinelor).
 
 | Rețea | Linkuri | Cu probleme |
 |---|---|---|
-| 2Performant | 52 | 1 |
-| Profitshare | 27 | 0 |
+| 2Performant | 53 | 1 |
+| Profitshare | 26 | 0 |
 
-Stări: blocat 13, eroare 2, feed 6, ok 57, stoc 1
+Stări: blocat 12, eroare 1, feed 7, ok 58, stoc 1
 
 ## ⚠️ De rezolvat (1)
 
@@ -22,8 +22,8 @@ Produsele puse de mână în ghiduri care au dispărut sau nu mai sunt pe stoc s
 Hotpick.ro,Sandwich maker": 1
 - 3gifts.ro: 1473
 - Giftspot.ro: 383
-- Hotpick.ro: 639
-- Mindblower.ro: 492
+- Hotpick.ro: 640
+- Mindblower.ro: 498
 - Startdecor.ro: 2873
 - Watch24.ro: 24
 - carturesti.ro: 27893
@@ -33,4 +33,4 @@ Hotpick.ro,Sandwich maker": 1
 - teilor.ro: 11769
 - timebox.ro: 1384
 
-_Nu s-au putut verifica automat 13 linkuri (3gifts.ro, carturesti.ro, educlass.ro, emag.ro blochează roboții). Pentru ele, lunea verific doar că linkul de afiliere e încă activ._
+_Nu s-au putut verifica automat 12 linkuri (3gifts.ro, carturesti.ro, educlass.ro, emag.ro blochează roboții). Pentru ele, lunea verific doar că linkul de afiliere e încă activ._
