@@ -38,6 +38,24 @@ FACEBOOK_MD = Path("idei/FACEBOOK.md")
 SITE = "https://cadouripebuget.online"
 VISINIU_BUTON = (122, 36, 27)
 
+
+def tag_sezon(azi=None):
+    azi = azi or date.today()
+    if azi.month == 11 or (azi.month == 12 and azi.day <= 25):
+        return "#cadouridecraciun"
+    if (azi.month == 12 and azi.day >= 26) or azi.month == 1 or (azi.month == 2 and azi.day <= 14):
+        return "#valentinesday"
+    return "#cadou"
+
+
+def salveaza_pentru(azi=None):
+    azi = azi or date.today()
+    if azi.month == 11 or (azi.month == 12 and azi.day <= 25):
+        return "Salvează pentru Crăciun"
+    if (azi.month == 12 and azi.day >= 26) or azi.month == 1 or (azi.month == 2 and azi.day <= 14):
+        return "Salvează pentru Valentine's"
+    return "Salvează pentru când ai nevoie"
+
 # formatul pe zile (0 = luni ... 6 = duminica)
 # 15 dec.: „ghiceste” (un singur produs, pret-contrast) si sambata
 FORMAT = {0: "lista", 1: "ea", 2: "el", 3: "ghiceste", 4: "lista", 5: "ghiceste", 6: "lista"}
@@ -46,7 +64,7 @@ FORMAT = {0: "lista", 1: "ea", 2: "el", 3: "ghiceste", 4: "lista", 5: "ghiceste"
 INDEMNURI = [
     ("Trimite-i asta cuiva", "care nu știe ce să-ți ia", "Trimite-i asta cuiva care nu știe ce să-ți ia 👀🎁"),
     ("Etichetează pe cine", "trebuie să vadă asta", "Etichetează pe cine trebuie să vadă asta 😉🎁"),
-    ("Pentru cine zice", "că nu vrea nimic", "Pentru cine zice că „nu vrea nimic” de Crăciun 🎄"),
+    ("Pentru cine zice", "că nu vrea nimic", "Pentru cine zice că „nu vrea nimic” 🎁"),
 ]
 SUBTITLURI = ["care par mult mai scumpe", "pe care chiar le folosește", "reduse azi, cât mai sunt"]
 
@@ -163,7 +181,7 @@ def ecran_final(baza, banner):
     d = ImageDraw.Draw(img, "RGBA")
     d.rounded_rectangle([W // 2 - 230, 1060, W // 2 + 230, 1150], 45, fill=VISINIU_BUTON, outline=AURIU_DESCHIS, width=2)
     d.text((W // 2, 1105), "Link în bio", font=sans(46, 700), fill=AURIU_DESCHIS, anchor="mm")
-    d.text((W // 2, 1260), "Salvează pentru Crăciun", font=sans(40, 500), fill=AURIU, anchor="mm")
+    d.text((W // 2, 1260), salveaza_pentru(), font=sans(40, 500), fill=AURIU, anchor="mm")
     d.text((W // 2, 1340), "@cadouripebuget · conține linkuri de afiliere", font=sans(30, 400), fill=GRI, anchor="mm")
     return img.convert("RGB")
 
@@ -345,10 +363,10 @@ def texte(indemn, corp):
     from facebook_post import MARCAJ
     fb = (f"{indemn}\n{MARCAJ}\n\n{corp}\n\n🔗 Linkurile directe sunt în primul comentariu 👇 (sau scrie CADOU și ți le trimitem pe Messenger 📩)\n"
           f"Toate cele 10 idei de azi sunt și pe site-ul din profilul paginii.\n\n"
-          f"#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #afiliere")
+          f"#cadouripebuget #ideicadouri #cadouri {tag_sezon()} #afiliere")
     ig = (f"{indemn}\n{MARCAJ}\n\n{corp}\n\n🔗 Link în bio → toate cele 10 idei de azi, cu link direct la magazin.\n"
           f"Salvează Reel-ul ca să-l ai la îndemână 📌\n\n"
-          f"#cadouripebuget #ideicadouri #cadouri #cadouridecraciun #cadou #romania #afiliere")
+          f"#cadouripebuget #ideicadouri #cadouri {tag_sezon()} #cadou #romania #afiliere")
     return fb, ig
 
 

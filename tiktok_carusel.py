@@ -87,10 +87,33 @@ MOS_NICOLAE = dict(cheie="mos50", kicker="Pentru ghetuță: salvează asta", tit
                    cuvinte=None, pret=(15, 50), tag="#mosnicolae")
 
 
+def e_valentines(azi):
+    """Perioada in care cautarile de cadouri de Valentine's cresc: 20 ian. - 14 feb."""
+    return (azi.month == 1 and azi.day >= 20) or (azi.month == 2 and azi.day <= 14)
+
+
+def tag_sezon(azi):
+    if azi.month == 11 or (azi.month == 12 and azi.day <= 25):
+        return "#cadouricraciun"
+    if (azi.month == 12 and azi.day >= 26) or azi.month == 1 or (azi.month == 2 and azi.day <= 14):
+        return "#valentinesday"
+    return "#cadouri"
+
+
 def tema_zilei(azi):
     if azi.month == 12 and 1 <= azi.day <= 5:
         return MOS_NICOLAE
-    return TEME[azi.weekday()]
+    tema = dict(TEME[azi.weekday()])
+    if tema["cheie"] == "sub50" and not (azi.month == 12 and azi.day <= 25):
+        tema.update(kicker="Pentru colegi sau prieteni: salvează asta", tag="#ideidecadouri")
+    if e_valentines(azi):
+        if tema["cheie"] in ("ea100", "ea200"):
+            tema.update(kicker="Valentine's? Băieți, salvați asta", titlu="cadouri de Valentine's pentru ea sub "
+                        + ("100" if tema["cheie"] == "ea100" else "200") + " de lei", tag="#valentinesday")
+        elif tema["cheie"] in ("el100", "el200"):
+            tema.update(kicker="Valentine's? Fete, salvați asta", titlu="cadouri de Valentine's pentru el sub "
+                        + ("100" if tema["cheie"] == "el100" else "200") + " de lei", tag="#valentinesday")
+    return tema
 
 
 # ---------------- alegerea produselor ----------------
@@ -183,7 +206,7 @@ def text_tiktok(tema, parte, produse):
     lista = "\n".join(f"{i}. {p['nume_scurt']} – {p['pret']:.0f} lei" for i, p in enumerate(produse, 1))
     r = recomandat(produse)
     unul = f"👉 Dacă iei unul singur: nr. {r + 1}, {produse[r]['nume_scurt']}.\n" if r is not None else ""
-    tags = " ".join(dict.fromkeys([tema["tag"], "#ideidecadouri", "#cadouricraciun", "#cadouripebuget"]))
+    tags = " ".join(dict.fromkeys([tema["tag"], "#ideidecadouri", tag_sezon(date.today()), "#cadouripebuget"]))
     return (f"{tema['kicker']} 📌 {len(produse)} {tema['titlu']} (Partea {parte})\n"
             f"{MARCAJ}\n\n{lista}\n\n"
             f"{unul}Pe care l-ai alege? Scrie în comentarii 👇\n"
@@ -458,8 +481,8 @@ def slide_final(data, poze=None):
     d.rounded_rectangle([CX - bw / 2, y, CX + bw / 2, y + 110], 55, fill=VISINIU_BUTON, outline=AURIU, width=3)
     d.text((CX, y + 55), "Link în bio", font=sans(50, 700), fill=CREM, anchor="mm")
     y += 170
-    centrat(d, "Trimite-i asta cuiva care n-a luat", sans(38, 500), y, AURIU_DESCHIS, CX)
-    centrat(d, "încă niciun cadou", sans(38, 500), y + 54, AURIU_DESCHIS, CX)
+    centrat(d, "Trimite-i asta cuiva care", sans(38, 500), y, AURIU_DESCHIS, CX)
+    centrat(d, "caută un cadou", sans(38, 500), y + 54, AURIU_DESCHIS, CX)
     centrat(d, "#publicitate · conține linkuri de afiliere", sans(28, 500), y + 130, GRI, CX)
     return img
 
