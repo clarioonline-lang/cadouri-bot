@@ -1,5 +1,5 @@
 {
- "actualizat": "2027-01-01",
+ "actualizat": "2027-01-02",
  "destinatii": {
   "https://l.profitshare.ro/l/17309362": "https://www.perfectbijoux.ro/cumpara/inel-tennis-luciana-7750291",
   "https://l.profitshare.ro/l/17309366": "https://www.perfectbijoux.ro/cumpara/cercei-cu-perle-mira-7750304",
@@ -213,8 +213,8 @@
    "motiv": "magazinul nu lasă verificarea automată (511)",
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=Gj8Q0X_oJS-S&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
-   "nume": "Lampa decorativa - Super Mini Alice Mushroom - White Ash | Gingko",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=5HXtZ3ZrSFNE&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
+   "nume": "Cana termosensibila - Cat Lady | Kikkerland",
    "unde": [
     "ideile de azi"
    ],
@@ -223,34 +223,44 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-cadou-4-accesorii-vin.html": {
-   "nume": "Set cadou pentru vin cu 4 accesorii, in cutie din lemn",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=tzQggN1dBwhj&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
+   "nume": "Trusa de voiaj - Tech-Tidy - V&A Sundour Pheasant | If (That Company Called)",
+   "unde": [
+    "ideile de azi"
+   ],
+   "retea": "2Performant",
+   "dest": null,
+   "stare": "feed",
+   "motiv": "produs din feed (se reîmprospătează zilnic)"
+  },
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Forganizator-de-haine-cu-roti-pentru-depozitare-sub-pat.html": {
+   "nume": "Organizator de haine cu roti pentru depozitare sub pat",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/cutie-cadou-4-accesorii-vin.html",
+   "dest": "https://mindblower.ro/organizator-de-haine-cu-roti-pentru-depozitare-sub-pat.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 64.5,
+   "pret": null,
    "zile_eroare": 0
   },
-  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fdispozitiv-electric-pentru-masaj-capilar.html": {
-   "nume": "Aparat de masaj electric multifunctional pentru scalp si corp",
+  "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftermos-business-negru.html": {
+   "nume": "Termos Business Negru",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://mindblower.ro/dispozitiv-electric-pentru-masaj-capilar.html",
+   "dest": "https://mindblower.ro/termos-business-negru.html",
    "cod": 200,
    "stare": "ok",
    "motiv": "",
-   "pret": 62.9,
+   "pret": null,
    "zile_eroare": 0
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=5ac032040&aff_code=3dece1a07&campaign_unique=07b5f0fed": {
-   "nume": "Set unelte curcubeu cu lumina | Kikkerland",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=rxbtwQUtJB9n&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
+   "nume": "Trotineta cu 3 roti cu lumini, Chillafish, Scotti Glow, Navy",
    "unde": [
     "ideile de azi"
    ],
@@ -259,8 +269,8 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=0c08e2a59&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
-   "nume": "Set de modelare din plastilina cu rucsac, Crafy, Roz-Mov",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=Elvoj4t96NNN&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
+   "nume": "Papusa si accesorii surpriza, LOL Surprise, Plush Surprise, 249504EUC",
    "unde": [
     "ideile de azi"
    ],
@@ -269,8 +279,8 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=Ld3b7Hh998bT&aff_code=3dece1a07&campaign_unique=bb3071a7d": {
-   "nume": "Set 3 decoratiuni, Alska, Om de zapada, Mos Craciun si gheata cu cadouri",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=jnH1cz3yJxph&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Set Calatorie Timebox, Type-C la USB-C, 66W, 1m, 3 x USB, Alb",
    "unde": [
     "ideile de azi"
    ],
@@ -279,8 +289,8 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=_AAQmTZLM21B&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
-   "nume": "Cutie Pranz Alimentara 8 Compartimente Timebox, Etansa 800-1000Ml, Capac Sigur, Bej",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=wiNHzGSTAz-a&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
+   "nume": "Camera de marsarier externa pentru navigatie auto, Comaptibila AHD",
    "unde": [
     "ideile de azi"
    ],
@@ -289,30 +299,20 @@
    "stare": "feed",
    "motiv": "produs din feed (se reîmprospătează zilnic)"
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=s-Gj1XKMu6uI&aff_code=3dece1a07&campaign_unique=58a5c4d0e": {
-   "nume": "Controller Wireless Timebox, RGB, LED 9 Culori, Turbo Ajustabil, Vibratii, Negru",
-   "unde": [
-    "ideile de azi"
-   ],
-   "retea": "2Performant",
-   "dest": null,
-   "stare": "feed",
-   "motiv": "produs din feed (se reîmprospătează zilnic)"
-  },
-  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ffierbator-electric-vk-3717-capacitate-1-7-l-2000-w": {
-   "nume": "Fierbator electric VK-3717, Capacitate 1,7 L, 2000 W",
+  "https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fprajitor-de-paine-bt-1002-wh-800-w": {
+   "nume": "Prajitor de paine BT 1002 WH, 800 W",
    "unde": [
     "ideile de azi"
    ],
    "retea": "Profitshare",
-   "dest": "https://hotpick.ro/fierbator-electric-vk-3717-capacitate-1-7-l-2000-w",
+   "dest": "https://hotpick.ro/prajitor-de-paine-bt-1002-wh-800-w",
    "cod": 451,
    "stare": "eroare",
    "motiv": "eroare 451",
    "zile_eroare": 1
   },
-  "https://event.2performant.com/events/click?ad_type=product_store&unique=dca0743b6&aff_code=3dece1a07&campaign_unique=d7287555a": {
-   "nume": "Set pix  in cutie din lemn personalizata - profesor",
+  "https://event.2performant.com/events/click?ad_type=product_store&unique=e36d501a6&aff_code=3dece1a07&campaign_unique=d7287555a": {
+   "nume": "Set Rama foto si cana personalizate - cadou Boy Baby Born",
    "unde": [
     "ideile de azi"
    ],
@@ -844,10 +844,9 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-haioase/set-lady-glam-cana-in-forma-de-poseta-farfurie-si-lingura.html",
-   "cod": 200,
-   "stare": "ok",
-   "motiv": "",
-   "pret": 139.0,
+   "cod": 429,
+   "stare": "blocat",
+   "motiv": "magazinul nu lasă verificarea automată (429)",
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=0099d91f4&redirect_to=https%3A%2F%2Fwww.glowmania.ro%2Flampi-cu-lava-si-glitter%2F12433-lampa-de-veghe-magma-efect-tornada-led-rgb-006w-355-cm-alimentare-duala-28019.html": {
@@ -908,9 +907,10 @@
    ],
    "retea": "2Performant",
    "dest": "https://www.3gifts.ro/cadouri-de-craciun/decantor-whisky-on-the-rocks-1300-ml.html",
-   "cod": 429,
-   "stare": "blocat",
-   "motiv": "magazinul nu lasă verificarea automată (429)",
+   "cod": 200,
+   "stare": "ok",
+   "motiv": "",
+   "pret": 149.0,
    "zile_eroare": 0
   },
   "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=3dece1a07&unique=d7287555a&redirect_to=https%3A%2F%2Fwww.3gifts.ro%2Fcadouri-pentru-barbati%2Fset-pix-stilou-din-lemn.html": {
@@ -1047,15 +1047,15 @@
   "Mindblower.ro": 498,
   "Giftspot.ro": 383,
   "noriel.ro": 11450,
-  "carturesti.ro": 27893,
+  "carturesti.ro": 27822,
   "3gifts.ro": 1473,
-  "sabon.ro": 405,
-  "teilor.ro": 11769,
-  "timebox.ro": 1384,
-  "glowmania.ro": 3266,
-  "Watch24.ro": 24,
+  "sabon.ro": 402,
+  "teilor.ro": 11724,
+  "timebox.ro": 1378,
+  "glowmania.ro": 3250,
+  "Watch24.ro": 23,
   "Startdecor.ro": 2873,
-  "Hotpick.ro": 640,
+  "Hotpick.ro": 638,
   ",//profitshare.ro/lps/5uH/hU0/?redirect=https%3A%2F%2Fstartdecor.ro%2F214%2F11956-covor-gazon-artificial-verde-tip-iarba-40-mm-sri-lanka.html,https://startdecor.ro/214/11956-covor-gazon-artificial-verde-tip-iarba-40-mm-sri-lanka.html,http://startdecor.ro/img/p/3/8/0/2/6/38026.jpg,142.8,142.8,,,lei,0,in_stock,0\nHotpick.ro,Sandwich maker\"": 1
  }
 }

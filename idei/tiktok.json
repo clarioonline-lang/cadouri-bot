@@ -1,68 +1,84 @@
 {
- "data": "2027-01-01",
+ "data": "2027-01-02",
  "tema": {
-  "cheie": "redus",
-  "kicker": "Salvează până nu se termină",
-  "titlu": "cadouri reduse la jumătate de preț",
+  "cheie": "el100",
+  "kicker": "Fete, salvați asta",
+  "titlu": "cadouri pentru el sub 100 de lei",
+  "nu": [
+   "dama",
+   "femei",
+   "bijuter",
+   "cercei",
+   "colier",
+   "ruj",
+   "machiaj",
+   "unghii",
+   "manichiur",
+   "pentru ea",
+   "fete",
+   "iubita",
+   "sotie",
+   "mama",
+   "gnom"
+  ],
   "pret": [
    30,
-   200
+   100
   ],
-  "discount": 40,
-  "tag": "#reduceri"
+  "tag": "#cadouripentruel"
  },
- "parte": 4,
+ "parte": 5,
  "produse": [
   {
-   "nume": "Kit decorativ - Make, Paint & Play - Animal Mask | Kikkerland",
-   "nume_scurt": "Kit decorativ",
-   "pret": 31.5,
-   "pret_vechi": 63.0,
+   "nume": "Set unelte curcubeu cu lumina | Kikkerland",
+   "nume_scurt": "Set unelte curcubeu cu lumina",
+   "pret": 37.0,
+   "pret_vechi": 74.0,
    "discount": 50,
-   "imagine": "https://product-images.dc5.ro/1929013885-1.jpeg",
+   "imagine": "https://product-images.dc5.ro/285390432-1.jpeg",
    "magazin": "carturesti.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=11e2dbdf6&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=5ac032040&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   },
   {
-   "nume": "Jucarie de plus Picca Loulou, Girafa Danny, 30 cm",
-   "nume_scurt": "Jucarie de plus Picca Loulou",
-   "pret": 39.99,
-   "pret_vechi": 129.99,
-   "discount": 69,
-   "imagine": "https://noriel.ro/media/catalog/product/n/0/n01015039_8719066009118_1.jpg",
-   "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=6a0002896&aff_code=3dece1a07&campaign_unique=bb3071a7d"
-  },
-  {
-   "nume": "Set de modelare din plastilina cu rucsac, Crafy, Portocaliu-Bleu",
-   "nume_scurt": "Set de modelare din plastilina cu rucsac",
-   "pret": 39.99,
-   "pret_vechi": 79.99,
+   "nume": "Unelte multifunctionale - Truck Tool Box | Kikkerland",
+   "nume_scurt": "Unelte multifunctionale",
+   "pret": 42.5,
+   "pret_vechi": 85.0,
    "discount": 50,
-   "imagine": "https://noriel.ro/media/catalog/product/s/0/s01002786_8680863027868_set_de_modelare_din_plastilina_cu_rucsac_crafy_3_.jpg",
+   "imagine": "https://product-images.dc5.ro/222218179-0.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=63d340125&aff_code=3dece1a07&campaign_unique=07b5f0fed"
+  },
+  {
+   "nume": "LEGO® City - Pilot F1 cu masina de curse McLaren (60442)",
+   "nume_scurt": "LEGO® City",
+   "pret": 45.49,
+   "pret_vechi": 64.99,
+   "discount": 30,
+   "imagine": "https://noriel.ro/media/catalog/product/5/7/5702017812489_n00060442_1_.jpg",
    "magazin": "noriel.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=f118d5a8d&aff_code=3dece1a07&campaign_unique=bb3071a7d"
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=9b0f95961&aff_code=3dece1a07&campaign_unique=bb3071a7d"
   },
   {
-   "nume": "Cada pliabila pentru picioare SPA, Pliabila si portabila, Bej",
-   "nume_scurt": "Cada pliabila pentru picioare SPA",
-   "pret": 72.99,
-   "pret_vechi": 167.99,
-   "discount": 57,
-   "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/jimeng-2026-03-27-5195-IMAGINE-1_THIS_IS_1_THE_ONLY_PRODUCT_....png?v=1774894411",
-   "magazin": "timebox.ro",
-   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=ailXCnvtjIV3&aff_code=3dece1a07&campaign_unique=58a5c4d0e"
+   "nume": "Cana personalizata - Bucatar",
+   "nume_scurt": "Cana personalizata",
+   "pret": 48.0,
+   "pret_vechi": 48.0,
+   "discount": 0,
+   "imagine": "https://gomagcdn.ro/domains/3gifts.ro/files/product/large/cana-personalizata-barbatii-adevarati-conduc-audi-copie-309422.png",
+   "magazin": "3gifts.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=f426e629f&aff_code=3dece1a07&campaign_unique=d7287555a"
   },
   {
-   "nume": "Pila electrica pentru talpi set 10 accesorii",
-   "nume_scurt": "Pila electrica pentru talpi set 10 accesorii",
-   "pret": 79.9,
-   "pret_vechi": 199.0,
-   "discount": 60,
-   "imagine": "https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/pila-electrica-pentru-talpi-set-10-accesorii-729397.png",
-   "magazin": "Mindblower.ro",
-   "link": "https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fpila-electrica-pentru-talpi-set-10-accesorii.html"
+   "nume": "Obiect decorativ - Bucatar | Kikkerland",
+   "nume_scurt": "Obiect decorativ",
+   "pret": 56.0,
+   "pret_vechi": 112.0,
+   "discount": 50,
+   "imagine": "https://product-images.dc5.ro/1621823593-1.jpeg",
+   "magazin": "carturesti.ro",
+   "link": "https://event.2performant.com/events/click?ad_type=product_store&unique=_fjpzQRJGTE-&aff_code=3dece1a07&campaign_unique=07b5f0fed"
   }
  ],
- "text": "Salvează până nu se termină 📌 5 cadouri reduse la jumătate de preț (Partea 4)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Kit decorativ – 32 lei\n2. Jucarie de plus Picca Loulou – 40 lei\n3. Set de modelare din plastilina cu rucsac – 40 lei\n4. Cada pliabila pentru picioare SPA – 73 lei\n5. Pila electrica pentru talpi set 10 accesorii – 80 lei\n\n👉 Dacă iei unul singur: nr. 2, Jucarie de plus Picca Loulou.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#reduceri #ideidecadouri #cadouricraciun #cadouripebuget"
+ "text": "Fete, salvați asta 📌 5 cadouri pentru el sub 100 de lei (Partea 5)\n📢 #publicitate · conține linkuri de afiliere\n\n1. Set unelte curcubeu cu lumina – 37 lei\n2. Unelte multifunctionale – 42 lei\n3. LEGO® City – 45 lei\n4. Cana personalizata – 48 lei\n5. Obiect decorativ – 56 lei\n\n👉 Dacă iei unul singur: nr. 1, Set unelte curcubeu cu lumina.\nPe care l-ai alege? Scrie în comentarii 👇\nLink-urile sunt în bio 🔗 (prețuri de azi, se pot schimba)\n🔔 Reducerile reale ale zilei, gratuit: canalul Telegram „Reduceri la Cadouri” (link în bio)\n\n#cadouripentruel #ideidecadouri #cadouricraciun #cadouripebuget"
 }

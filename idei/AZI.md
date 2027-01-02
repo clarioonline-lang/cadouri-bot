@@ -1,176 +1,22 @@
-# Idei de cadouri - 2027-01-01
-10 produse alese din 62059 (pret 30-200 lei).
+# Idei de cadouri - 2027-01-02
+10 produse alese din 61915 (pret 30-200 lei).
 
 ---
 
-## 1. Lampa decorativa - Super Mini Alice Mushroom - White Ash | Gingko
-**120 lei** · **-50%** · carturesti.ro  · Home & Deco
+## 1. Cana termosensibila - Cat Lady | Kikkerland
+**30 lei** · **-50%** · carturesti.ro  · Ceai & accesorii
 
-![poza](https://product-images.dc5.ro/3196216230-1.jpeg)
+![poza](https://product-images.dc5.ro/4336129086-9070340.png)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=Gj8Q0X_oJS-S&aff_code=3dece1a07&campaign_unique=07b5f0fed
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Lampa decorativa - Super Mini Alice Mushroom - White Ash | Gingko
-Acum la 120 lei (redus cu 50% de la 239 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 2. Set cadou pentru vin cu 4 accesorii, in cutie din lemn
-**65 lei** · **-50%** · Mindblower.ro · gadget
-
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/cutie-cadou-4-accesorii-vin-286928.png)
-
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fcutie-cadou-4-accesorii-vin.html
-
-**Caption propus:**
-
-```
-Cadou sub radar, efect garantat ✨
-
-Set cadou pentru vin cu 4 accesorii, in cutie din lemn
-Acum la 65 lei (redus cu 50% de la 129 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 3. Aparat de masaj electric multifunctional pentru scalp si corp
-**63 lei** · **-65%** · Mindblower.ro · Top 100 Cadouri
-
-![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/aparat-de-masaj-electric-multifunctional-pentru-scalp-si-corp-643288.png)
-
-🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Fdispozitiv-electric-pentru-masaj-capilar.html
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Aparat de masaj electric multifunctional pentru scalp si corp
-Acum la 63 lei (redus cu 65% de la 179 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 4. Set unelte curcubeu cu lumina | Kikkerland
-**37 lei** · **-50%** · carturesti.ro  · Gadgeturi si accesorii
-
-![poza](https://product-images.dc5.ro/285390432-1.jpeg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=5ac032040&aff_code=3dece1a07&campaign_unique=07b5f0fed
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Set unelte curcubeu cu lumina | Kikkerland
-Acum la 37 lei (redus cu 50% de la 74 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 5. Set de modelare din plastilina cu rucsac, Crafy, Roz-Mov
-**40 lei** · **-50%** · noriel.ro  · Seturi de modelare
-
-![poza](https://noriel.ro/media/catalog/product/s/0/s01002786_8680863027868_set_de_modelare_din_plastilina_cu_rucsac_crafy_roz-mov_1_.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=0c08e2a59&aff_code=3dece1a07&campaign_unique=bb3071a7d
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Set de modelare din plastilina cu rucsac, Crafy, Roz-Mov
-Acum la 40 lei (redus cu 50% de la 80 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 6. Set 3 decoratiuni, Alska, Om de zapada, Mos Craciun si gheata cu cadouri
-**49 lei** · **-30%** · noriel.ro  · Articole de petrecere
-
-![poza](https://noriel.ro/media/catalog/product/s/0/s00006168-2-2025.jpg)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=Ld3b7Hh998bT&aff_code=3dece1a07&campaign_unique=bb3071a7d
-
-**Caption propus:**
-
-```
-Idee de cadou care chiar se folosește 👇
-
-Set 3 decoratiuni, Alska, Om de zapada, Mos Craciun si gheata cu cadouri
-Acum la 49 lei (redus cu 30% de la 70 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 7. Cutie Pranz Alimentara 8 Compartimente Timebox, Etansa 800-1000Ml, Capac Sigur, Bej
-**55 lei** · **-31%** · timebox.ro · Home & Garden > Kitchen & Dining > Food Storage > Food Storage Containers
-
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/cutie-alimentara-8-compartimente-timebox-etansa-GS-777-1.jpg?v=1787063638)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=_AAQmTZLM21B&aff_code=3dece1a07&campaign_unique=58a5c4d0e
-
-**Caption propus:**
-
-```
-Pentru cine are deja tot 😄
-
-Cutie Pranz Alimentara 8 Compartimente Timebox, Etansa 800-1000Ml, Capac Sigur, Bej
-Acum la 55 lei (redus cu 31% de la 80 lei).
-
-Link în bio 🔗
-
-#ideicadouri #cadouri #cadou #cadouperfect #romania
-```
-
----
-
-## 8. Controller Wireless Timebox, RGB, LED 9 Culori, Turbo Ajustabil, Vibratii, Negru
-**128 lei** · **-33%** · timebox.ro · Electronics > Video Game Console Accessories > Home Game Console Accessories
-
-![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/controller-wireless-xbox-ps-pc-bluetooth-timebox-GS-510.jpg?v=1787994494)
-
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=s-Gj1XKMu6uI&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=5HXtZ3ZrSFNE&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
 Nu știi ce să-i iei? 🎁
 
-Controller Wireless Timebox, RGB, LED 9 Culori, Turbo Ajustabil, Vibratii, Negru
-Acum la 128 lei (redus cu 33% de la 190 lei).
+Cana termosensibila - Cat Lady | Kikkerland
+Acum la 30 lei (redus cu 50% de la 60 lei).
 
 Link în bio 🔗
 
@@ -179,20 +25,20 @@ Link în bio 🔗
 
 ---
 
-## 9. Fierbator electric VK-3717, Capacitate 1,7 L, 2000 W
-**105 lei** · **-34%** · Hotpick.ro · Fierbatoare
+## 2. Trusa de voiaj - Tech-Tidy - V&A Sundour Pheasant | If (That Company Called)
+**94 lei** · **-50%** · carturesti.ro  · Fashion
 
-![poza](https://hotpick.ro/image/catalog/gomag/Fierbator-electric-VK-3717-Capacitate-1-7-L-2000-W.jpg)
+![poza](https://product-images.dc5.ro/1153288285-2.jpeg)
 
-🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Ffierbator-electric-vk-3717-capacitate-1-7-l-2000-w
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=tzQggN1dBwhj&aff_code=3dece1a07&campaign_unique=07b5f0fed
 
 **Caption propus:**
 
 ```
-Pentru cine are deja tot 😄
+Nu știi ce să-i iei? 🎁
 
-Fierbator electric VK-3717, Capacitate 1,7 L, 2000 W
-Acum la 105 lei (redus cu 34% de la 160 lei).
+Trusa de voiaj - Tech-Tidy - V&A Sundour Pheasant | If (That Company Called)
+Acum la 94 lei (redus cu 50% de la 189 lei).
 
 Link în bio 🔗
 
@@ -201,20 +47,174 @@ Link în bio 🔗
 
 ---
 
-## 10. Set pix  in cutie din lemn personalizata - profesor
-**99 lei** · 3gifts.ro  · Cadouri evenimente
+## 3. Organizator de haine cu roti pentru depozitare sub pat
+**124 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
 
-![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/set-pix-in-cutie-din-lemn-personalizata-profesor-871100.jpg)
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/organizator-de-haine-cu-roti-pentru-depozitare-sub-pat-909852.png)
 
-🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=dca0743b6&aff_code=3dece1a07&campaign_unique=d7287555a
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Forganizator-de-haine-cu-roti-pentru-depozitare-sub-pat.html
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Organizator de haine cu roti pentru depozitare sub pat
+Acum la 124 lei (redus cu 50% de la 249 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 4. Termos Business Negru
+**67 lei** · **-50%** · Mindblower.ro · Top 100 Cadouri
+
+![poza](https://op.gomagcdn.ro/domains/mindblower.ro/files/product/original/termos-business-negru-985450.png)
+
+🔗 Link afiliat: https://profitshare.ro/lps/c2t/hU0/?redirect=https%3A%2F%2Fmindblower.ro%2Ftermos-business-negru.html
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Termos Business Negru
+Acum la 67 lei (redus cu 50% de la 134 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 5. Trotineta cu 3 roti cu lumini, Chillafish, Scotti Glow, Navy
+**150 lei** · **-50%** · noriel.ro  · Trotinete copii
+
+![poza](https://noriel.ro/media/catalog/product/n/0/n00005405_5425029654051_1_.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=rxbtwQUtJB9n&aff_code=3dece1a07&campaign_unique=bb3071a7d
+
+**Caption propus:**
+
+```
+Cadou sub radar, efect garantat ✨
+
+Trotineta cu 3 roti cu lumini, Chillafish, Scotti Glow, Navy
+Acum la 150 lei (redus cu 50% de la 300 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 6. Papusa si accesorii surpriza, LOL Surprise, Plush Surprise, 249504EUC
+**90 lei** · **-44%** · noriel.ro  · Papusi
+
+![poza](https://noriel.ro/media/catalog/product/s/2/s249504euc_00024950_035051249504_1_.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=Elvoj4t96NNN&aff_code=3dece1a07&campaign_unique=bb3071a7d
+
+**Caption propus:**
+
+```
+Idee de cadou care chiar se folosește 👇
+
+Papusa si accesorii surpriza, LOL Surprise, Plush Surprise, 249504EUC
+Acum la 90 lei (redus cu 44% de la 160 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 7. Set Calatorie Timebox, Type-C la USB-C, 66W, 1m, 3 x USB, Alb
+**138 lei** · **-31%** · timebox.ro · Electronics > Electronics Accessories > Power > Power Adapters & Chargers
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-calatorie-timebox-type-c-la-GS-826-ALB-SET-1.jpg?v=1792573618)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=jnH1cz3yJxph&aff_code=3dece1a07&campaign_unique=58a5c4d0e
+
+**Caption propus:**
+
+```
+Nu știi ce să-i iei? 🎁
+
+Set Calatorie Timebox, Type-C la USB-C, 66W, 1m, 3 x USB, Alb
+Acum la 138 lei (redus cu 31% de la 200 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 8. Camera de marsarier externa pentru navigatie auto, Comaptibila AHD
+**61 lei** · **-39%** · timebox.ro · Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Electronics > Motor Vehicle A/V Players & In-Dash Systems
+
+![poza](https://cdn.shopify.com/s/files/1/0914/5810/9824/files/camera-de-marsarier-externa-pentru-navigatie-CAM-MARSARIER-1.jpg?v=1792569021)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=wiNHzGSTAz-a&aff_code=3dece1a07&campaign_unique=58a5c4d0e
 
 **Caption propus:**
 
 ```
 Pentru cine are deja tot 😄
 
-Set pix  in cutie din lemn personalizata - profesor
-Costă 99 lei.
+Camera de marsarier externa pentru navigatie auto, Comaptibila AHD
+Acum la 61 lei (redus cu 39% de la 100 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 9. Prajitor de paine BT 1002 WH, 800 W
+**100 lei** · **-33%** · Hotpick.ro · Prajitoare paine
+
+![poza](https://hotpick.ro/image/catalog/gomag/Prajitor-de-paine-BT-1002-WH-800-W.jpeg)
+
+🔗 Link afiliat: https://profitshare.ro/lps/RlB/hU0/?redirect=https%3A%2F%2Fhotpick.ro%2Fprajitor-de-paine-bt-1002-wh-800-w
+
+**Caption propus:**
+
+```
+Pentru cine are deja tot 😄
+
+Prajitor de paine BT 1002 WH, 800 W
+Acum la 100 lei (redus cu 33% de la 150 lei).
+
+Link în bio 🔗
+
+#ideicadouri #cadouri #cadou #cadouperfect #romania
+```
+
+---
+
+## 10. Set Rama foto si cana personalizate - cadou Boy Baby Born
+**129 lei** · 3gifts.ro  · Cadouri evenimente
+
+![poza](https://gomagcdn.ro/domains/3gifts.ro/files/product/large/tablou-pentru-nou-nascut-baiat-copie-219836.jpg)
+
+🔗 Link afiliat: https://event.2performant.com/events/click?ad_type=product_store&unique=e36d501a6&aff_code=3dece1a07&campaign_unique=d7287555a
+
+**Caption propus:**
+
+```
+Pentru cine are deja tot 😄
+
+Set Rama foto si cana personalizate - cadou Boy Baby Born
+Costă 129 lei.
 
 Link în bio 🔗
 
