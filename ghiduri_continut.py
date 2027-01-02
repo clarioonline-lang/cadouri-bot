@@ -1132,3 +1132,6 @@ GHID_COPII_AN['biletele'] = [
 
 GHIDURI.insert(GHIDURI.index(GHID_COPII) + 1, GHID_COPII_AN)
 GHIDURI.insert(GHIDURI.index(_EA) + 1, GHID_EA_AN)
+
+from ghiduri_valentine import GHIDURI_VALENTINE  # noqa: E402  (ghidurile de Valentine's, 2 ian. 2027)
+GHIDURI[0:0] = GHIDURI_VALENTINE

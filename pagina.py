@@ -110,17 +110,27 @@ def main():
 
     azi = date.today()
     data = f"{ZILE[azi.weekday()]}, {azi.day} {LUNI[azi.month - 1]}"
-    # banda spre ghid: ghidul de sezon (Mos Nicolae pana pe 6 dec., apoi Craciun)
+    # banda spre ghid: ghidul de sezon (Mos Nicolae pana pe 6 dec., Craciun pana pe 25, Valentine's 26 dec.-14 feb., apoi ghidul pentru ea)
     if azi.month == 11 or (azi.month == 12 and azi.day <= 6):
         banda_link = "ghiduri/cadouri-mos-nicolae-sub-50-lei.html"
         banda_supra = "Moș Nicolae · 6 decembrie"
         banda_titlu = "Cadouri de Moș Nicolae sub 50 lei"
         banda_text = "23 de idei care încap în ghetuță, plus până când comanzi ca să ajungă la timp →"
-    else:
+    elif azi.month == 1 or (azi.month == 2 and azi.day <= 14) or (azi.month == 12 and azi.day >= 26):
+        banda_link = "ghiduri/cadouri-valentines-day-pentru-ea-sub-100-lei.html"
+        banda_supra = "Valentine's Day · 14 februarie"
+        banda_titlu = "Cadouri de Valentine's Day pentru ea sub 100 lei"
+        banda_text = "Idei romantice, personalizate și de răsfăț, plus până când comanzi ca să ajungă pe 14 →"
+    elif azi.month == 12:
         banda_link = "ghiduri/cadouri-craciun-sub-100-lei-pentru-ea.html"
         banda_supra = "Ghid de Crăciun"
         banda_titlu = "Cadouri de Crăciun sub 100 lei pentru ea"
         banda_text = "20 de idei pe tipuri de femei, plus cum afli mărimea inelului fără să te dai de gol →"
+    else:
+        banda_link = "ghiduri/cadouri-pentru-ea-sub-100-lei.html"
+        banda_supra = "Ghid de cadouri"
+        banda_titlu = "Cadouri pentru ea sub 100 lei"
+        banda_text = "Idei pe tipuri de femei, pentru zi de naștere, aniversare sau fără motiv →"
     # celelalte ghiduri, ca linkuri pe prima pagina (Google considera importante paginile legate de aici)
     try:
         from ghiduri_continut import GHIDURI
@@ -129,6 +139,10 @@ def main():
     def ghid_activ(g):
         if "mos-nicolae" in g["slug"]:
             return azi.month == 11 or (azi.month == 12 and azi.day <= 6)
+        if "craciun" in g["slug"] or "secret-santa" in g["slug"]:   # de sezon: doar noiembrie - 25 decembrie
+            return azi.month == 11 or (azi.month == 12 and azi.day <= 25)
+        if "valentines" in g["slug"]:
+            return (azi.month == 12 and azi.day >= 26) or azi.month == 1 or (azi.month == 2 and azi.day <= 14)
         return True
     ghiduri_alte = [g for g in GHIDURI if ghid_activ(g) and f"ghiduri/{g['slug']}.html" != banda_link]
     ghiduri_html = "".join(
